@@ -12,6 +12,7 @@ const leads = [], zh = {};
 for (const f of cfg.feeds) {
   try {
     const rows = parsers[f.format](await (await get(f.url)).text(), f.model);
+    if (!rows.length) throw new Error('no rows; did the list change its format?');
     rows.forEach(r => leads.push({ ...r, feed: f.id }));
     report.feeds[f.id] = rows.length;
     for (const z of f.zh || []) {
@@ -19,6 +20,13 @@ for (const f of cfg.feeds) {
       try { Object.assign(zh, parseZh(await (await get(u)).text())); } catch (e) { console.warn('zh', e.message); }
     }
   } catch (e) { report.feeds[f.id] = 'error: ' + e.message; console.warn('feed', f.id, e.message); }
+}
+
+// A list that is offline today must not empty the page: fall back to what the last crawl knew.
+if (Object.values(report.feeds).some(v => typeof v === 'string')) {
+  for (const g of prev.games) if (statusId(g.post)) {
+    leads.push({ title: g.title || g.name, postId: statusId(g.post), post: g.post, play: g.play, model: g.model, likes: g.likes, summary: g.en, summaryZh: g.zh, type: g.genre, author: g.author, authorUrl: g.handle && 'https://x.com/' + g.handle, stack: g.stack, posted: g.posted, feed: 'previous' });
+  }
 }
 
 /* Optional: official X API recent search. Hits land in data/candidates.json for a human to approve —
@@ -84,10 +92,12 @@ async function xStats(id) {
   }
 }
 const old = new Map(prev.games.map(g => [g.id, g]));
+let misses = 0; // eight failures in a row means X data is down: keep the last numbers instead of retrying every game
 games = await pool(games, 6, async g => {
   const id = g.postId || g.slug || slugify(g.title), c = curated.games[id] || {}, was = old.get(id);
   let s = null;
-  if (g.postId) { try { s = await xStats(g.postId); report.x[s.gone ? 'gone' : 'ok'] = (report.x[s.gone ? 'gone' : 'ok'] || 0) + 1; } catch (e) { report.x.failed++; console.warn('x', g.postId, e.message); } }
+  if (g.postId && misses >= 8) report.x.failed++;
+  else if (g.postId) { try { s = await xStats(g.postId); misses = 0; report.x[s.gone ? 'gone' : 'ok'] = (report.x[s.gone ? 'gone' : 'ok'] || 0) + 1; } catch (e) { misses++; report.x.failed++; console.warn('x', g.postId, e.message); } }
   const live = s && !s.gone;
   const name = c.name || g.name || g.title.split(/[:,，：|]| — | – /)[0].trim();
   return {

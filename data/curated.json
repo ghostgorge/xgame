@@ -15,8 +15,8 @@
     "unreal"
    ],
    "nameZh": "CRITTERZ 精灵岛",
-   "en": "OpenAI's own GPT-Ada showcase: a third-person 3D island adventure based on its unfinished animated film, built in Unreal Engine in two weeks. A free research preview of about 1.8 GB.",
-   "zh": "OpenAI 官方的 GPT-Ada 示范作：第三人称 3D 海岛冒险，取材自一部未完成的动画片，两周内用虚幻引擎做成。免费研究预览版，约 1.8 GB。",
+   "en": "OpenAI's own GPT-Ada showcase: a 3D island platformer based on the animated film CRITTERZ, built in Unreal Engine in about two weeks by GPT-Ada working with human artists. Free research preview.",
+   "zh": "OpenAI 官方的 GPT-Ada 示范作：3D 海岛平台跳跃，改编自动画《CRITTERZ》，GPT-Ada 和真人美术合作，用虚幻引擎两周左右做成。免费研究预览版。",
    "reqEn": "A Windows or Mac computer. Download about 1.8 GB, unzip and run.",
    "reqZh": "Windows 或 Mac 电脑。下载约 1.8 GB，解压后运行。"
   },
@@ -35,10 +35,10 @@
     "unreal"
    ],
    "nameZh": "一口小镇 Bite Size Town",
-   "en": "The second official GPT-Ada game, an original town built in Unreal Engine 5.9. Check the OpenAI page for whether the download is open yet.",
-   "zh": "第二款 GPT-Ada 官方游戏，用虚幻引擎 5.9 做的原创小镇。下载是否开放，以 OpenAI 页面为准。",
-   "reqEn": "A Windows or Mac computer. The download is reported at about 3.8 GB.",
-   "reqZh": "Windows 或 Mac 电脑。据报道下载约 3.8 GB。"
+   "en": "The second official GPT-Ada game: an original little town made in Unreal Engine 5.9. The Mac and Windows downloads are on the OpenAI page.",
+   "zh": "第二款 GPT-Ada 官方游戏：用虚幻引擎 5.9 做的原创小镇。Mac 和 Windows 版在 OpenAI 页面下载。",
+   "reqEn": "Windows 11, or macOS 14 or later. The download is about 3.8 GB.",
+   "reqZh": "Windows 11，或 macOS 14 及以上。下载约 3.8 GB。"
   },
   {
    "name": "Palm Heat",

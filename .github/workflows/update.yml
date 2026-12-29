@@ -6,7 +6,7 @@ on:
     - cron: '17 */6 * * *'
   workflow_dispatch:
   push:
-    paths: ['data/sources.json', 'data/curated.json', 'scripts/**', '.github/workflows/update.yml']
+    paths: ['data/sources.json', 'data/curated.json', 'scripts/**', 'site/*', '.github/workflows/update.yml']
 permissions:
   contents: write
 concurrency:

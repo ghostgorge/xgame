@@ -41,7 +41,8 @@ for (const g of games) {
   const r = probes[g.slug];
   const media = g.media && (r.media !== g.media || !(await has(g.slug + '.x.webp')));
   const visit = g.kind === 'browser' && r.ok && !r.shotAt && (r.tries || 0) < 2;
-  if (media || visit) need.push(g.slug);
+  const cover = !g.media && g.kind === 'download' && !r.xq && !r.coverTried;
+  if (media || visit || cover) need.push(g.slug);
 }
 const shards = Math.min(8, Math.ceil(need.length / 8));
 console.log(`${games.length} links, ${Object.values(probes).filter(r => r.fails).length} down, ${need.length} need a browser visit`);

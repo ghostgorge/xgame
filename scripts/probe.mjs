@@ -41,6 +41,20 @@ async function media(g, r) {
   await thumb(b, g.slug + '.x.webp'); r.xq = q; r.media = g.media;
 }
 
+// Downloads have no page to play, so borrow the picture their own page leads with.
+async function cover(g, r) {
+  r.coverTried = new Date().toISOString();
+  const html = await (await get(g.play.split('#')[0], { tries: 2 })).text();
+  const readme = html.match(/<article[\s\S]*?<\/article>/)?.[0] || '';
+  const urls = [...readme.matchAll(/<img[^>]+src="([^"]+)"/g)].map(m => m[1]).filter(u => !/badge|shields\.io|\.svg/i.test(u));
+  const og = html.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/)?.[1]; if (og) urls.push(og);
+  for (const u of urls.slice(0, 4)) {
+    const b = Buffer.from(await (await get(new URL(u.replace(/&amp;/g, '&'), g.play).href)).arrayBuffer()), m = await sharp(b).metadata();
+    if (m.width >= 600 && m.height >= 300) { await thumb(b, g.slug + '.x.webp'); r.xq = await quality(b); return; }
+  }
+  throw new Error('no usable picture');
+}
+
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--enable-unsafe-webgpu', '--use-webgpu-adapter=swiftshader', '--mute-audio', '--autoplay-policy=no-user-gesture-required'] });
 
 async function visit(g, r, ctx) {
@@ -72,6 +86,7 @@ const save = () => writeJson(SHARDS > 1 ? `out/probes-${SHARD}.json` : 'data/pro
 for (const g of mine) {
   const r = probes[g.slug] ||= {}, t0 = Date.now(); let note = '';
   if (g.media && r.media !== g.media) await media(g, r).catch(e => note += ' media: ' + e.message.slice(0, 90));
+  if (!g.media && g.kind === 'download' && !r.xq) await cover(g, r).catch(e => note += ' cover: ' + e.message.slice(0, 90));
   if (g.kind === 'browser' && !r.shotAt) {
     r.tries = (r.tries || 0) + 1;
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, locale: 'en-US', serviceWorkers: 'block' });
