@@ -19,7 +19,7 @@ async function quality(buf) {
   const s = await sharp(buf).stats();
   return +(s.entropy + Math.min(2, s.channels.slice(0, 3).reduce((a, c) => a + c.stdev, 0) / 90)).toFixed(2);
 }
-const thumb = (buf, file) => sharp(buf).resize(960, 540, { fit: 'cover', position: 'attention' }).webp({ quality: 78 }).toFile(p('site/shots', file));
+const thumb = (buf, file) => sharp(buf).flatten({ background: '#141a33' }).resize(960, 540, { fit: 'cover', position: 'attention' }).webp({ quality: 78 }).toFile(p('site/shots', file));
 const limit = (promise, ms, what) => { let t; return Promise.race([promise, new Promise((_, no) => { t = setTimeout(() => no(new Error(what + ' timed out')), ms); })]).finally(() => clearTimeout(t)); };
 
 // Trailers often open on black. Then look a few seconds in for a better frame.
@@ -41,18 +41,24 @@ async function media(g, r) {
   await thumb(b, g.slug + '.x.webp'); r.xq = q; r.media = g.media; r.frameAt = String(g.frameAt || '');
 }
 
-// Downloads have no page to play, so borrow the picture their own page leads with.
+// Downloads have no page to play, so borrow a picture from their own page: one named after the game,
+// else the first in a README, else the page's share image (only for the first game listed on that page).
 async function cover(g, r) {
   r.coverTried = new Date().toISOString();
-  const html = await (await get(g.play.split('#')[0], { tries: 2 })).text();
-  const readme = html.match(/<article[\s\S]*?<\/article>/)?.[0] || '';
-  const urls = [...readme.matchAll(/<img[^>]+src="([^"]+)"/g)].map(m => m[1]).filter(u => !/badge|shields\.io|\.svg/i.test(u));
-  const og = html.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/)?.[1]; if (og) urls.push(og);
-  for (const u of urls.slice(0, 4)) {
-    const b = Buffer.from(await (await get(new URL(u.replace(/&amp;/g, '&'), g.play).href)).arrayBuffer()), m = await sharp(b).metadata();
-    if (m.width >= 600 && m.height >= 300) { await thumb(b, g.slug + '.x.webp'); r.xq = await quality(b); return; }
+  const page = u => u.split('#')[0], html = await (await get(page(g.play), { tries: 2 })).text();
+  const url = tag => (tag.match(/\ssrc="(https:[^"]+)"/) || tag.match(/srcset="(https:[^\s"]+)/i))?.[1];
+  const tags = html.match(/<(img|source|video)\b[^>]*>/g) || [], poster = tags.map(x => x.match(/poster="(https:[^"]+)"/)?.[1]).filter(Boolean);
+  const named = new RegExp(g.slug.split('-').join('[^a-z0-9]{0,3}'), 'i');
+  const readme = (html.match(/<article[^>]*markdown-body[\s\S]*?<\/article>/)?.[0].match(/<img\b[^>]*>/g) || []).map(url);
+  const og = games.find(o => page(o.play) === page(g.play)) === g && html.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/)?.[1];
+  const urls = [...poster.filter(u => named.test(u)), ...tags.filter(x => named.test(x)).map(url), ...readme, og].filter(u => u && !/badge|shields\.io|\.svg/i.test(u));
+  for (const u of [...new Set(urls)].slice(0, 5)) {
+    try {
+      const b = Buffer.from(await (await get(new URL(u.replace(/&amp;/g, '&'), g.play).href)).arrayBuffer()), m = await sharp(b).metadata();
+      if (m.width >= 600 && m.height >= 300) { await thumb(b, g.slug + '.x.webp'); r.xq = await quality(b); r.cover = u.split('?')[0]; return; }
+    } catch {}
   }
-  throw new Error('no usable picture');
+  throw new Error(`no usable picture among ${tags.length} tags: ` + [...new Set([...poster, ...tags.map(url)].filter(Boolean))].map(u => u.split('?')[0].slice(-60)).join(' '));
 }
 
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--enable-unsafe-webgpu', '--use-webgpu-adapter=swiftshader', '--mute-audio', '--autoplay-policy=no-user-gesture-required'] });
@@ -82,11 +88,13 @@ async function visit(g, r, ctx) {
   if (best) { await thumb(best, g.slug + '.live.webp'); r.lq = Math.max(q1, q2); r.shotAt = new Date().toISOString(); }
 }
 
-const save = () => writeJson(SHARDS > 1 ? `out/probes-${SHARD}.json` : 'data/probes.json', SHARDS > 1 ? Object.fromEntries(mine.map(g => [g.slug, probes[g.slug] || {}])) : probes);
+// CI collects out/. A local run writes straight to data/probes.json.
+const part = !!process.env.SHARD;
+const save = () => writeJson(part ? `out/probes-${SHARD}.json` : 'data/probes.json', part ? Object.fromEntries(mine.map(g => [g.slug, probes[g.slug] || {}])) : probes);
 for (const g of mine) {
   const r = probes[g.slug] ||= {}, t0 = Date.now(); let note = '';
   if (g.media && (r.media !== g.media || (r.frameAt || '') !== String(g.frameAt || ''))) await media(g, r).catch(e => note += ' media: ' + e.message.slice(0, 90));
-  if (!g.media && g.kind === 'download' && !r.xq) await cover(g, r).catch(e => note += ' cover: ' + e.message.slice(0, 90));
+  if (!g.media && g.kind === 'download' && !r.xq) await cover(g, r).catch(e => note += ' cover: ' + e.message.slice(0, 1500));
   if (g.kind === 'browser' && !r.shotAt) {
     r.tries = (r.tries || 0) + 1;
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, locale: 'en-US', serviceWorkers: 'block' });
