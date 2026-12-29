@@ -33,7 +33,7 @@ jobs:
       - run: node scripts/build.mjs
       - name: Commit
         id: push
-        run: bash scripts/commit.sh "data: refresh heat and links"
+        run: bash scripts/commit.sh 'Refresh heat and links'
   shots:
     needs: crawl
     if: ${{ needs.crawl.outputs.shards != '[]' }}
@@ -71,7 +71,7 @@ jobs:
         with: { path: packs }
       - run: for f in packs/*/files.tar; do tar xf "$f"; done; rm -rf packs
       - run: node scripts/merge-probes.mjs && node scripts/build.mjs
-      - run: bash scripts/commit.sh "data: add screenshots"
+      - run: bash scripts/commit.sh 'Add screenshots'
   deploy:
     needs: [crawl, shots, merge]
     if: ${{ !cancelled() && needs.crawl.result == 'success' && github.ref_name == github.event.repository.default_branch }}
