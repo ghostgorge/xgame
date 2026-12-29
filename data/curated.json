@@ -1,0 +1,11 @@
+{
+ "manual": [
+  { "name": "CRITTERZ", "slug": "critterz", "model": "ada", "kind": "download", "genre": "platformer", "title": "CRITTERZ",
+    "play": "https://openai.com/index/next-generation-game-development/", "post": "https://openai.com/index/next-generation-game-development/", "author": "OpenAI", "authorUrl": "https://x.com/OpenAI", "stack": ["unreal"] },
+  { "name": "Bite Size Town", "slug": "bite-size-town", "model": "ada", "kind": "download", "genre": "simulation", "title": "Bite Size Town",
+    "play": "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine", "post": "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine", "author": "OpenAI", "authorUrl": "https://x.com/OpenAI", "stack": ["unreal"] },
+  { "name": "Palm Heat", "slug": "palm-heat", "model": "ada", "kind": "download", "genre": "action", "title": "Palm Heat",
+    "play": "https://github.com/david-higgsfield/palm-heat", "post": "https://x.com/higgsfield_ai/status/2135559067074777241", "author": "Higgsfield AI", "authorUrl": "https://x.com/higgsfield_ai", "stack": ["unreal"] }
+ ],
+ "games": {}
+}
