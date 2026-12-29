@@ -13,10 +13,10 @@ const GENRES = {
 const T = {
   zh: {
     skip: '跳到游戏列表', navGames: '游戏', navStats: '统计', navGuide: '怎么玩', sync: '同步热度', share: '分享', h1: 'AI 做的游戏，点开就玩',
-    lead: 'GPT-Ada、GPT-6.3 Astra、Claude Opus 5.6 做出来的游戏，从 X 上按热度收进来，每天自动更新。', browse: '逛目录', lucky: '随机来一个',
+    lead: 'GPT-Ada、GPT-6.3 Astra、Claude Opus 5.6 做出来的游戏，从 X 上按热度收进来，每天自动更新。', leadCopy: 'GPT-Ada、GPT-6.3 Astra、Claude Opus 5.6 做出来的游戏，从 X 上按热度收进来。', browse: '逛目录', lucky: '随机来一个',
     webview: '你在应用内置浏览器里，大部分 3D 游戏跑不动。请点右上角菜单，用系统浏览器打开。',
     q: '搜游戏、作者、玩法', all: '全部', allG: '全部类型', fav: '收藏', sHeat: '热度最高', sNew: '最新发布', sViews: '浏览最多', sLight: '加载最快', sName: '按名称',
-    count: n => `${n} 款游戏`, none: '没有符合条件的游戏。', reset: '清空筛选', more: n => `再看 ${n} 款`, play: '开始玩', get: '去下载', dl: '需下载', gpu: 'WebGPU', guarded: '登录后可玩',
+    count: n => `${n} 款游戏`, adaNote: 'GPT-Ada 目前只对受邀伙伴开放，公开的作品都是电脑下载版，没有网页版。', none: '没有符合条件的游戏。', reset: '清空筛选', more: n => `再看 ${n} 款`, play: '开始玩', get: '去下载', dl: '需下载', gpu: 'WebGPU', guarded: '登录后可玩',
     keys: '操作', need: '要求', how: '玩法', info: '详情', copy: '复制链接', onX: '看 X 原帖', src: '看来源', likes: '点赞', views: '浏览', reposts: '转发', replies: '回复', by: '作者', out: '发布于', copied: '链接已复制，直接粘贴就能分享', copyFail: '复制失败，请从地址栏复制链接',
     keysNone: '进游戏后看画面提示，默认用键盘加鼠标。', needPC: '电脑浏览器，键盘加鼠标。', needGpu: '需要支持 WebGPU 的新版 Chrome 或 Edge。', needMb: m => `首次加载约 ${m} MB。`, needTouch: '手机也能打开，但电脑体验更好。', needLogin: '这个页面拦截了自动检测，个别地区或未登录时可能打不开。', needDown: '这个链接最近一次检测没有打开，可能已下线。',
     statsH: '数据统计', kGames: '收录游戏', kLikes: 'X 总点赞', kViews: 'X 总浏览', kLive: '检测可打开', cTop: '热度前十（X 点赞）', cGenre: '各类型游戏数量', cDay: '每天发布的游戏', tblH: '查看数据表', game: '游戏', model: '模型', genre: '类型',
@@ -27,10 +27,10 @@ const T = {
   },
   en: {
     skip: 'Skip to games', navGames: 'Games', navStats: 'Stats', navGuide: 'How to play', sync: 'Sync heat', share: 'Share', h1: 'Games AI built. Click and play.',
-    lead: 'Games made by GPT-Ada, GPT-6.3 Astra and Claude Opus 5.6, picked from X by how much people liked them, refreshed every day.', browse: 'Browse games', lucky: 'Surprise me',
+    lead: 'Games made by GPT-Ada, GPT-6.3 Astra and Claude Opus 5.6, picked from X by how much people liked them, refreshed every day.', leadCopy: 'Games made by GPT-Ada, GPT-6.3 Astra and Claude Opus 5.6, picked from X by how much people liked them.', browse: 'Browse games', lucky: 'Surprise me',
     webview: 'You are in an in-app browser, where most 3D games will not run. Open this page in your system browser from the menu.',
     q: 'Search games, makers, gameplay', all: 'All', allG: 'All genres', fav: 'Saved', sHeat: 'Most liked', sNew: 'Newest', sViews: 'Most viewed', sLight: 'Fastest to load', sName: 'By name',
-    count: n => `${n} game${n === 1 ? '' : 's'}`, none: 'No games match these filters.', reset: 'Clear filters', more: n => `Show ${n} more`, play: 'Play now', get: 'Go to download', dl: 'Download', gpu: 'WebGPU', guarded: 'May need sign-in',
+    count: n => `${n} game${n === 1 ? '' : 's'}`, adaNote: 'GPT-Ada is open to invited partners only for now. Its public games are computer downloads, not browser games.', none: 'No games match these filters.', reset: 'Clear filters', more: n => `Show ${n} more`, play: 'Play now', get: 'Go to download', dl: 'Download', gpu: 'WebGPU', guarded: 'May need sign-in',
     keys: 'Controls', need: 'What you need', how: 'The game', info: 'Details', copy: 'Copy link', onX: 'See the X post', src: 'See the source', likes: 'Likes', views: 'Views', reposts: 'Reposts', replies: 'Replies', by: 'By', out: 'Posted', copied: 'Link copied. Paste it anywhere to share.', copyFail: 'Could not copy. Use the address bar instead.',
     keysNone: 'Follow the prompts in the game. Keyboard and mouse is the usual setup.', needPC: 'A desktop browser with keyboard and mouse.', needGpu: 'Needs a recent Chrome or Edge with WebGPU.', needMb: m => `First load is about ${m} MB.`, needTouch: 'Opens on phones too, but a computer is better.', needLogin: 'This page blocks automated checks, so it may not open in some regions or without signing in.', needDown: 'This link did not open in the last check and may be offline.',
     statsH: 'By the numbers', kGames: 'Games listed', kLikes: 'Likes on X', kViews: 'Views on X', kLive: 'Opened in last check', cTop: 'Top ten by likes on X', cGenre: 'Games per genre', cDay: 'Games posted per day', tblH: 'Show the data table', game: 'Game', model: 'Model', genre: 'Genre',
@@ -74,7 +74,9 @@ const img = (g, eager) => g.shot ? `<img src="${esc(g.shot)}" alt="${esc(title(g
 
 function toast(s) { const e = $('#toast'); e.textContent = s; e.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => e.hidden = true, 3200); }
 async function copy(s) { try { await navigator.clipboard.writeText(s); toast(t('copied')); } catch { toast(t('copyFail')); } }
-const pageUrl = h => location.href.split('#')[0] + (h ? '#' + h : '');
+// A copy hosted elsewhere names its public address in <meta name="xgame:home">. It cannot reach X or refresh itself.
+const home = $('meta[name="xgame:home"]')?.content || '';
+const pageUrl = h => (home || location.href.split('#')[0]) + (h ? '#' + h : '');
 
 /* ── list ── */
 function list() {
@@ -102,7 +104,7 @@ function card(g) {
 }
 function renderGrid() {
   const a = list(); hidePop();
-  $('#count').textContent = t('count', a.length);
+  $('#count').innerHTML = esc(t('count', a.length)) + (f.model === 'ada' ? ` <b>${esc(t('adaNote'))}</b>` : '');
   $('#grid').innerHTML = a.length ? a.slice(0, shown).map(card).join('') : `<div class="empty"><p>${t('none')}</p><button class="btn" id="reset" type="button">${t('reset')}</button></div>`;
   $('#more').hidden = a.length <= shown; $('#more').textContent = t('more', Math.min(24, a.length - shown));
 }
@@ -209,7 +211,7 @@ addEventListener('hashchange', () => openGame(location.hash.slice(1), false));
 
 /* ── live data ── */
 async function load() {
-  const r = await fetch('data/games.json?t=' + Math.floor(Date.now() / 6e4)); if (!r.ok) throw new Error(r.status);
+  const r = await fetch('data/games.json' + (home ? '' : '?t=' + Math.floor(Date.now() / 6e4))); if (!r.ok) throw new Error(r.status);
   const d = await r.json(); const changed = d.updatedAt !== data.updatedAt;
   if (changed) { data = d; rerank(); } return changed;
 }
@@ -233,7 +235,7 @@ async function sync() {
   toast(n ? t('synced', n) : t('syncNo'));
   b.disabled = false; b.classList.remove('busy'); b.querySelector('span').textContent = t('sync');
 }
-setInterval(async () => { if (document.hidden || dlg.open) return; try { if (await load()) { renderAll(); toast(t('updated')); } } catch {} }, 6e5);
+setInterval(async () => { if (home || document.hidden || dlg.open) return; try { if (await load()) { renderAll(); toast(t('updated')); } } catch {} }, 6e5);
 
 /* ── night city behind the billboard ── */
 const city = $('#city'), cx = city.getContext('2d'); let drops = [], back = null, raf = 0;
@@ -268,7 +270,7 @@ if (!matchMedia('(prefers-reduced-motion:reduce)').matches) new IntersectionObse
 /* ── wiring ── */
 function renderAll() {
   document.documentElement.lang = zh() ? 'zh-CN' : 'en'; $('#lang').textContent = zh() ? 'EN' : '中文';
-  $$('[data-t]').forEach(e => e.textContent = t(e.dataset.t));
+  $$('[data-t]').forEach(e => e.textContent = t(home && e.dataset.t === 'lead' ? 'leadCopy' : e.dataset.t)); $('#sync').hidden = !!home;
   $('#fresh').textContent = data.updatedAt ? t('fresh', stamp(data.updatedAt)) : '';
   $('#foot').innerHTML = `<p>${t('f1')}</p><p>${t('f2')}</p><p>${t('f3')}</p>`; $('#webview').hidden = !inApp;
   renderTools(); renderGrid(); renderBoard(); renderStats(); renderGuide();

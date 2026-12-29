@@ -14,7 +14,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 var(--text);overflow-x:clip}
-h1,h2,h3{font-family:var(--head);font-weight:700;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--head);font-weight:700;margin:0;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin-bottom:24px}
 a{color:var(--ice)}
 img{max-width:100%;display:block}
@@ -80,11 +80,12 @@ h1{font-size:clamp(34px,4.4vw,54px);line-height:1.08}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chips button[aria-pressed=true] span{color:#4a5078}
 .sw{width:12px;height:12px;background:var(--c);flex:none}
-.count{margin:18px 0 14px;color:var(--mute);font-size:15px}
+.count{margin:18px 0 14px;color:var(--mute);font-size:15px}.count b{color:var(--ink);font-weight:500}
 
 /* cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:20px}
 .card{position:relative;display:flex;flex-direction:column;background:var(--panel);clip-path:polygon(0 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%)}
+.shot,.pic{text-decoration:none}
 .shot{position:relative;display:block;aspect-ratio:16/9;background:#05060c;overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
 .shot::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#0000 0 2px,#0006 2px 4px);opacity:0;transition:opacity .2s}
@@ -94,7 +95,7 @@ h1{font-size:clamp(34px,4.4vw,54px);line-height:1.08}
 .card:hover .play,.shot:focus-visible .play{transform:none}
 .rank{position:absolute;left:0;top:0;z-index:1;background:var(--acid);color:#111207;font:700 17px/1 var(--head);padding:7px 14px 7px 9px;clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%)}
 .flag{position:absolute;right:0;top:0;z-index:1;background:#0a0c16e6;font-size:13px;line-height:1;padding:8px 10px}
-.noshot{width:100%;height:100%;display:grid;place-items:center;text-align:center;padding:12px;font:700 24px/1.1 var(--head);color:var(--mute)}
+.noshot{word-break:keep-all;width:100%;height:100%;display:grid;place-items:center;text-align:center;padding:12px;font:700 24px/1.1 var(--head);color:var(--mute)}
 .body{padding:14px 14px 12px;display:flex;flex-direction:column;flex:1;gap:6px}
 .body h3{font-size:19px;line-height:1.25}
 .body h3 button{all:unset;cursor:pointer}
@@ -116,7 +117,7 @@ h1{font-size:clamp(34px,4.4vw,54px);line-height:1.08}
 .empty{grid-column:1/-1;padding:60px 16px;text-align:center;border:1px dashed var(--line2)}
 
 /* hover card */
-.pop{position:fixed;z-index:30;width:min(380px,calc(100vw - 24px));background:#0c0f1ffa;border:1px solid var(--acid);padding:16px 18px;pointer-events:none;box-shadow:0 18px 50px #000c;font-size:15px;line-height:1.55}
+.pop{position:fixed;z-index:30;width:min(380px,calc(100vw - 24px));background:#0c0f1f;border:1px solid var(--acid);padding:16px 18px;pointer-events:none;box-shadow:0 18px 50px #000c;font-size:15px;line-height:1.55}
 .pop h4,.sheet h4{margin:12px 0 2px;font-size:14px;color:var(--acid)}
 .pop p{margin:0}
 .pop .t{font:700 20px/1.2 var(--head)}
@@ -193,9 +194,9 @@ th{color:var(--mute);font-weight:500}td.num,th.num{text-align:right}
   .two,.charts{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:720px){
-  .top{gap:8px;flex-wrap:wrap}.top nav{order:3;width:100%;margin:0}.top nav a{padding:6px 12px 6px 0}.tools{margin-left:auto}
-  html{scroll-padding-top:116px}
-  .tools button{padding:0 10px}
+  .top{gap:6px 8px;flex-wrap:wrap}.top nav{order:3;width:100%;margin:0}.top nav a{padding:6px 14px 6px 0}.tools{margin-left:auto;gap:6px}
+  html{scroll-padding-top:116px}.logo{font-size:20px}
+  .tools button{padding:0 9px;font-size:14px;gap:6px}
   .bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar input{grid-column:1/-1}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sheet .cols2{grid-template-columns:minmax(0,1fr)}
