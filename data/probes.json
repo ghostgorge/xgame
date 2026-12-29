@@ -1,32 +1,16 @@
 {
- "cloudsea-four-realms": {
-  "at": "2026-12-29T07:01:00.447Z",
-  "xq": 8.52,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131673251663228928/img/A7FS1vA68tyWkdPD.jpg",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
-  "fails": 0
- },
- "corvin-56": {
-  "at": "2026-12-29T06:53:59.741Z",
-  "xq": 6.31,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131719543563137024/img/VitzQOX2C9AradYQ.jpg",
-  "http": 200,
-  "title": "Corvin ’56",
-  "canvas": true,
-  "text": "BUDAPEST · 4 NOVEMBER 1956 CORVIN START GAME CONTROLS SETTINGS LEADERBOARD HISTORY BEST WAVE — BEST SCORE — EN / HU",
-  "text2": "",
-  "webgpu": false,
-  "mb": 33.9,
-  "challenge": false,
+ "404-dino": {
+  "at": "2026-12-29T09:47:41.023Z",
+  "xq": 8.92,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2135251542999764992/img/AyEq2-rR8whxFE9r.jpg",
+  "http": 404,
   "ok": true,
   "guarded": false,
   "err": "",
   "fails": 0
  },
  "aegis": {
-  "at": "2026-12-29T06:58:25.706Z",
+  "at": "2026-12-29T09:47:40.054Z",
   "http": 200,
   "title": "AEGIS",
   "canvas": true,
@@ -40,8 +24,16 @@
   "err": "",
   "fails": 0
  },
+ "afterlight": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:37.096Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "aftershock": {
-  "at": "2026-12-29T06:48:52.164Z",
+  "at": "2026-12-29T09:47:37.139Z",
   "xq": 9.47,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg",
   "http": 200,
@@ -60,33 +52,44 @@
   "fails": 0
  },
  "aftertide": {
-  "at": "2026-12-29T06:54:36.201Z",
+  "at": "2026-12-29T09:47:38.908Z",
   "xq": 7.87,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132171111039451136/img/yXh6raV6cvr6gz7e.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
- },
- "heaven-and-earth": {
-  "at": "2026-12-29T06:51:13.539Z",
-  "xq": 9.49,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2132505242944364544/img/RzR6vGH_lvUPaPG2.jpg",
+  "ok": true,
   "http": 200,
-  "title": "HEAVEN AND EARTH | Astrocade",
-  "canvas": false,
-  "text": "HEAVEN AND EARTH - Free Online Game on Astrocade alex Browse their games Follow Scores 20 6 8 Favorite Explore Feed Get App Sign In",
-  "text2": "",
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
+ "apex-nordschleife": {
+  "at": "2026-12-29T09:47:40.821Z",
+  "xq": 9.1,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132185163081650177/img/IHn9Rqfc7g7dJ8MA.jpg",
+  "http": 200,
+  "title": "APEX · Nordschleife",
+  "canvas": true,
+  "text": "APEX TIME TRIAL Logbook 360° Hear a run NÜRBURGRING, GERMANY NORDSCHLEIFE Full lap · 20.832 km Dry Solo Training SELECT CAR BMW M4 CS Porsche 911 GT3 RS BMW M5 CS 3.0L I6 550 PS 3.4 s 0–100 302 km/h 1,760 kg Guided Sport Sim Light steering help · Auto brake Gold 8:21.939 · Silver 8:44.193 · Bronze 9:23.755 START DRIVING",
+  "text2": "APEX Preparing circuit Press / in Settings to find any setting.",
   "webgpu": false,
-  "mb": 14.6,
+  "mb": 16.7,
+  "lq": 0.48,
+  "shotAt": "2026-12-29T06:57:58.178Z",
   "challenge": false,
   "ok": true,
   "guarded": false,
   "err": "",
   "fails": 0
  },
+ "apex-san-francisco": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:39.237Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "arrakeen": {
-  "at": "2026-12-29T06:49:08.911Z",
+  "at": "2026-12-29T09:47:37.287Z",
   "xq": 8.56,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2136469674220990464/img/81uvn3X-4LPam9jF.jpg",
   "http": 200,
@@ -105,7 +108,7 @@
   "fails": 0
  },
  "ashen-bell-iii": {
-  "at": "2026-12-29T06:49:19.474Z",
+  "at": "2026-12-29T09:47:38.005Z",
   "xq": 8.18,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133284509659377665/img/5D0QQG96-oaC5HsD.jpg",
   "http": 200,
@@ -121,17 +124,19 @@
   "err": "",
   "fails": 0
  },
- "samurai-kitten-ashen-pass": {
-  "at": "2026-12-29T06:54:29.160Z",
-  "xq": 8.26,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131965098352910336/img/kiKAS94MhfU7Pb-i.jpg",
+ "ashes-of-heaven-the-siege": {
+  "at": "2026-12-29T09:47:40.962Z",
+  "xq": 9.29,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132075694003986432/img/Z2byNtGh7HqYnggI.jpg",
   "http": 200,
-  "title": "Samurai Kitten: Ashen Pass",
-  "canvas": false,
-  "text": "Ashen Pass A sword-duel game. You fight a demon called Suiren. Play the demo Watch the trailer For your Sekiro itch Perfect deflects Tap guard just before each cut lands. Deflects wear down her posture. When it breaks, you can finish her. Mikiri counters Step into a thrust to counter it. Jump over a sweep, then jump again in the air to kick her in the head. Issen Attack just before her blade lands and you deal greater damage. Mistime it and you get hit. Suiren The boss you fight in the demo. It took a few tries Watch the fight Controls L2 L1 R2 R1 PS L1 Deflect · Hold to guard D-pad up Heal Left stick Move Options Pause R1 Attack Heal · Talk Step · Hold to run Jump Right stick Look · Press to lock on Esc W E R A S D Shift Space Esc Pause W A S D Move Shift Step · Hold to run E Talk R Heal Space Jump Left click Attack Middle click Lock on Right click Deflect · Hold to guard Move Look PS5 controller Keyboard and mouse Attack R1 Left click Deflect L1 Right click Guard Hold L1 Hold right click Step Shift Run Hold Hold Shift Jump Space Heal or D-pad up R Move Left stick W A S D Look Right stick Mouse Lock on Press right stick Middle click Talk E Pause Options Esc Why I’m making this I’m a huge Sekiro fan. I’ve spent more than 200 hours on that game alone. I’ve also been learning game development, and I wanted a Sekiro-inspired game of my own, with all the things I love about its combat: the rhythm, the deflects, the Mikiri counter. So I’m building one. Most sword games are pretty serious. I wanted mine to be fun, and a bit odd, so you’d remember it. Then I thought of the knight kitten meme. She’s so cute that I had to bring her into the game, and now a samurai kitten is the main hero. Daniel Can you beat Suiren with an S rank? She can hit you once. No healing, and no coming ",
+  "title": "Ashes of Heaven • The Siege",
+  "canvas": true,
+  "text": "ASHES OF HEAVEN LIGHTING THE HORIZON ASHES OF HEAVEN Cinematic Free roam I The Gathering 00:00/ 01:52 1× 0.25× 0.5× 1× Normal 1.5× 2× 4× 8× Time-lapse 16× Time-lapse",
   "text2": "",
-  "webgpu": false,
-  "mb": 0.8,
+  "webgpu": true,
+  "mb": 0.4,
+  "lq": 5.04,
+  "shotAt": "2026-12-29T06:58:45.975Z",
   "challenge": false,
   "ok": true,
   "guarded": false,
@@ -139,7 +144,7 @@
   "fails": 0
  },
  "ashes-of-the-bells": {
-  "at": "2026-12-29T06:54:37.617Z",
+  "at": "2026-12-29T09:47:38.347Z",
   "xq": 8.56,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135130881719144448/img/TKaAE5umZcp8OONd.jpg",
   "http": 200,
@@ -156,16 +161,17 @@
   "fails": 0
  },
  "astra-boy-sky-circuit": {
-  "at": "2026-12-29T06:57:04.414Z",
+  "at": "2026-12-29T09:47:39.635Z",
   "xq": 8.71,
   "media": "https://pbs.twimg.com/ext_tw_video_thumb/2131547879193837568/pu/img/l0kTEMnol1SjYRj5.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "barovia": {
-  "at": "2026-12-29T06:50:55.685Z",
+  "at": "2026-12-29T09:47:37.804Z",
   "xq": 8.2,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131793361056980993/img/oR6GUcKJ9d2xbr8j.jpg",
   "http": 200,
@@ -182,20 +188,47 @@
   "fails": 0
  },
  "below-the-radar": {
-  "at": "2026-12-29T06:57:50.938Z",
+  "at": "2026-12-29T09:47:40.479Z",
   "xq": 9.57,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135158415940849664/img/OlzYu1DUF_9FHAy4.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "bite-size-town": {
   "at": "2026-12-29T07:01:50.939Z",
+  "fails": 0,
+  "ok": true
+ },
+ "black-ice": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:41.147Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
+ "black-rain-requiem": {
+  "at": "2026-12-29T09:47:37.198Z",
+  "xq": 8.81,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg",
+  "http": 200,
+  "title": "BLACK RAIN | Requiem",
+  "canvas": true,
+  "text": "REQUIEM WAVE 01 12 INFECTED 100 Q 2 30 150 VXR-30 AUTO DEPLOY CLICK TO START",
+  "text2": "",
+  "webgpu": false,
+  "mb": 8.6,
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
   "fails": 0
  },
  "blackout-district": {
-  "at": "2026-12-29T06:51:10.147Z",
+  "at": "2026-12-29T09:47:37.936Z",
   "xq": 8.98,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135110667371773952/img/WBTUbnfLEjafSwAl.jpg",
   "http": 200,
@@ -213,8 +246,46 @@
   "err": "",
   "fails": 0
  },
+ "blacktide": {
+  "at": "2026-12-29T09:47:37.710Z",
+  "xq": 9.64,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4.jpg",
+  "http": 200,
+  "title": "BLACKTIDE　黒帆の決闘",
+  "canvas": true,
+  "text": "",
+  "text2": "",
+  "webgpu": false,
+  "mb": 21.2,
+  "lq": 9.64,
+  "shotAt": "2026-12-29T06:49:29.138Z",
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
+  "fails": 0
+ },
+ "bonjour-high": {
+  "at": "2026-12-29T09:47:38.181Z",
+  "xq": 8.78,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131875415970951168/img/JoqSZzqn47tUgq-O.jpg",
+  "http": 200,
+  "title": "Bonjour/High — Mont Royal, Montréal",
+  "canvas": true,
+  "text": "",
+  "text2": "Beat the clock to Dorchester Square",
+  "webgpu": false,
+  "mb": 0,
+  "lq": 9.47,
+  "shotAt": "2026-12-29T06:52:59.219Z",
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
+  "fails": 0
+ },
  "break": {
-  "at": "2026-12-29T06:50:57.308Z",
+  "at": "2026-12-29T09:47:38.291Z",
   "xq": 9.32,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131776180252798976/img/DwU4_eehGQIPfBN0.jpg",
   "http": 200,
@@ -232,8 +303,16 @@
   "err": "",
   "fails": 0
  },
+ "breakwater": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:37.819Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "breakwater-skyfall": {
-  "at": "2026-12-29T06:53:52.259Z",
+  "at": "2026-12-29T09:47:38.405Z",
   "xq": 8.15,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131833009167097856/img/aQ9-hEbf4YE5-ieW.jpg",
   "http": 200,
@@ -252,16 +331,17 @@
   "fails": 0
  },
  "brrrrt": {
-  "at": "2026-12-29T07:00:20.964Z",
+  "at": "2026-12-29T09:47:41.254Z",
   "xq": 8.11,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135179647092441089/img/_KqZkEghb5O_jNJL.jpg",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
-  "fails": 0
+  "http": 200,
+  "ok": true,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "caldera-quay": {
-  "at": "2026-12-29T06:54:34.353Z",
+  "at": "2026-12-29T09:47:39.076Z",
   "xq": 7.64,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131641647280889856/img/yNRfKkvYdl_ouN41.jpg",
   "http": 200,
@@ -280,25 +360,81 @@
   "fails": 0
  },
  "catch-the-starship": {
-  "at": "2026-12-29T06:55:20.912Z",
+  "at": "2026-12-29T09:47:39.163Z",
   "xq": 9.07,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135182091063099392/img/1CmLdLIX6K6iLu-x.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
+ "changfeng": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:37.997Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
+ "citadel-downhill": {
+  "at": "2026-12-29T09:47:38.033Z",
+  "xq": 9.24,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131632034044928000/img/_rzxgLWmjku3NAx7.jpg",
+  "http": 200,
+  "title": "Citadel Downhill",
+  "canvas": true,
+  "text": "0:00.00 0 ×1 LMB trick RMB spin / flip + a direction A D carve & slide SPACE hop RMB transfer W pedal S brake A D steer S + A/D slide SPACE hop SHIFT pump LMB trick RMB spin / flip TAB controls SHIFT pump pedal W A S D steer · S brake SPACE hop L R trick · spin Descent · Time Attack Descent · Flow Score Endless Alpine Flow ↑ ↓ Choose ENTER Ride TAB Controls Lighting the valley…",
+  "text2": "",
+  "webgpu": true,
+  "mb": 159.2,
+  "lq": 7.27,
+  "shotAt": "2026-12-29T06:51:38.914Z",
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
   "fails": 0
  },
  "cloudfall": {
-  "at": "2026-12-29T07:01:29.955Z",
+  "at": "2026-12-29T09:47:41.521Z",
   "xq": 7.85,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135528271987245056/img/-D5UNKKwiANhI1p4.jpg",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
+  "http": 200,
+  "ok": true,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
+ "cloudsea-four-realms": {
+  "at": "2026-12-29T09:47:40.941Z",
+  "xq": 8.52,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131673251663228928/img/A7FS1vA68tyWkdPD.jpg",
+  "http": 200,
+  "ok": true,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
+ "corvin-56": {
+  "at": "2026-12-29T09:47:38.969Z",
+  "xq": 6.31,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131719543563137024/img/VitzQOX2C9AradYQ.jpg",
+  "http": 200,
+  "title": "Corvin ’56",
+  "canvas": true,
+  "text": "BUDAPEST · 4 NOVEMBER 1956 CORVIN START GAME CONTROLS SETTINGS LEADERBOARD HISTORY BEST WAVE — BEST SCORE — EN / HU",
+  "text2": "",
+  "webgpu": false,
+  "mb": 33.9,
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
   "fails": 0
  },
  "costco-run": {
-  "at": "2026-12-29T06:53:43.541Z",
+  "at": "2026-12-29T09:47:39.739Z",
   "xq": 8.96,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133734483811545088/img/VpHJ82aLMMQcIXww.jpg",
   "http": 200,
@@ -318,27 +454,11 @@
  },
  "critterz": {
   "at": "2026-12-29T06:59:21.712Z",
-  "fails": 0
- },
- "vespers-of-the-drowned": {
-  "at": "2026-12-29T06:48:52.166Z",
-  "xq": 8.87,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg",
-  "http": 200,
-  "title": "Vespers of the Drowned",
-  "canvas": true,
-  "text": "3 R Vesper Flask 0 Odran, the Sunken Abbot Kindle the three blue flames · 0 / 3 Vespers of the Drowned",
-  "text2": "3 R Vesper Flask 0 Odran, the Sunken Abbot Kindle the three blue flames · 0 / 3 The Sunken Choir COURTYARD OF THE PENITENT",
-  "webgpu": false,
-  "mb": 0,
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
+  "fails": 0,
+  "ok": true
  },
  "dead-air": {
-  "at": "2026-12-29T06:55:55.704Z",
+  "at": "2026-12-29T09:47:39.687Z",
   "xq": 9,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132291079873728512/img/iyQAFxM_7Tlc9M8e.jpg",
   "http": 200,
@@ -357,7 +477,7 @@
   "fails": 0
  },
  "duskward": {
-  "at": "2026-12-29T06:48:56.992Z",
+  "at": "2026-12-29T09:47:37.143Z",
   "xq": 9.23,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132579645832970240/img/5w6ClhyayPlm0DEM.jpg",
   "http": 200,
@@ -376,7 +496,7 @@
   "fails": 0
  },
  "duskward-2-x": {
-  "at": "2026-12-29T06:49:36.441Z",
+  "at": "2026-12-29T09:47:37.598Z",
   "xq": 8.21,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131509959821312000/img/aBGJ1XG95zbKo428.jpg",
   "http": 200,
@@ -395,25 +515,27 @@
   "fails": 0
  },
  "emberfall-hollow": {
-  "at": "2026-12-29T06:52:15.224Z",
+  "at": "2026-12-29T09:47:38.723Z",
   "xq": 7.95,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131299618428260352/img/neqAxd6PoPovRNNR.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "empty": {
-  "at": "2026-12-29T06:52:07.483Z",
+  "at": "2026-12-29T09:47:38.666Z",
   "xq": 9.62,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131594808678547457/img/DKyibOACPsQHdksk.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "fall-up": {
-  "at": "2026-12-29T06:53:19.101Z",
+  "at": "2026-12-29T09:47:38.348Z",
   "xq": 9.36,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135870541282025472/img/r3KZEzQayHqwBAtc.jpg",
   "http": 200,
@@ -432,7 +554,7 @@
   "fails": 0
  },
  "fayfa-rush": {
-  "at": "2026-12-29T06:49:37.481Z",
+  "at": "2026-12-29T09:47:38.076Z",
   "xq": 9.69,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132918674063273985/img/5Hcb1s0eTcyxd_UL.jpg",
   "http": 200,
@@ -449,7 +571,7 @@
   "fails": 0
  },
  "finalissima": {
-  "at": "2026-12-29T06:59:34.442Z",
+  "at": "2026-12-29T09:47:43.236Z",
   "xq": 9.22,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133952463631728640/img/Flmv1Sm62-tBXynG.jpg",
   "http": 200,
@@ -467,27 +589,8 @@
   "err": "",
   "fails": 0
  },
- "storm-run": {
-  "at": "2026-12-29T06:50:29.209Z",
-  "xq": 9.11,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131814774266892288/img/YCcyCIjUpO-GNZiL.jpg",
-  "http": 200,
-  "title": "Storm Run",
-  "canvas": true,
-  "text": "W S throttle · A D steer · C wheel · Pass left of the light",
-  "text2": "",
-  "webgpu": false,
-  "mb": 3.4,
-  "lq": 7.71,
-  "shotAt": "2026-12-29T06:50:29.209Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
- },
  "fledge": {
-  "at": "2026-12-29T07:01:48.540Z",
+  "at": "2026-12-29T09:47:41.726Z",
   "xq": 1.81,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135172925116542976/img/kgXdxiV20ljrd7lr.jpg",
   "http": 200,
@@ -506,7 +609,7 @@
   "fails": 0
  },
  "flyboard-nova-marina": {
-  "at": "2026-12-29T06:51:22.181Z",
+  "at": "2026-12-29T09:47:38.288Z",
   "xq": 8.57,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134230077055627264/img/75Ny2-4Ykd0yv8hb.jpg",
   "http": 200,
@@ -523,7 +626,7 @@
   "fails": 0
  },
  "fold-town": {
-  "at": "2026-12-29T06:59:33.268Z",
+  "at": "2026-12-29T09:47:40.408Z",
   "xq": 7.78,
   "media": "https://pbs.twimg.com/media/HaQ-bp3WAAAxHzx.jpg",
   "http": 200,
@@ -541,8 +644,16 @@
   "err": "",
   "fails": 0
  },
+ "formula-racer": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:37.911Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "fortsembly": {
-  "at": "2026-12-29T06:49:15.257Z",
+  "at": "2026-12-29T09:47:37.645Z",
   "xq": 7.12,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132179197447589888/img/7iFQsDxzG6-_To-p.jpg",
   "http": 200,
@@ -558,36 +669,26 @@
   "err": "",
   "fails": 0
  },
+ "foundry-shift": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:40.701Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "foxfire": {
-  "at": "2026-12-29T07:00:11.088Z",
+  "at": "2026-12-29T09:47:41.625Z",
   "xq": 8.79,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133662272971038720/img/bMH9X0SBmXkCQ8Z7.jpg",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
-  "fails": 0
- },
- "stellar-prompt": {
-  "at": "2026-12-29T06:56:16.061Z",
-  "xq": 8.93,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131600421928210432/img/WPJ5qoOWF6AetvEu.jpg",
   "http": 200,
-  "title": "星のプロンプト | ChatGPTモデルをモチーフにした星霊召喚ゲーム",
-  "canvas": true,
-  "text": "遊び方 一覧へ モデル図鑑 0 / 12 星のプロンプト STELLAR PROMPT GPT-6.3 Astra UR星を編む歌姫 アリア 1回召喚 10連召喚 ✧ 初回10連は UR 確定 ✧",
-  "text2": "",
-  "webgpu": false,
-  "mb": 0.2,
-  "lq": 9.42,
-  "shotAt": "2026-12-29T06:56:16.061Z",
-  "challenge": false,
   "ok": true,
-  "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "guarded": false
  },
  "gpt-tricky": {
-  "at": "2026-12-29T06:56:09.444Z",
+  "at": "2026-12-29T09:47:39.760Z",
   "xq": 9.41,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132161609896452096/img/l4orwePOKkeU8YUm.jpg",
   "http": 200,
@@ -606,16 +707,17 @@
   "fails": 0
  },
  "guizang-isle": {
-  "at": "2026-12-29T06:49:39.621Z",
+  "at": "2026-12-29T09:47:37.894Z",
   "xq": 8.76,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "half-breath": {
-  "at": "2026-12-29T06:51:59.143Z",
+  "at": "2026-12-29T09:47:37.982Z",
   "xq": 8.66,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2136505145257050112/img/jmC7CYE8AwHdsAuN.jpg",
   "http": 200,
@@ -631,17 +733,26 @@
   "err": "",
   "fails": 0
  },
- "hard-dock": {
-  "at": "2026-12-29T06:59:25.386Z",
-  "xq": 7.83,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2132027709135966208/img/H0be6KqG-btil5pp.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
+ "hanami-gp": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:41.007Z",
+  "guarded": false,
+  "ok": true,
   "fails": 0
  },
+ "hard-dock": {
+  "at": "2026-12-29T09:47:40.499Z",
+  "xq": 7.83,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132027709135966208/img/H0be6KqG-btil5pp.jpg",
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
  "harrow": {
-  "at": "2026-12-29T06:53:12.083Z",
+  "at": "2026-12-29T09:47:38.898Z",
   "xq": 6.44,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135205470709194752/img/y1LBmorc2WNOVy0D.jpg",
   "http": 200,
@@ -659,12 +770,38 @@
   "err": "",
   "fails": 0
  },
- "hollow-wake-2-0": {
-  "at": "2026-12-29T06:49:38.525Z",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
+ "heaven-and-earth": {
+  "at": "2026-12-29T09:47:38.100Z",
+  "xq": 9.49,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132505242944364544/img/RzR6vGH_lvUPaPG2.jpg",
+  "http": 200,
+  "title": "HEAVEN AND EARTH | Astrocade",
+  "canvas": false,
+  "text": "HEAVEN AND EARTH - Free Online Game on Astrocade alex Browse their games Follow Scores 20 6 8 Favorite Explore Feed Get App Sign In",
+  "text2": "",
+  "webgpu": false,
+  "mb": 14.6,
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
   "fails": 0
+ },
+ "hell-yeah-knights-on-bikes": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:38.397Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
+ "hollow-wake-2-0": {
+  "at": "2026-12-29T09:47:37.979Z",
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "hyakuya-frontline-raimei": {
   "at": "2026-12-29T06:56:13.542Z",
@@ -686,53 +823,37 @@
   "fails": 0
  },
  "infinite-blade-realm": {
-  "at": "2026-12-29T06:58:39.445Z",
+  "at": "2026-12-29T09:47:40.591Z",
   "xq": 9.44,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133234533105532929/img/rrj_NwsJ2tEBg9-E.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "istanbul-ferry-captain": {
-  "at": "2026-12-29T07:01:16.011Z",
+  "at": "2026-12-29T09:47:41.688Z",
   "xq": 9.12,
   "media": "https://pbs.twimg.com/media/HaOnyTvXkAANMnk.jpg?name=orig",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
-  "fails": 0
+  "http": 200,
+  "ok": true,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "jeep-pass": {
-  "at": "2026-12-29T06:52:56.089Z",
+  "at": "2026-12-29T09:47:38.582Z",
   "xq": 9.62,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131742245074432000/img/eNFvlTGCa0-vHVIG.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
- },
- "submerged-sun": {
-  "at": "2026-12-29T06:56:06.381Z",
-  "xq": 6.75,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg",
-  "http": 200,
-  "title": "沉海金沙 · 海底遗迹探索",
-  "canvas": true,
-  "text": "THE SUBMERGED SUN 潜入水下 准备水下洞穴 · 15% 操作指引 音乐 沉海金沙 THE SUBMERGED SUN 01 太阳神鸟 沿洞壁的微光前游 音乐 · 待机 画质 · 高 材质 · 原贴图 自由观察 E F 互动 古物正在低语 文物 E 聆听 EN",
-  "text2": "THE SUBMERGED SUN 潜入水下 构建水下世界 · 9% 操作指引 音乐 沉海金沙 THE SUBMERGED SUN 01 太阳神鸟 穿过青铜面具的眼眶 音乐 · 待机 画质 · 高 材质 · 原贴图 自由观察 E 0 / 4 太阳神鸟 F 互动 古物正在低语 文物 E 聆听 EN",
-  "webgpu": false,
-  "mb": 404.2,
-  "lq": 7.28,
-  "shotAt": "2026-12-29T06:56:06.381Z",
-  "challenge": false,
   "ok": true,
-  "guarded": false,
+  "http": 200,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "guarded": false
  },
  "keyboard-skies": {
-  "at": "2026-12-29T06:53:39.441Z",
+  "at": "2026-12-29T09:47:38.462Z",
   "xq": 8.91,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131587495804706816/img/g3b5ZpwfANYBLIso.jpg",
   "http": 200,
@@ -749,34 +870,37 @@
   "fails": 0
  },
  "kirino-gokart": {
-  "at": "2026-12-29T06:56:59.479Z",
+  "at": "2026-12-29T09:47:39.029Z",
   "xq": 9.61,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133500158315028481/img/GKdWXgtBAIa3HPQm.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "konbini": {
-  "at": "2026-12-29T06:55:49.719Z",
+  "at": "2026-12-29T09:47:39.012Z",
   "xq": 9.27,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131696526909190145/img/EIOlxABcZnxhYgSt.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "kowloon-afterimage": {
-  "at": "2026-12-29T06:55:35.323Z",
+  "at": "2026-12-29T09:47:39.296Z",
   "xq": 8.99,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131690210455154688/img/BUflz1gRZR1kYm31.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "last-drop": {
-  "at": "2026-12-29T06:58:59.954Z",
+  "at": "2026-12-29T09:47:41.054Z",
   "xq": 9.55,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135774884840300544/img/2hxBe9vJnJnswCov.jpg",
   "http": 200,
@@ -794,27 +918,43 @@
   "err": "",
   "fails": 0
  },
- "shiftforge": {
-  "at": "2026-12-29T06:56:26.946Z",
-  "xq": 9.12,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131849892561883136/img/s31ucej9Wc5T6hBB.jpg",
+ "les-catalan-rooms": {
   "http": 200,
-  "title": "SHIFTFORGE",
-  "canvas": true,
-  "text": "MAP 01 OF 06 // MERIDIAN CORE SHIFTFORGE 02% STARTING RENDERER STAGE 1 / 6 RENDER ENGINE PHYSICS MERIDIAN CORE VFX & AUDIO MECHA RIG SHADER WARMUP Press F or T at any time to shift between Vehicle and Robot form without breaking stride.",
+  "err": "",
+  "at": "2026-12-29T09:47:40.964Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
+ "longboard-coast": {
+  "at": "2026-12-29T09:47:37.205Z",
+  "xq": 9.82,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2135279886877253632/img/DUlR3Rw4dM4nLVaM.jpg",
+  "http": 200,
+  "title": "Just a moment...",
+  "canvas": false,
+  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a716dc49a9285756 Performance and Security by Cloudflare Privacy",
   "text2": "",
   "webgpu": true,
-  "mb": 0,
-  "lq": 4.17,
-  "shotAt": "2026-12-29T06:56:26.946Z",
-  "challenge": false,
+  "mb": 0.2,
+  "lq": 1.19,
+  "shotAt": "2026-12-29T06:48:39.249Z",
+  "challenge": true,
   "ok": true,
   "guarded": false,
   "err": "",
   "fails": 0
  },
+ "lost-marbles-2": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:38.562Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "mossmere": {
-  "at": "2026-12-29T06:51:09.440Z",
+  "at": "2026-12-29T09:47:38.062Z",
   "http": 200,
   "title": "Mossmere · A Living Miniature",
   "canvas": true,
@@ -831,16 +971,17 @@
   "fails": 0
  },
  "mote": {
-  "at": "2026-12-29T06:58:36.394Z",
+  "at": "2026-12-29T09:47:41.287Z",
   "xq": 8.95,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135186324814524416/img/7g6GlRcz7E-YavJ6.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "mountain-king": {
-  "at": "2026-12-29T07:00:14.524Z",
+  "at": "2026-12-29T09:47:40.441Z",
   "xq": 9.19,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135752091037810688/img/HftGXvgGf3zH4Zks.jpg",
   "http": 200,
@@ -859,7 +1000,7 @@
   "fails": 0
  },
  "new-york-is-lava": {
-  "at": "2026-12-29T06:57:56.804Z",
+  "at": "2026-12-29T09:47:39.758Z",
   "xq": 9.43,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134174029128880128/img/-h_tYJH2qgxH0r0x.jpg",
   "http": 200,
@@ -878,7 +1019,7 @@
   "fails": 0
  },
  "night-cruise": {
-  "at": "2026-12-29T06:52:34.389Z",
+  "at": "2026-12-29T09:47:38.243Z",
   "xq": 8.39,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135404983936057344/img/CEgLYc4ihY7IQ_Ym.jpg",
   "http": 200,
@@ -895,7 +1036,7 @@
   "fails": 0
  },
  "no-flat-ground": {
-  "at": "2026-12-29T06:48:39.248Z",
+  "at": "2026-12-29T09:47:37.428Z",
   "xq": 8.89,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133249061633318912/img/lMe5F4_EOSSx9X-U.jpg",
   "http": 200,
@@ -913,27 +1054,8 @@
   "err": "",
   "fails": 0
  },
- "apex-nordschleife": {
-  "at": "2026-12-29T06:57:58.178Z",
-  "xq": 9.1,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2132185163081650177/img/IHn9Rqfc7g7dJ8MA.jpg",
-  "http": 200,
-  "title": "APEX · Nordschleife",
-  "canvas": true,
-  "text": "APEX TIME TRIAL Logbook 360° Hear a run NÜRBURGRING, GERMANY NORDSCHLEIFE Full lap · 20.832 km Dry Solo Training SELECT CAR BMW M4 CS Porsche 911 GT3 RS BMW M5 CS 3.0L I6 550 PS 3.4 s 0–100 302 km/h 1,760 kg Guided Sport Sim Light steering help · Auto brake Gold 8:21.939 · Silver 8:44.193 · Bronze 9:23.755 START DRIVING",
-  "text2": "APEX Preparing circuit Press / in Settings to find any setting.",
-  "webgpu": false,
-  "mb": 16.7,
-  "lq": 0.48,
-  "shotAt": "2026-12-29T06:57:58.178Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
- },
  "ocean-drive-racing": {
-  "at": "2026-12-29T07:00:55.707Z",
+  "at": "2026-12-29T09:47:40.988Z",
   "xq": 9.51,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135139625974870016/img/GhwyFTbORGTNl_yf.jpg",
   "http": 200,
@@ -949,17 +1071,16 @@
   "err": "",
   "fails": 0
  },
- "veloce-dubai": {
-  "at": "2026-12-29T06:53:33.055Z",
-  "xq": 9.59,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131656486694834176/img/6VfXkPidS-ppKXOE.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
+ "openshanshui": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:38.509Z",
+  "guarded": false,
+  "ok": true,
   "fails": 0
  },
  "overslop": {
-  "at": "2026-12-29T06:56:29.742Z",
+  "at": "2026-12-29T09:47:39.287Z",
   "xq": 8.11,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132512226367913984/img/9_vI6c5IQD3tGnGV.jpg",
   "http": 200,
@@ -979,10 +1100,11 @@
  },
  "palm-heat": {
   "at": "2026-12-29T06:53:39.441Z",
-  "fails": 0
+  "fails": 0,
+  "ok": true
  },
  "parallax": {
-  "at": "2026-12-29T06:52:53.072Z",
+  "at": "2026-12-29T09:47:38.622Z",
   "xq": 8.86,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132132789462220800/img/w1w8UGYXrJ1kN1to.jpg",
   "http": 200,
@@ -1001,35 +1123,17 @@
   "fails": 0
  },
  "parallel-park-public-shame": {
-  "at": "2026-12-29T06:59:20.936Z",
+  "at": "2026-12-29T09:47:40.535Z",
   "xq": 8.6,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134429533205843968/img/MjRbDw7r0GAyENkI.jpg",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
-  "fails": 0
- },
- "blacktide": {
-  "at": "2026-12-29T06:49:29.138Z",
-  "xq": 9.64,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4.jpg",
   "http": 200,
-  "title": "BLACKTIDE　黒帆の決闘",
-  "canvas": true,
-  "text": "",
-  "text2": "",
-  "webgpu": false,
-  "mb": 21.2,
-  "lq": 9.64,
-  "shotAt": "2026-12-29T06:49:29.138Z",
-  "challenge": false,
   "ok": true,
-  "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "guarded": false
  },
  "pocket-atlas": {
-  "at": "2026-12-29T06:57:21.647Z",
+  "at": "2026-12-29T09:47:39.169Z",
   "xq": 7.16,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131729044588613632/img/hMlw6_C6MwqnbeWy.jpg",
   "http": 200,
@@ -1048,7 +1152,7 @@
   "fails": 0
  },
  "pocket-qb": {
-  "at": "2026-12-29T06:56:28.592Z",
+  "at": "2026-12-29T09:47:39.025Z",
   "xq": 8.84,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131802809871839232/img/rl5aGdsyxaqVDiUY.jpg",
   "http": 200,
@@ -1066,8 +1170,16 @@
   "err": "",
   "fails": 0
  },
+ "port-solana": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:38.922Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "rage-room": {
-  "at": "2026-12-29T06:51:51.014Z",
+  "at": "2026-12-29T09:47:38.395Z",
   "xq": 8.46,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134046040240082944/img/bi4wxO-GxhwYSnpB.jpg",
   "http": 200,
@@ -1085,46 +1197,8 @@
   "err": "",
   "fails": 0
  },
- "trollvei-84-rallybench": {
-  "at": "2026-12-29T06:48:39.249Z",
-  "xq": 8.34,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135356309767696384/img/6xh1hfQEoimyyYJW.jpg",
-  "http": 200,
-  "title": "Trollvei 84: a rally stage in your browser",
-  "canvas": true,
-  "text": "This browser cannot show the stage It is drawn with WebGPU. On Linux these have it: Intel Chrome 144 or newer, from the 11th Core generation on NVIDIA Chrome 147 or newer on Wayland, driver 535 or newer Firefox only the Nightly version With any other card, AMD too, it has to be switched on. Open both addresses in Chrome, choose Enabled, then restart it: chrome://flags/#enable-unsafe-webgpu chrome://flags/#enable-vulkan Is yours on the list? Then turn on hardware acceleration in its settings and update the graphics driver. The graphics driver allows too few textures per shader. Try again Made by @matthewabides",
-  "text2": "",
-  "webgpu": true,
-  "mb": 217.8,
-  "lq": 7.02,
-  "shotAt": "2026-12-29T06:48:39.249Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
- },
- "longboard-coast": {
-  "at": "2026-12-29T06:48:39.249Z",
-  "xq": 9.82,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135279886877253632/img/DUlR3Rw4dM4nLVaM.jpg",
-  "http": 200,
-  "title": "Just a moment...",
-  "canvas": false,
-  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a716dc49a9285756 Performance and Security by Cloudflare Privacy",
-  "text2": "",
-  "webgpu": true,
-  "mb": 0.2,
-  "lq": 1.19,
-  "shotAt": "2026-12-29T06:48:39.249Z",
-  "challenge": true,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
- },
  "retraites-geantes": {
-  "at": "2026-12-29T06:55:49.102Z",
+  "at": "2026-12-29T09:47:39.027Z",
   "xq": 8.67,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132207617745326080/img/6es1XWc9afLVkxPn.jpg",
   "http": 200,
@@ -1142,34 +1216,18 @@
   "err": "",
   "fails": 0
  },
- "rms-titanic": {
-  "at": "2026-12-29T06:50:26.089Z",
-  "http": 200,
-  "title": "RMS Titanic — A Shipboard Walk",
-  "canvas": true,
-  "text": "R.M.S. TITANIC Preparing the ship…",
-  "text2": "RMS TITANIC Logbook 0 / 59 N E S W Boat Deck Starboard promenade W A S D Walk Look Shift Run Space Jump Deck plan M",
-  "webgpu": false,
-  "mb": 0.4,
-  "lq": 9.55,
-  "shotAt": "2026-12-29T06:50:26.089Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
- },
  "rubcraft": {
-  "at": "2026-12-29T06:56:22.261Z",
+  "at": "2026-12-29T09:47:38.456Z",
   "xq": 9.64,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132220461597503488/img/H_ikapNZw_u6G6Fl.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "ruhrside": {
-  "at": "2026-12-29T06:49:08.911Z",
+  "at": "2026-12-29T09:47:37.382Z",
   "xq": 9.13,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135101026130685952/img/LT-05zBRgQtU6yyU.jpg",
   "http": 200,
@@ -1187,8 +1245,25 @@
   "err": "",
   "fails": 0
  },
+ "samurai-kitten-ashen-pass": {
+  "at": "2026-12-29T09:47:38.366Z",
+  "xq": 8.26,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131965098352910336/img/kiKAS94MhfU7Pb-i.jpg",
+  "http": 200,
+  "title": "Samurai Kitten: Ashen Pass",
+  "canvas": false,
+  "text": "Ashen Pass A sword-duel game. You fight a demon called Suiren. Play the demo Watch the trailer For your Sekiro itch Perfect deflects Tap guard just before each cut lands. Deflects wear down her posture. When it breaks, you can finish her. Mikiri counters Step into a thrust to counter it. Jump over a sweep, then jump again in the air to kick her in the head. Issen Attack just before her blade lands and you deal greater damage. Mistime it and you get hit. Suiren The boss you fight in the demo. It took a few tries Watch the fight Controls L2 L1 R2 R1 PS L1 Deflect · Hold to guard D-pad up Heal Left stick Move Options Pause R1 Attack Heal · Talk Step · Hold to run Jump Right stick Look · Press to lock on Esc W E R A S D Shift Space Esc Pause W A S D Move Shift Step · Hold to run E Talk R Heal Space Jump Left click Attack Middle click Lock on Right click Deflect · Hold to guard Move Look PS5 controller Keyboard and mouse Attack R1 Left click Deflect L1 Right click Guard Hold L1 Hold right click Step Shift Run Hold Hold Shift Jump Space Heal or D-pad up R Move Left stick W A S D Look Right stick Mouse Lock on Press right stick Middle click Talk E Pause Options Esc Why I’m making this I’m a huge Sekiro fan. I’ve spent more than 200 hours on that game alone. I’ve also been learning game development, and I wanted a Sekiro-inspired game of my own, with all the things I love about its combat: the rhythm, the deflects, the Mikiri counter. So I’m building one. Most sword games are pretty serious. I wanted mine to be fun, and a bit odd, so you’d remember it. Then I thought of the knight kitten meme. She’s so cute that I had to bring her into the game, and now a samurai kitten is the main hero. Daniel Can you beat Suiren with an S rank? She can hit you once. No healing, and no coming ",
+  "text2": "",
+  "webgpu": false,
+  "mb": 0.8,
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
+  "fails": 0
+ },
  "shibuya-afterglow": {
-  "at": "2026-12-29T06:49:21.013Z",
+  "at": "2026-12-29T09:47:38.564Z",
   "xq": 8.92,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131953215507927041/img/BcopvcAuiC-Wjs-5.jpg",
   "http": 200,
@@ -1206,45 +1281,55 @@
   "err": "",
   "fails": 0
  },
- "ashes-of-heaven-the-siege": {
-  "at": "2026-12-29T06:58:45.975Z",
-  "xq": 9.29,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2132075694003986432/img/Z2byNtGh7HqYnggI.jpg",
+ "shiftforge": {
+  "at": "2026-12-29T09:47:40.440Z",
+  "xq": 9.12,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131849892561883136/img/s31ucej9Wc5T6hBB.jpg",
   "http": 200,
-  "title": "Ashes of Heaven • The Siege",
+  "title": "SHIFTFORGE",
   "canvas": true,
-  "text": "ASHES OF HEAVEN LIGHTING THE HORIZON ASHES OF HEAVEN Cinematic Free roam I The Gathering 00:00/ 01:52 1× 0.25× 0.5× 1× Normal 1.5× 2× 4× 8× Time-lapse 16× Time-lapse",
+  "text": "MAP 01 OF 06 // MERIDIAN CORE SHIFTFORGE 02% STARTING RENDERER STAGE 1 / 6 RENDER ENGINE PHYSICS MERIDIAN CORE VFX & AUDIO MECHA RIG SHADER WARMUP Press F or T at any time to shift between Vehicle and Robot form without breaking stride.",
   "text2": "",
   "webgpu": true,
-  "mb": 0.4,
-  "lq": 5.04,
-  "shotAt": "2026-12-29T06:58:45.975Z",
+  "mb": 0,
+  "lq": 4.17,
+  "shotAt": "2026-12-29T06:56:26.946Z",
   "challenge": false,
   "ok": true,
   "guarded": false,
   "err": "",
   "fails": 0
  },
+ "shuto-edenfall": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:37.629Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "silent-killer": {
-  "at": "2026-12-29T07:00:26.805Z",
+  "at": "2026-12-29T09:47:40.983Z",
   "xq": 8.48,
   "media": "https://pbs.twimg.com/media/HaGiJJmXkAEujTn.jpg?name=orig",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
-  "fails": 0
+  "http": 200,
+  "ok": true,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "skybreak": {
-  "at": "2026-12-29T06:57:54.293Z",
+  "at": "2026-12-29T09:47:39.694Z",
   "xq": 8.92,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131918717504335872/img/nHubTvwiBXnKDW5H.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "skyrift": {
-  "at": "2026-12-29T07:01:00.744Z",
+  "at": "2026-12-29T09:47:41.409Z",
   "xq": 9.44,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131673659756716032/img/2niblWv8OenoyKkI.jpg",
   "http": 200,
@@ -1262,8 +1347,16 @@
   "err": "",
   "fails": 0
  },
+ "skyrift-sky-city-racing": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:38.854Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "slopwater": {
-  "at": "2026-12-29T06:48:44.495Z",
+  "at": "2026-12-29T09:47:37.167Z",
   "xq": 7.91,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg",
   "http": 200,
@@ -1282,7 +1375,7 @@
   "fails": 0
  },
  "slopwater-opus-edition": {
-  "at": "2026-12-29T06:48:56.995Z",
+  "at": "2026-12-29T09:47:37.283Z",
   "http": 200,
   "title": "Slopwater (Opus 5.6 Edition)",
   "canvas": true,
@@ -1298,27 +1391,16 @@
   "err": "",
   "fails": 0
  },
- "bonjour-high": {
-  "at": "2026-12-29T06:52:59.219Z",
-  "xq": 8.78,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131875415970951168/img/JoqSZzqn47tUgq-O.jpg",
+ "smoov": {
   "http": 200,
-  "title": "Bonjour/High — Mont Royal, Montréal",
-  "canvas": true,
-  "text": "",
-  "text2": "Beat the clock to Dorchester Square",
-  "webgpu": false,
-  "mb": 0,
-  "lq": 9.47,
-  "shotAt": "2026-12-29T06:52:59.219Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
   "err": "",
+  "at": "2026-12-29T09:47:38.775Z",
+  "guarded": false,
+  "ok": true,
   "fails": 0
  },
  "snowbody": {
-  "at": "2026-12-29T06:50:37.968Z",
+  "at": "2026-12-29T09:47:37.456Z",
   "xq": 8.87,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135110170250477568/img/Pa032ERwqFY-OrcM.jpg",
   "http": 200,
@@ -1336,8 +1418,16 @@
   "err": "",
   "fails": 0
  },
+ "sora": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:41.530Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "soulgate": {
-  "at": "2026-12-29T07:00:45.728Z",
+  "at": "2026-12-29T09:47:41.550Z",
   "xq": 9.24,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135161564789362688/img/tCUQfm1z4PPHX1s3.jpg",
   "http": 200,
@@ -1355,36 +1445,18 @@
   "err": "",
   "fails": 0
  },
- "swingverse": {
-  "at": "2026-12-29T06:48:44.496Z",
-  "xq": 8.12,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg",
-  "http": 200,
-  "title": "swingverse",
-  "canvas": true,
-  "text": "SWINGVERSE 41% Building skyline… MADE WITH RENDERBOY",
-  "text2": "SWINGVERSE 57% Building skyline… MADE WITH RENDERBOY",
-  "webgpu": false,
-  "mb": 7.1,
-  "lq": 0.99,
-  "shotAt": "2026-12-29T06:48:44.496Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
- },
  "standing-rain": {
-  "at": "2026-12-29T06:56:59.168Z",
+  "at": "2026-12-29T09:47:38.689Z",
   "xq": 9.67,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135111637392580609/img/-u2wbd_AZ3oP9B8a.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "starglade": {
-  "at": "2026-12-29T06:48:44.496Z",
+  "at": "2026-12-29T09:47:37.442Z",
   "xq": 7.99,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132577123160530944/img/43rLrXrOKB5Un1E1.jpg",
   "http": 200,
@@ -1402,8 +1474,16 @@
   "err": "",
   "fails": 0
  },
+ "startup-kid": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:40.259Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "stay-tuned": {
-  "at": "2026-12-29T06:58:42.989Z",
+  "at": "2026-12-29T09:47:40.156Z",
   "xq": 8.98,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131618725178843136/img/tGtMniS1dnk1E1I4.jpg",
   "http": 200,
@@ -1421,17 +1501,37 @@
   "err": "",
   "fails": 0
  },
- "stillwater": {
-  "at": "2026-12-29T06:59:18.538Z",
-  "xq": 7.05,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131475624170590208/img/zIbB2gCy--W7H8qS.jpg",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
+ "stellar-prompt": {
+  "at": "2026-12-29T09:47:40.623Z",
+  "xq": 8.93,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131600421928210432/img/WPJ5qoOWF6AetvEu.jpg",
+  "http": 200,
+  "title": "星のプロンプト | ChatGPTモデルをモチーフにした星霊召喚ゲーム",
+  "canvas": true,
+  "text": "遊び方 一覧へ モデル図鑑 0 / 12 星のプロンプト STELLAR PROMPT GPT-6.3 Astra UR星を編む歌姫 アリア 1回召喚 10連召喚 ✧ 初回10連は UR 確定 ✧",
+  "text2": "",
+  "webgpu": false,
+  "mb": 0.2,
+  "lq": 9.42,
+  "shotAt": "2026-12-29T06:56:16.061Z",
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
   "fails": 0
  },
+ "stillwater": {
+  "at": "2026-12-29T09:47:40.097Z",
+  "xq": 7.05,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131475624170590208/img/zIbB2gCy--W7H8qS.jpg",
+  "http": 200,
+  "ok": true,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
  "storm-passage": {
-  "at": "2026-12-29T06:53:05.316Z",
+  "at": "2026-12-29T09:47:38.841Z",
   "xq": 8.47,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132182580501901312/img/m5gNH4z_zVkEdn31.jpg",
   "http": 200,
@@ -1447,8 +1547,27 @@
   "err": "",
   "fails": 0
  },
+ "storm-run": {
+  "at": "2026-12-29T09:47:38.231Z",
+  "xq": 9.11,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131814774266892288/img/YCcyCIjUpO-GNZiL.jpg",
+  "http": 200,
+  "title": "Storm Run",
+  "canvas": true,
+  "text": "W S throttle · A D steer · C wheel · Pass left of the light",
+  "text2": "",
+  "webgpu": false,
+  "mb": 3.4,
+  "lq": 7.71,
+  "shotAt": "2026-12-29T06:50:29.209Z",
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
+  "fails": 0
+ },
  "strada-passo-sera": {
-  "at": "2026-12-29T06:50:29.671Z",
+  "at": "2026-12-29T09:47:38.134Z",
   "xq": 7.46,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132242737642532864/img/OejPgoKIwyfmk3bb.jpg",
   "http": 200,
@@ -1466,8 +1585,27 @@
   "err": "",
   "fails": 0
  },
+ "submerged-sun": {
+  "at": "2026-12-29T09:47:39.401Z",
+  "xq": 6.75,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg",
+  "http": 200,
+  "title": "沉海金沙 · 海底遗迹探索",
+  "canvas": true,
+  "text": "THE SUBMERGED SUN 潜入水下 准备水下洞穴 · 15% 操作指引 音乐 沉海金沙 THE SUBMERGED SUN 01 太阳神鸟 沿洞壁的微光前游 音乐 · 待机 画质 · 高 材质 · 原贴图 自由观察 E F 互动 古物正在低语 文物 E 聆听 EN",
+  "text2": "THE SUBMERGED SUN 潜入水下 构建水下世界 · 9% 操作指引 音乐 沉海金沙 THE SUBMERGED SUN 01 太阳神鸟 穿过青铜面具的眼眶 音乐 · 待机 画质 · 高 材质 · 原贴图 自由观察 E 0 / 4 太阳神鸟 F 互动 古物正在低语 文物 E 聆听 EN",
+  "webgpu": false,
+  "mb": 404.2,
+  "lq": 7.28,
+  "shotAt": "2026-12-29T06:56:06.381Z",
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
+  "fails": 0
+ },
  "sudestada": {
-  "at": "2026-12-29T06:53:25.703Z",
+  "at": "2026-12-29T09:47:38.324Z",
   "http": 200,
   "title": "SUDESTADA — Buenos Aires",
   "canvas": true,
@@ -1482,7 +1620,7 @@
   "fails": 0
  },
  "summit-valley": {
-  "at": "2026-12-29T06:58:30.752Z",
+  "at": "2026-12-29T09:47:40.163Z",
   "xq": 9.15,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131740594300928000/img/65x-ZHhAXWgbMRXG.jpg",
   "http": 200,
@@ -1501,7 +1639,7 @@
   "fails": 0
  },
  "sunflower-drive": {
-  "at": "2026-12-29T06:51:49.474Z",
+  "at": "2026-12-29T09:47:38.252Z",
   "xq": 9.43,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131687434974830592/img/8lXd3Sgi_zNQCrby.jpg",
   "http": 200,
@@ -1520,7 +1658,7 @@
   "fails": 0
  },
  "sunwind": {
-  "at": "2026-12-29T06:49:08.910Z",
+  "at": "2026-12-29T09:47:37.613Z",
   "xq": 9.6,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg",
   "http": 200,
@@ -1538,27 +1676,53 @@
   "err": "",
   "fails": 0
  },
- "404-dino": {
-  "at": "2026-12-29T06:57:52.109Z",
-  "xq": 8.92,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135251542999764992/img/AyEq2-rR8whxFE9r.jpg",
-  "http": 404,
-  "ok": false,
+ "swingverse": {
+  "at": "2026-12-29T09:47:37.319Z",
+  "xq": 8.12,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg",
+  "http": 200,
+  "title": "swingverse",
+  "canvas": true,
+  "text": "SWINGVERSE 41% Building skyline… MADE WITH RENDERBOY",
+  "text2": "SWINGVERSE 57% Building skyline… MADE WITH RENDERBOY",
+  "webgpu": false,
+  "mb": 7.1,
+  "lq": 0.99,
+  "shotAt": "2026-12-29T06:48:44.496Z",
+  "challenge": false,
+  "ok": true,
   "guarded": false,
   "err": "",
   "fails": 0
  },
+ "tenochtitlan": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:37.349Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "the-last-flight": {
-  "at": "2026-12-29T06:55:04.406Z",
+  "at": "2026-12-29T09:47:38.820Z",
   "xq": 8.92,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134521031423410176/img/TiGFDrqIo3C-gW-E.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
+ "the-wandering-house": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:38.244Z",
+  "guarded": false,
+  "ok": true,
   "fails": 0
  },
  "thirty-floors-up": {
-  "at": "2026-12-29T06:52:07.612Z",
+  "at": "2026-12-29T09:47:38.013Z",
   "xq": 7.44,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135929689390616576/img/W62E2qVwVAKM_ybB.jpg",
   "http": 200,
@@ -1575,25 +1739,27 @@
   "fails": 0
  },
  "tidewall": {
-  "at": "2026-12-29T06:57:53.075Z",
+  "at": "2026-12-29T09:47:40.424Z",
   "xq": 8.63,
   "media": "https://pbs.twimg.com/ext_tw_video_thumb/2132650624630296576/pu/img/S9TR1mU4ktAusDMK.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "times-table": {
-  "at": "2026-12-29T06:55:08.449Z",
+  "at": "2026-12-29T09:47:39.006Z",
   "xq": 8.43,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135098911836516352/img/tiT8B_MzhIKs-6sV.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
-  "fails": 0
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  },
  "tokyo-subway-simulator": {
-  "at": "2026-12-29T06:48:56.995Z",
+  "at": "2026-12-29T09:47:37.660Z",
   "xq": 9.1,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131607858836021248/img/SAOxLp-jksItvUsZ.jpg",
   "http": 200,
@@ -1612,16 +1778,54 @@
   "fails": 0
  },
  "torchlight-depths": {
-  "at": "2026-12-29T06:51:22.182Z",
+  "at": "2026-12-29T09:47:37.817Z",
   "xq": 7.81,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135187497294401537/img/9hC3VS2G8fG_5F-S.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
+ "trollvei-84-rallybench": {
+  "at": "2026-12-29T09:47:37.763Z",
+  "xq": 8.34,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2135356309767696384/img/6xh1hfQEoimyyYJW.jpg",
+  "http": 200,
+  "title": "Trollvei 84: a rally stage in your browser",
+  "canvas": true,
+  "text": "This browser cannot show the stage It is drawn with WebGPU. On Linux these have it: Intel Chrome 144 or newer, from the 11th Core generation on NVIDIA Chrome 147 or newer on Wayland, driver 535 or newer Firefox only the Nightly version With any other card, AMD too, it has to be switched on. Open both addresses in Chrome, choose Enabled, then restart it: chrome://flags/#enable-unsafe-webgpu chrome://flags/#enable-vulkan Is yours on the list? Then turn on hardware acceleration in its settings and update the graphics driver. The graphics driver allows too few textures per shader. Try again Made by @matthewabides",
+  "text2": "",
+  "webgpu": true,
+  "mb": 217.8,
+  "lq": 7.02,
+  "shotAt": "2026-12-29T06:48:39.249Z",
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
   "fails": 0
  },
+ "undertow": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:40.200Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
+ "veloce-dubai": {
+  "at": "2026-12-29T09:47:38.960Z",
+  "xq": 9.59,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131656486694834176/img/6VfXkPidS-ppKXOE.jpg",
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
  "vesper": {
-  "at": "2026-12-29T06:52:38.446Z",
+  "at": "2026-12-29T09:47:38.726Z",
   "xq": 8.96,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133522385492221952/img/QlxanaD0dlyeCopJ.jpg",
   "http": 200,
@@ -1639,17 +1843,35 @@
   "err": "",
   "fails": 0
  },
- "volt-rush-pulse": {
-  "at": "2026-12-29T06:55:23.074Z",
-  "xq": 9.17,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131722719083278336/img/z4Oqg2HB5EcmYaTl.jpg",
-  "ok": false,
-  "http": null,
-  "err": "page.goto: Timeout 45000ms exceeded.",
+ "vespers-of-the-drowned": {
+  "at": "2026-12-29T09:47:37.724Z",
+  "xq": 8.87,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg",
+  "http": 200,
+  "title": "Vespers of the Drowned",
+  "canvas": true,
+  "text": "3 R Vesper Flask 0 Odran, the Sunken Abbot Kindle the three blue flames · 0 / 3 Vespers of the Drowned",
+  "text2": "3 R Vesper Flask 0 Odran, the Sunken Abbot Kindle the three blue flames · 0 / 3 The Sunken Choir COURTYARD OF THE PENITENT",
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false,
+  "ok": true,
+  "guarded": false,
+  "err": "",
   "fails": 0
  },
+ "volt-rush-pulse": {
+  "at": "2026-12-29T09:47:39.334Z",
+  "xq": 9.17,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131722719083278336/img/z4Oqg2HB5EcmYaTl.jpg",
+  "ok": true,
+  "http": 200,
+  "err": "",
+  "fails": 0,
+  "guarded": false
+ },
  "wake-up-x": {
-  "at": "2026-12-29T06:56:50.934Z",
+  "at": "2026-12-29T09:47:39.823Z",
   "xq": 8.55,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131665874260004864/img/nwrWBPPA7MbMoFKk.jpg",
   "http": 200,
@@ -1668,7 +1890,7 @@
   "fails": 0
  },
  "wave-ride": {
-  "at": "2026-12-29T06:58:03.019Z",
+  "at": "2026-12-29T09:47:40.891Z",
   "xq": 8.31,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135370617998200833/img/c4_1QpsQ_-JOA9Ou.jpg",
   "http": 200,
@@ -1686,27 +1908,8 @@
   "err": "",
   "fails": 0
  },
- "citadel-downhill": {
-  "at": "2026-12-29T06:51:38.914Z",
-  "xq": 9.24,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131632034044928000/img/_rzxgLWmjku3NAx7.jpg",
-  "http": 200,
-  "title": "Citadel Downhill",
-  "canvas": true,
-  "text": "0:00.00 0 ×1 LMB trick RMB spin / flip + a direction A D carve & slide SPACE hop RMB transfer W pedal S brake A D steer S + A/D slide SPACE hop SHIFT pump LMB trick RMB spin / flip TAB controls SHIFT pump pedal W A S D steer · S brake SPACE hop L R trick · spin Descent · Time Attack Descent · Flow Score Endless Alpine Flow ↑ ↓ Choose ENTER Ride TAB Controls Lighting the valley…",
-  "text2": "",
-  "webgpu": true,
-  "mb": 159.2,
-  "lq": 7.27,
-  "shotAt": "2026-12-29T06:51:38.914Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
- },
  "whisker-bay": {
-  "at": "2026-12-29T06:57:49.329Z",
+  "at": "2026-12-29T09:47:39.599Z",
   "xq": 9.61,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131510453503250432/img/ad-XzuKw8K95xcsz.jpg",
   "http": 200,
@@ -1724,30 +1927,30 @@
   "err": "",
   "fails": 0
  },
- "wreckchair": {
-  "at": "2026-12-29T06:58:30.744Z",
-  "xq": 9.09,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135387163369881600/img/-y2uVCT5YnDRqopX.jpg",
-  "http": null,
-  "ok": false,
-  "err": "page.waitForTimeout: Target page, context or browser has been closed",
+ "whisperwood-travelers": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-29T09:47:37.622Z",
+  "guarded": false,
+  "ok": true,
   "fails": 0
  },
- "black-rain-requiem": {
-  "at": "2026-12-29T06:48:52.166Z",
-  "xq": 8.81,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg",
+ "windup-bay": {
   "http": 200,
-  "title": "BLACK RAIN | Requiem",
-  "canvas": true,
-  "text": "REQUIEM WAVE 01 12 INFECTED 100 Q 2 30 150 VXR-30 AUTO DEPLOY CLICK TO START",
-  "text2": "",
-  "webgpu": false,
-  "mb": 8.6,
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
   "err": "",
+  "at": "2026-12-29T09:47:39.370Z",
+  "guarded": false,
+  "ok": true,
   "fails": 0
+ },
+ "wreckchair": {
+  "at": "2026-12-29T09:47:39.312Z",
+  "xq": 9.09,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2135387163369881600/img/-y2uVCT5YnDRqopX.jpg",
+  "http": 200,
+  "ok": true,
+  "err": "",
+  "fails": 0,
+  "guarded": false
  }
 }
