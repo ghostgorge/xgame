@@ -1620,7 +1620,7 @@
    "reposts": 56,
    "replies": 108,
    "views": 294716,
-   "shot": null,
+   "shot": "shots/palm-heat.x.webp",
    "gpu": false,
    "mb": null,
    "status": "ok"
@@ -3748,7 +3748,7 @@
    "reposts": null,
    "replies": null,
    "views": null,
-   "shot": null,
+   "shot": "shots/critterz.x.webp",
    "gpu": false,
    "mb": null,
    "status": "ok"
@@ -3776,7 +3776,7 @@
    "reposts": null,
    "replies": null,
    "views": null,
-   "shot": null,
+   "shot": "shots/bite-size-town.x.webp",
    "gpu": false,
    "mb": null,
    "status": "ok"
