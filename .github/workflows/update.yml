@@ -9,24 +9,64 @@ permissions:
   contents: write
 concurrency:
   group: update-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
-  update:
+  crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
       - name: Crawl X numbers and game lists
         env: { X_BEARER_TOKEN: '${{ secrets.X_BEARER_TOKEN }}' }
-        run: npm run crawl
-      - name: Open every game, take screenshots
-        run: npm run probe
+        run: node scripts/crawl.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog
+          retention-days: 1
+          path: |
+            data/catalog.json
+            data/candidates.json
+            site/data/history.json
+  probe:
+    needs: crawl
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3, 4, 5] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: catalog }
+      - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Open the games, take screenshots
+        env: { SHARD: '${{ matrix.shard }}/6', JOBS: '3' }
+        run: node scripts/probe.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe-${{ matrix.shard }}
+          retention-days: 1
+          path: |
+            out/
+            site/shots/
+  commit:
+    needs: probe
+    if: ${{ !cancelled() && needs.probe.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { merge-multiple: true }
+      - run: node scripts/merge-probes.mjs
       - name: Build site data
-        run: if [ -f scripts/build.mjs ]; then npm run build; fi
+        run: if [ -f scripts/build.mjs ]; then node scripts/build.mjs; fi
       - name: Commit fresh data
         run: |
           git config user.name 'github-actions[bot]'

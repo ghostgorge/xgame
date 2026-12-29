@@ -7,6 +7,7 @@ import { get, p, pool, readJson, writeJson } from './lib.mjs';
 const { games } = await readJson('data/catalog.json');
 const probes = await readJson('data/probes.json', {});
 const only = process.env.ONLY ? new Set(process.env.ONLY.split(',')) : null;
+const [SHARD, SHARDS] = (process.env.SHARD || '0/1').split('/').map(Number);
 const RESHOOT_DAYS = +(process.env.RESHOOT_DAYS || 14), SETTLE = +(process.env.SETTLE_MS || 14000);
 await fs.mkdir(p('site/shots'), { recursive: true });
 await fs.mkdir(p('tmp/shots'), { recursive: true });
@@ -75,9 +76,11 @@ async function probe(g) {
   console.log(r.ok ? 'ok ' : r.guarded ? 'grd' : 'BAD', r.http, g.slug, r.lq ?? '-', r.xq ?? '-', r.err || '');
 }
 
-await pool(games.filter(g => !only || only.has(g.slug)), +(process.env.JOBS || 4), async g => {
+const mine = games.filter((g, i) => i % SHARDS === SHARD && (!only || only.has(g.slug)));
+await pool(mine, +(process.env.JOBS || 4), async g => {
   try { await Promise.race([probe(g), new Promise((_, no) => setTimeout(() => no(new Error('probe timed out')), 150000))]); }
   catch (e) { console.warn('probe', g.slug, e.message); probes[g.slug] = { ...(probes[g.slug] || {}), at: new Date().toISOString(), err: e.message }; }
 });
 await browser.close();
-await writeJson('data/probes.json', probes);
+if (SHARDS > 1) await writeJson(`out/probes-${SHARD}.json`, Object.fromEntries(mine.map(g => [g.slug, probes[g.slug]])));
+else await writeJson('data/probes.json', probes);
