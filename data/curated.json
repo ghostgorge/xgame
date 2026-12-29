@@ -1,11 +1,1096 @@
 {
  "manual": [
-  { "name": "CRITTERZ", "slug": "critterz", "model": "ada", "kind": "download", "genre": "platformer", "title": "CRITTERZ",
-    "play": "https://openai.com/index/next-generation-game-development/", "post": "https://openai.com/index/next-generation-game-development/", "author": "OpenAI", "authorUrl": "https://x.com/OpenAI", "stack": ["unreal"] },
-  { "name": "Bite Size Town", "slug": "bite-size-town", "model": "ada", "kind": "download", "genre": "simulation", "title": "Bite Size Town",
-    "play": "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine", "post": "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine", "author": "OpenAI", "authorUrl": "https://x.com/OpenAI", "stack": ["unreal"] },
-  { "name": "Palm Heat", "slug": "palm-heat", "model": "ada", "kind": "download", "genre": "action", "title": "Palm Heat",
-    "play": "https://github.com/david-higgsfield/palm-heat", "post": "https://x.com/higgsfield_ai/status/2135559067074777241", "author": "Higgsfield AI", "authorUrl": "https://x.com/higgsfield_ai", "stack": ["unreal"] }
+  {
+   "name": "CRITTERZ",
+   "slug": "critterz",
+   "model": "ada",
+   "kind": "download",
+   "genre": "platformer",
+   "title": "CRITTERZ",
+   "play": "https://openai.com/index/next-generation-game-development/",
+   "post": "https://openai.com/index/next-generation-game-development/",
+   "author": "OpenAI",
+   "authorUrl": "https://x.com/OpenAI",
+   "stack": [
+    "unreal"
+   ],
+   "nameZh": "CRITTERZ 精灵岛",
+   "en": "OpenAI's own GPT-Ada showcase: a third-person 3D island adventure based on its unfinished animated film, built in Unreal Engine in two weeks. A free research preview of about 1.8 GB.",
+   "zh": "OpenAI 官方的 GPT-Ada 示范作：第三人称 3D 海岛冒险，取材自一部未完成的动画片，两周内用虚幻引擎做成。免费研究预览版，约 1.8 GB。",
+   "reqEn": "A Windows or Mac computer. Download about 1.8 GB, unzip and run.",
+   "reqZh": "Windows 或 Mac 电脑。下载约 1.8 GB，解压后运行。"
+  },
+  {
+   "name": "Bite Size Town",
+   "slug": "bite-size-town",
+   "model": "ada",
+   "kind": "download",
+   "genre": "simulation",
+   "title": "Bite Size Town",
+   "play": "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine",
+   "post": "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine",
+   "author": "OpenAI",
+   "authorUrl": "https://x.com/OpenAI",
+   "stack": [
+    "unreal"
+   ],
+   "nameZh": "一口小镇 Bite Size Town",
+   "en": "The second official GPT-Ada game, an original town built in Unreal Engine 5.9. Check the OpenAI page for whether the download is open yet.",
+   "zh": "第二款 GPT-Ada 官方游戏，用虚幻引擎 5.9 做的原创小镇。下载是否开放，以 OpenAI 页面为准。",
+   "reqEn": "A Windows or Mac computer. The download is reported at about 3.8 GB.",
+   "reqZh": "Windows 或 Mac 电脑。据报道下载约 3.8 GB。"
+  },
+  {
+   "name": "Palm Heat",
+   "slug": "palm-heat",
+   "model": "ada",
+   "kind": "download",
+   "genre": "action",
+   "title": "Palm Heat",
+   "play": "https://github.com/david-higgsfield/palm-heat",
+   "post": "https://x.com/higgsfield_ai/status/2135559067074777241",
+   "author": "Higgsfield AI",
+   "authorUrl": "https://x.com/higgsfield_ai",
+   "stack": [
+    "unreal"
+   ],
+   "nameZh": "棕榈热浪 Palm Heat",
+   "en": "An open-world driving and action game on Miami Beach. Higgsfield built it by chatting with GPT-Ada and open-sourced the whole Unreal project.",
+   "zh": "迈阿密海滩上的开放世界驾驶动作游戏。Higgsfield 靠和 GPT-Ada 对话做成，整个虚幻工程已开源。",
+   "reqEn": "A gaming PC or Mac with plenty of disk space: the project is about 27 GB.",
+   "reqZh": "游戏电脑或 Mac，留足硬盘空间：整个工程约 27 GB。"
+  }
  ],
- "games": {}
+ "games": {
+  "2131474253505573013": {
+   "name": "Aftershock",
+   "nameZh": "余震 Aftershock",
+   "genre": "action",
+   "en": "Tear a destructible 3D city apart with a rocket launcher, or rob the elevated money train. A later update added a cruise ship map.",
+   "zh": "扛着火箭筒拆掉一座可以完全破坏的 3D 城市，也可以去抢高架运钞列车。后来还加了一张游轮地图。",
+   "keysEn": "Hold V to grapple, K for demolition, hold X to rebuild",
+   "keysZh": "按住 V 抓钩，K 爆破，按住 X 重建"
+  },
+  "2131676819099361417": {
+   "name": "Afterlight",
+   "nameZh": "余晖 Afterlight",
+   "genre": "explore",
+   "en": "Walk through an abandoned French Art Deco bathhouse where sunlight bounces off tiles and water in real time. Every model was made in code.",
+   "zh": "在一座废弃的法式装饰艺术风浴场里漫步，阳光在瓷砖和水面上实时反射。所有模型都由代码生成。"
+  },
+  "2131553197080576035": {
+   "name": "Sunwind",
+   "nameZh": "向日葵之风 Sunwind",
+   "genre": "explore",
+   "en": "Ride a bike in a red cape through endless sunflower hills beneath a floating castle. The whole world fits in one HTML file, built in 71 minutes.",
+   "zh": "披着红斗篷骑车穿过无边的向日葵田，头顶是一座浮空城堡。整个世界只有一个 HTML 文件，71 分钟做完。",
+   "keysEn": "W pedal, A D steer, S brake, Space cruise, V cinema view",
+   "keysZh": "W 蹬车，A D 转向，S 刹车，空格 巡航，V 电影视角"
+  },
+  "2131472985521607127": {
+   "name": "Slopwater",
+   "nameZh": "深海潜艇 Slopwater",
+   "genre": "explore",
+   "en": "Pilot a tiny submarine across an alien ocean and follow sonar pulses past glowing creatures to sunken ruins. Think Subnautica meets Outer Wilds.",
+   "zh": "驾驶小潜艇横渡外星海洋，跟着声呐穿过发光生物群，找到海底遗迹。气质介于《深海迷航》和《星际拓荒》之间。"
+  },
+  "2131546330287784256": {
+   "name": "BLACK RAIN: Requiem",
+   "nameZh": "黑雨安魂曲 BLACK RAIN",
+   "genre": "shooter",
+   "en": "Hold off waves of zombies in a burning, storm-lashed European square with a rifle and supply drops. Built in 50 minutes.",
+   "zh": "暴雨和大火中的欧洲广场，用步枪和空投补给顶住一波波僵尸。50 分钟做完。",
+   "keysEn": "Click to start, mouse to aim and fire, Q for the special item",
+   "keysZh": "点击开始，鼠标瞄准射击，Q 使用道具"
+  },
+  "2132062028676112460": {
+   "name": "Shuto Edenfall",
+   "nameZh": "首都高·伊甸陷落 Shuto Edenfall",
+   "genre": "racing",
+   "en": "An open-world street racer first made in the spirit of Forza Horizon, then rebuilt as a dystopian cyberpunk Tokyo with a second prompt.",
+   "zh": "开放世界街头赛车。先照着《极限竞速：地平线》的感觉做，再用第二条提示词整个改成反乌托邦赛博朋克东京。"
+  },
+  "2132580143944319407": {
+   "name": "Duskward",
+   "nameZh": "暮临 Duskward",
+   "genre": "action",
+   "en": "Pick a class, build your combo and fight armored bosses in arenas packed with visual effects. It started as a test of how flashy browser games can get.",
+   "zh": "选职业、配连招，在特效拉满的竞技场里单挑重甲 Boss。最初只是想试试网页游戏的特效能做到多夸张。",
+   "keysEn": "Left mouse to strike, Shift, C, R, Z, X for skills, Esc to go back",
+   "keysZh": "鼠标左键攻击，Shift、C、R、Z、X 放技能，Esc 返回"
+  },
+  "2135388444490903605": {
+   "name": "Longboard Coast",
+   "nameZh": "海岸长板",
+   "genre": "sports",
+   "en": "Carve a longboard down a sunlit coastal road at speed. Opus 5.6 wrote the renderer in raw WebGPU, with no 3D engine underneath.",
+   "zh": "踩着长板沿阳光海岸公路高速下坡。Opus 5.6 直接用原生 WebGPU 写渲染，没有用任何 3D 引擎。"
+  },
+  "2131539183445446770": {
+   "name": "Vespers of the Drowned",
+   "nameZh": "溺亡者的晚祷 Vespers of the Drowned",
+   "genre": "rpg",
+   "en": "Guide a red-caped knight across a flooded gothic cathedral, beat its sentinels and light three blue flames before facing the abbot.",
+   "zh": "带着红袍骑士走过被水淹没的哥特大教堂，击败守卫，点燃三簇蓝焰，再去面对沉没的修道院长。",
+   "keysEn": "WASD to move, R to drink a flask",
+   "keysZh": "WASD 移动，R 喝药瓶"
+  },
+  "2136470370395791558": {
+   "name": "Arrakeen",
+   "nameZh": "厄拉科斯 Arrakeen",
+   "genre": "action",
+   "en": "Drift a giant sandworm across the dunes to cut off other players, or fly an ornithopter and harvest the spice they guard. An unofficial Dune fan project with voice chat.",
+   "zh": "骑着巨型沙虫在沙丘上漂移，截断其他玩家；也可以开扑翼机去抢他们守着的香料。非官方《沙丘》同人作，支持语音联机。"
+  },
+  "2135100311656366451": {
+   "name": "Slopwater: Opus Edition",
+   "nameZh": "深海潜艇 Slopwater·Opus 版",
+   "genre": "explore",
+   "en": "The same tiny submarine, rebuilt by Opus 5.6 with much larger creatures in much darker water. Mac and Windows builds in Unreal Engine are also available.",
+   "zh": "同一艘小潜艇，由 Opus 5.6 重做：水更黑，怪物更大。另有虚幻引擎做的 Mac 和 Windows 版。"
+  },
+  "2133258388536701074": {
+   "name": "No Flat Ground",
+   "nameZh": "没有平路 No Flat Ground",
+   "genre": "racing",
+   "en": "Race a mountain bike down city stairs, alleys and rooftops against world and country leaderboards. Recreated from YouTube videos in two days.",
+   "zh": "骑山地车从城市的台阶、小巷和屋顶一路速降，和全球及本国玩家比成绩。照着 YouTube 视频两天复刻完成。",
+   "keysEn": "WASD or arrows to pedal, steer and brake, Space brake, R retry, C steady cam",
+   "keysZh": "WASD 或方向键 蹬车、转向、刹车，空格 刹车，R 重来，C 稳定镜头"
+  },
+  "2135357554809004311": {
+   "name": "Trollvei 84 (RallyBench)",
+   "nameZh": "巨魔之路 84 (RallyBench)",
+   "genre": "racing",
+   "en": "One wet 1.5 km forest rally stage, driven from the cockpit against the clock. Opus 5.6 wrote its own engine for it.",
+   "zh": "1.5 公里的雨天林道拉力赛段，座舱视角和时间赛跑。Opus 5.6 专门为它写了一个引擎。",
+   "keysEn": "Arrow keys to choose, Enter to confirm. The full list is under Controls in the menu",
+   "keysZh": "方向键 选择，回车 确认，完整按键见菜单里的 Controls"
+  },
+  "2132577679430037902": {
+   "name": "Starglade",
+   "nameZh": "星林 Starglade",
+   "genre": "strategy",
+   "en": "A 5v5 battle arena in a glowing forest: pick a hero, push lanes and take the enemy base. Works on desktop and mobile.",
+   "zh": "发光森林里的 5v5 对战竞技场：选英雄、推线、拿下对方基地。电脑和手机都能玩。"
+  },
+  "2131870709098107222": {
+   "name": "SwingVerse",
+   "nameZh": "荡进平行宇宙 SwingVerse",
+   "genre": "action",
+   "en": "Swing between skyscrapers in a painterly New York inspired by Spider-Verse. The feel of the swing is the whole point.",
+   "zh": "在《平行宇宙》画风的纽约摩天楼之间荡来荡去，爽点全在摆荡手感。"
+  },
+  "2131561938668945746": {
+   "name": "Blacktide",
+   "nameZh": "黑潮海战 Blacktide",
+   "genre": "action",
+   "en": "Two pirate ships trade broadsides around rocky islands in rough seas, and position decides who sinks. Built in 20 minutes.",
+   "zh": "两艘海盗船在礁石岛之间对轰，风浪很大，走位决定谁先沉。20 分钟做完。",
+   "keysEn": "A D steer, W S speed, mouse to aim, click or Space to fire",
+   "keysZh": "A D 转舵，W S 调速，鼠标瞄准，左键或空格 开炮"
+  },
+  "2135104418165211159": {
+   "name": "Ruhrside",
+   "nameZh": "鲁尔河畔 Ruhrside",
+   "genre": "simulation",
+   "en": "The German town of Mülheim as a sandbox: walk, drive, sail or fly, race a soapbox car, steer a beer bike or carry a shed by helicopter.",
+   "zh": "把德国小城米尔海姆做成沙盒：能走、能开车、能行船、能飞，还能赛肥皂盒车、骑啤酒车、用直升机吊花园小屋。"
+  },
+  "2131832153688113499": {
+   "name": "Formula Racer",
+   "nameZh": "方程式赛车手 Formula Racer",
+   "genre": "racing",
+   "en": "A straightforward formula race that loads fast and runs in the browser. GPT-6.3 Astra made it in one shot with Three.js.",
+   "zh": "上手就跑的方程式赛车，加载快，浏览器直接玩。GPT-6.3 Astra 用 Three.js 一次生成。"
+  },
+  "2131607966805823801": {
+   "name": "Tokyo Subway Simulator",
+   "nameZh": "东京地铁模拟器",
+   "genre": "simulation",
+   "en": "Ride or drive 3D trains across 13 fictionalized Tokyo metro lines, with full cab controls and five camera views.",
+   "zh": "在 13 条虚构化的东京地铁线上坐车或亲自开车，有完整的驾驶台操作和五个视角。"
+  },
+  "2132350678731215344": {
+   "name": "Hollow Wake 2.0",
+   "nameZh": "空洞苏醒 Hollow Wake 2.0",
+   "genre": "horror",
+   "en": "Survive seven sectors of a dead spaceship, 25 creatures and a few puzzles. The crew logs you find change the ending.",
+   "zh": "在一艘死寂的飞船里活过七个舱区，面对 25 只怪物和若干谜题。找到的船员日志会影响结局。"
+  },
+  "2132180111092769076": {
+   "name": "Fortsembly",
+   "nameZh": "汇编堡垒 Fortsembly",
+   "genre": "shooter",
+   "en": "A 100-player-style battle royale against 99 bots, with building, written in Assembly and C++ and shrunk to about 1 MB for the browser.",
+   "zh": "和 99 个机器人打大逃杀，能搭建筑。用汇编和 C++ 写成，网页版只有约 1 MB。"
+  },
+  "2131510340601233874": {
+   "hide": true
+  },
+  "2132511568579747850": {
+   "name": "Heaven and Earth",
+   "nameZh": "天与地 Heaven and Earth",
+   "genre": "fighting",
+   "en": "The first playable bout of an anime fighting game set on a bright Japanese shopping street.",
+   "zh": "一款动漫格斗游戏的首场可玩对战，舞台是明亮的日本商店街。"
+  },
+  "2133880088823497137": {
+   "name": "Whisperwood Travelers",
+   "nameZh": "森语旅人 Whisperwood Travelers",
+   "genre": "rpg",
+   "en": "An HD-2D pixel RPG in the style of Octopath Traveler, with a town, a tavern and a boss battle.",
+   "zh": "《八方旅人》画风的 HD-2D 像素 RPG，有小镇、酒馆和一场 Boss 战。"
+  },
+  "2132919590774816879": {
+   "name": "Fayfa Rush",
+   "nameZh": "费法山路 Fayfa Rush",
+   "genre": "racing",
+   "en": "Race wet, foggy mountain roads in southern Saudi Arabia, shaped from the area's real elevation data.",
+   "zh": "在沙特南部雾气弥漫的湿滑山路上飙车，山体按真实高程数据生成。",
+   "keysEn": "WASD to drive, Space to drift, Shift to boost, C for camera",
+   "keysZh": "WASD 驾驶，空格 漂移，Shift 加速，C 切换视角"
+  },
+  "2131490871396663501": {
+   "name": "Breakwater",
+   "nameZh": "防波堤 Breakwater",
+   "genre": "shooter",
+   "en": "Defend North Atlantic Relay Station 07 from swarms of combat drones in a gritty first-person shooter.",
+   "zh": "写实风第一人称射击：守住北大西洋 07 号中继站，抵挡成群的作战无人机。"
+  },
+  "2131590027503436112": {
+   "name": "Guizang Isle",
+   "nameZh": "归藏岛 Guizang Isle",
+   "genre": "explore",
+   "en": "A small Chinese lakeside garden that answers every tap: water ripples, flowers bloom, moss grows and the seasons turn.",
+   "zh": "一座会回应你的江南园林小岛：点一下，水起涟漪、花开、苔生，四季流转。",
+   "keysEn": "Click or tap anywhere on the island",
+   "keysZh": "用鼠标点岛上任意位置"
+  },
+  "2135110195638628677": {
+   "name": "Snowbody",
+   "nameZh": "全身滑雪 Snowbody",
+   "genre": "sports",
+   "en": "Lean in front of your webcam and the snowboarder on screen leans with you. Needs camera permission, nothing to install.",
+   "zh": "对着摄像头左右倾身，屏幕里的单板滑手就跟着倾。需要允许使用摄像头，不用安装。",
+   "keysEn": "Your body, through the webcam",
+   "keysZh": "用身体控制，需要摄像头"
+  },
+  "2133285790893633568": {
+   "name": "Ashen Bell III",
+   "nameZh": "灰烬之钟 III Ashen Bell III",
+   "genre": "rpg",
+   "en": "An open-world medieval RPG in the spirit of The Witcher 3, with a walled city, horse riding, sword fights, two quests and a dragon to fly.",
+   "zh": "《巫师 3》味道的开放世界中世纪 RPG：城邦、骑马、剑斗、两条任务线，还能骑龙飞过城市。"
+  },
+  "2135930038226669589": {
+   "name": "Thirty Floors Up",
+   "nameZh": "三十层之上 Thirty Floors Up",
+   "genre": "simulation",
+   "en": "Throw a paper plane out of a window and see how far you can steer it between the towers of Manhattan.",
+   "zh": "从窗口扔出一架纸飞机，看你能在曼哈顿高楼之间操纵它飞多远。"
+  },
+  "2131632836381962518": {
+   "name": "Citadel Downhill",
+   "nameZh": "城堡速降 Citadel Downhill",
+   "genre": "sports",
+   "en": "Pump, hop and spin a bike down a surreal green valley, chasing time or flow score.",
+   "zh": "在超现实的绿色山谷里蹬车、起跳、转体，比时间也比流畅分。",
+   "keysEn": "WASD steer and brake, Space hop, Shift pump, left mouse trick, right mouse spin, Tab controls",
+   "keysZh": "WASD 转向和刹车，空格 起跳，Shift 压抬，鼠标左键 花式，右键 转体，Tab 看按键"
+  },
+  "2131471744556802165": {
+   "name": "Mossmere",
+   "nameZh": "苔湖镇 Mossmere",
+   "genre": "simulation",
+   "en": "Watch a miniature fantasy town grow through the seasons, peek inside its buildings and nudge its people through small quests.",
+   "zh": "看一座微缩奇幻小镇随四季生长，偷看屋里的生活，用小任务影响居民的命运。",
+   "keysEn": "Mouse to look around and click",
+   "keysZh": "鼠标查看和点击",
+   "shot": "live"
+  },
+  "2131795643161252294": {
+   "name": "Barovia",
+   "nameZh": "巴洛维亚 Barovia",
+   "genre": "explore",
+   "en": "Fly over 140 square kilometers of misty Barovia, built from a photo of a map in a Curse of Strahd book. Unofficial and open source.",
+   "zh": "飞越 140 多平方公里迷雾笼罩的巴洛维亚。AI 只看了一张《斯特拉德的诅咒》地图照片就搭出来了，非官方，开源。"
+  },
+  "2132077646934888751": {
+   "name": "Changfeng",
+   "nameZh": "长风 Changfeng",
+   "genre": "action",
+   "en": "Fly a Chinese-style mech over a sea of clouds. GPT-6.3 Astra worked on it for six hours straight.",
+   "zh": "驾驶国风机甲飞越云海。GPT-6.3 Astra 连续工作六小时做成。"
+  },
+  "2132279413462974506": {
+   "name": "Strada: Passo Sera",
+   "nameZh": "暮色山口 Strada: Passo Sera",
+   "genre": "racing",
+   "en": "Drive an Italian mountain pass at dusk, from Verona up through the switchbacks. The code is on GitHub.",
+   "zh": "黄昏时分从维罗纳出发，开上意大利山口的连续发卡弯。代码已开源。",
+   "keysEn": "W drive, A D steer, S brake, C camera, Esc menu",
+   "keysZh": "W 加速，A D 转向，S 刹车，C 视角，Esc 菜单"
+  },
+  "2131815679796052441": {
+   "name": "Storm Run",
+   "nameZh": "风暴归航 Storm Run",
+   "genre": "simulation",
+   "en": "Bring a small fishing boat through a night storm and into harbor. Made in 40 minutes with no 3D model files.",
+   "zh": "在夜间暴风雨里把一条小渔船开回港口。40 分钟做完，没有用任何 3D 模型文件。",
+   "keysEn": "W S throttle, A D steer, C wheel view. Pass left of the light",
+   "keysZh": "W S 油门，A D 转向，C 舵轮视角，从灯塔左侧通过"
+  },
+  "2131625330167402954": {
+   "name": "The Wandering House",
+   "nameZh": "流浪之屋 The Wandering House",
+   "genre": "explore",
+   "en": "Explore a walking house on legs, inspired by Howl's Moving Castle. One shot, open source.",
+   "zh": "探索一座长着腿、会走路的房子，灵感来自《哈尔的移动城堡》。一次生成，开源。"
+  },
+  "2135111025188065743": {
+   "name": "Blackout District",
+   "nameZh": "停电街区 Blackout District",
+   "genre": "shooter",
+   "en": "A first-person shooter on a flooded neon street at 2 AM in a thunderstorm. Twenty subagents built it in 44 minutes.",
+   "zh": "凌晨两点，雷雨，积水的霓虹街，第一人称射击。20 个子智能体用 44 分钟做完。"
+  },
+  "2136505575416492532": {
+   "name": "Half Breath",
+   "nameZh": "半息 Half Breath",
+   "genre": "shooter",
+   "en": "Climb to 6,800 meters, find the camp with a drone, let your pulse settle and take one shot. Headphones recommended.",
+   "zh": "爬到海拔 6800 米，用无人机找到营地，等心跳平稳，只开一枪。建议戴耳机。"
+  },
+  "2132581322409538003": {
+   "name": "Hell Yeah! Knights on Bikes",
+   "nameZh": "骑士飙车 Knights on Bikes",
+   "genre": "racing",
+   "en": "Armored knights race each other on bikes. Loud, silly and quick to pick up.",
+   "zh": "全副盔甲的骑士骑着车比赛，吵闹、好笑，上手就会。"
+  },
+  "2131966397328843036": {
+   "name": "Samurai Kitten: Ashen Pass",
+   "nameZh": "武士猫·灰烬隘口 Ashen Pass",
+   "genre": "action",
+   "en": "A Sekiro-style sword duel: tap guard just before each cut lands, wear down her posture, then finish her.",
+   "zh": "《只狼》式剑斗：在刀落下前一刻格挡，磨掉对手的架势，再一击终结。",
+   "keysEn": "WASD move, Shift step or run, E talk, R heal, Space jump, gamepad supported",
+   "keysZh": "WASD 移动，Shift 垫步或奔跑，E 对话，R 回血，空格 跳跃，支持手柄"
+  },
+  "2131550554119655506": {
+   "name": "SUDESTADA",
+   "nameZh": "东南风暴 SUDESTADA",
+   "genre": "shooter",
+   "en": "A drone swarm has cut the emergency network. Clear the rooftops of Buenos Aires and bring it back online.",
+   "zh": "无人机群切断了应急网络。清理布宜诺斯艾利斯的屋顶，让城市重新连上。",
+   "shot": "x"
+  },
+  "2135870933550207080": {
+   "name": "Fall Up",
+   "nameZh": "向上坠落 Fall Up",
+   "genre": "racing",
+   "en": "A second world hangs upside down above the road. Hit the ramp, fall up into it and keep driving through 16 worlds.",
+   "zh": "公路上方倒挂着另一个世界。冲上坡道，“掉”上去继续开，一共 16 个世界。",
+   "keysEn": "Left and right arrows to steer",
+   "keysZh": "左右方向键 转向"
+  },
+  "2133736550433182019": {
+   "name": "Costco Run",
+   "nameZh": "好市多大采购 Costco Run",
+   "genre": "simulation",
+   "en": "Push a cart through a Canadian Costco at that day's real prices, with side quests, a receipt check and $1.50 hot dogs.",
+   "zh": "推着购物车逛加拿大好市多，价格是当天真实价格。有支线任务、出门验小票，还有 1.5 加元的热狗。",
+   "keysEn": "WASD move, Shift run, arrows look, E interact, Q quests, M map, C cart",
+   "keysZh": "WASD 移动，Shift 跑，方向键 看，E 互动，Q 任务，M 地图，C 购物车"
+  },
+  "2131495034520297508": {
+   "name": "Emberfall Hollow",
+   "nameZh": "余烬谷 Emberfall Hollow",
+   "genre": "rpg",
+   "en": "A pixel action RPG where every sprite is drawn by code rather than an image model.",
+   "zh": "像素动作 RPG，每个像素都是代码画出来的，没有用生图模型。"
+  },
+  "2133526140291821755": {
+   "name": "VESPER",
+   "nameZh": "晚星机兽 VESPER",
+   "genre": "action",
+   "en": "Ride a transforming mechanical beast through jungle ruins and awaken three spires. Open source.",
+   "zh": "骑着会变形的机械巨兽穿过丛林遗迹，唤醒三座尖塔。开源。",
+   "keysEn": "1 to 4 change form, Shift sprint, Space jump, C drift",
+   "keysZh": "1 到 4 变形，Shift 冲刺，空格 跳跃，C 漂移"
+  },
+  "2131879754135408709": {
+   "name": "Bonjour/High",
+   "nameZh": "蒙特利尔滑雪 Bonjour/High",
+   "genre": "sports",
+   "en": "Snowboard from the Mount Royal cross down Peel Street, past the Leonard Cohen mural, and beat the clock to Dorchester Square.",
+   "zh": "从皇家山十字架出发，单板滑下皮尔街，经过莱昂纳德·科恩壁画，赶在时限前到多切斯特广场。"
+  },
+  "2131687745214914763": {
+   "name": "Sunflower Drive",
+   "nameZh": "梵高向日葵公路 Sunflower Drive",
+   "genre": "explore",
+   "en": "Cruise a red vintage car through Van Gogh's sunflowers and swirling night sky, and take off when the road gets boring.",
+   "zh": "开着红色老爷车穿过梵高的向日葵田和漩涡星空，开腻了还能飞起来。",
+   "keysEn": "W drive, S brake, A D steer, plus Fly and Cruise buttons",
+   "keysZh": "W 加速，S 刹车，A D 转向，另有飞行和巡航按钮",
+   "shot": "live"
+  },
+  "2132134233363873956": {
+   "name": "Parallax",
+   "nameZh": "视差 Parallax",
+   "genre": "platformer",
+   "en": "First-person rooftop parkour: run, vault and jump your way to extraction. Best on a stronger PC.",
+   "zh": "第一人称屋顶跑酷：冲刺、翻越、起跳，一路跑到撤离点。配置好的电脑体验更佳。"
+  },
+  "2131953259095204072": {
+   "name": "Shibuya Afterglow",
+   "nameZh": "雨后涩谷 AFTERGLOW",
+   "genre": "action",
+   "en": "Walk or drive a rain-soaked Shibuya at night: about 13 km of roads, 200 cars and 1,800 people.",
+   "zh": "雨后夜里的涩谷，步行或开车都行：约 13 公里道路、200 多辆车、1800 个行人。",
+   "keysEn": "WASD move, Shift run, drag to look, E get in, M map",
+   "keysZh": "WASD 移动，Shift 跑，拖动鼠标看，E 上车，M 地图"
+  },
+  "2132852738375688354": {
+   "name": "Lost Marbles 2",
+   "nameZh": "弹珠大逃亡 2 Lost Marbles 2",
+   "genre": "action",
+   "en": "Roll across 16 new worlds. In survival mode the bottom three are cut every five seconds.",
+   "zh": "滚过 16 个新世界。生存模式里，每五秒淘汰最后三名。"
+  },
+  "2135188099550601454": {
+   "name": "Torchlight Depths",
+   "nameZh": "火炬深渊 Torchlight Depths",
+   "genre": "action",
+   "en": "A lone hero fights down through a stone dungeon by torchlight. It plays itself until you take over.",
+   "zh": "孤身英雄举着火把一层层打下石头地牢。你不动手，它就自己玩；你随时可以接管。"
+  },
+  "2132183321002029304": {
+   "name": "Storm Passage",
+   "nameZh": "风暴航道 Storm Passage",
+   "genre": "action",
+   "en": "Steer a small tug through mountains of water at night. One shot, with the prompt shared on GitHub.",
+   "zh": "夜里开着小拖船穿过山一样的巨浪。一次生成，提示词公开在 GitHub。"
+  },
+  "2131346725185175783": {
+   "name": "OpenShanshui",
+   "nameZh": "开山水 OpenShanshui",
+   "genre": "explore",
+   "en": "Fly freely among 570 ink-wash peaks above a sea of clouds. Quiet, with nothing to win.",
+   "zh": "在云海之上的 570 座水墨山峰间自由飞行。安静，没有输赢。"
+  },
+  "2132220618103992455": {
+   "name": "Rubcraft",
+   "nameZh": "更美的方块世界 Rubcraft",
+   "genre": "simulation",
+   "en": "Minecraft, but prettier: fly to any mountain, land and start building. Installs on a phone and works offline.",
+   "zh": "更好看的《我的世界》：飞到任何一座山，落地就能建。可以装到手机上离线玩。"
+  },
+  "2135132018451087450": {
+   "name": "Ashes of the Bells",
+   "nameZh": "钟之灰烬 Ashes of the Bells",
+   "genre": "action",
+   "en": "Parry, dodge and finish a two-phase boss with a cinematic kill. A Soulslike made in two hours.",
+   "zh": "格挡、闪避，用电影级处决干掉一个两阶段 Boss。两小时做出来的魂系游戏。"
+  },
+  "2132173400059564392": {
+   "name": "Smoov",
+   "nameZh": "矿镇人生 Smoov",
+   "genre": "simulation",
+   "en": "Live in a mining town with 40 train stops, friendly neighbors, a coal economy, fishing, farming and a pile of minigames.",
+   "zh": "在矿业小镇过日子：40 个火车站、会交朋友的邻居、煤矿经济、钓鱼、种地，外加一堆小游戏。"
+  },
+  "2131719671632306414": {
+   "name": "Corvin '56",
+   "nameZh": "科尔文 1956 Corvin '56",
+   "genre": "shooter",
+   "en": "Budapest, 4 November 1956, during the Hungarian revolution. Hold out wave after wave. In English and Hungarian.",
+   "zh": "1956 年 11 月 4 日，匈牙利革命中的布达佩斯，一波接一波地坚守。支持英语和匈牙利语。"
+  },
+  "2132208081438163182": {
+   "name": "Retraites Géantes",
+   "nameZh": "巨额养老金 Retraites Géantes",
+   "genre": "action",
+   "en": "A French satire: tell the retirees their huge pensions drop by 50 euros a month, then pedal for your life. In French.",
+   "zh": "法式讽刺：告诉领高额养老金的老人每月少发 50 欧，然后拼命蹬车逃跑。界面为法语。"
+  },
+  "2131833286834245657": {
+   "name": "Breakwater: Skyfall",
+   "nameZh": "防波堤·天坠 Breakwater: Skyfall",
+   "genre": "action",
+   "en": "Fly a sleek ship low over a jungle river. Built in Rive, so the whole interface is crisp vector art.",
+   "zh": "驾驶飞行器贴着丛林河面低飞。用 Rive 制作，整个界面都是清晰的矢量图形。",
+   "keysEn": "Drag to fly, Esc for the menu",
+   "keysZh": "拖动鼠标飞行，Esc 菜单"
+  },
+  "2131745326801498354": {
+   "name": "Jeep Pass",
+   "nameZh": "吉普雪山口 Jeep Pass",
+   "genre": "racing",
+   "en": "Tow a camper trailer up the snowy switchbacks of a mountain pass without losing it.",
+   "zh": "拖着房车爬上积雪的盘山发卡弯，别把它甩丢了。"
+  },
+  "2131588668800565550": {
+   "name": "Keyboard Skies",
+   "nameZh": "键盘天空 Keyboard Skies",
+   "genre": "platformer",
+   "en": "Sprint as a goggled rabbit courier across 15 floating courses made of mechanical keyboards, faster with every step.",
+   "zh": "扮演戴护目镜的兔子快递员，在 15 条机械键盘搭成的空中赛道上越跑越快。",
+   "keysEn": "WASD move, Space jump, Shift slow",
+   "keysZh": "WASD 移动，空格 跳跃，Shift 减速"
+  },
+  "2134635931940401166": {
+   "name": "The Last Flight",
+   "nameZh": "最后的航班 The Last Flight",
+   "genre": "simulation",
+   "en": "You start as a passenger over San Francisco Bay. Eighteen seconds in, the engine explodes and landing is up to you.",
+   "zh": "开局你只是旧金山湾上空的乘客。18 秒后引擎爆炸，得由你把飞机降下来。"
+  },
+  "2131601376056934424": {
+   "name": "EMPTY",
+   "nameZh": "空 EMPTY",
+   "genre": "explore",
+   "en": "Wander a dreamworld of cosmic astrolabes, flower bridges and sky viaducts, touching memories as you go.",
+   "zh": "走进一个梦：星盘、花桥、空中高架，触碰一段段残留的记忆。"
+  },
+  "2132952592451829777": {
+   "name": "Tenochtitlan",
+   "nameZh": "鹰飞特诺奇蒂特兰 Tenochtitlan",
+   "genre": "explore",
+   "en": "Fly as an eagle over the Aztec lake city as it looked around 1500. Built directly on WebGPU over 48 hours, open source.",
+   "zh": "化身雄鹰，飞越公元 1500 年前后的阿兹特克湖上都城。直接用 WebGPU 写，历时 48 小时，开源。"
+  },
+  "2135112945306857615": {
+   "name": "Standing Rain",
+   "nameZh": "静止之雨 Standing Rain",
+   "genre": "shooter",
+   "en": "Machines climb out of the sea onto your storm-hit gas rig. Hold Q and every raindrop hangs still in the air.",
+   "zh": "机器从海里爬上暴风雨中的钻井平台。按住 Q，每一滴雨都会停在空中。",
+   "keysEn": "Hold Q to stop the storm, mouse to aim and fire",
+   "keysZh": "按住 Q 让风暴静止，鼠标瞄准射击"
+  },
+  "2131659049246581024": {
+   "name": "Veloce Dubai",
+   "nameZh": "迪拜极速 Veloce Dubai",
+   "genre": "racing",
+   "en": "Free-drive, race or drift across Dubai, with 497 districts built from open map data. Multiplayer included.",
+   "zh": "在迪拜自由驾驶、比赛或漂移，497 个街区来自开放地图数据，支持联机。"
+  },
+  "2132096974149104007": {
+   "name": "Port Solana",
+   "nameZh": "索拉纳港 Port Solana",
+   "genre": "explore",
+   "en": "An open world set in the year 10,000. Ten Astra agents managed by one Opus 5.5 agent wrote it as a single 5.1 MB HTML file.",
+   "zh": "设定在公元 10000 年的开放世界。一个 Opus 5.5 带着十个 Astra 智能体写成，只有一个 5.1 MB 的 HTML 文件。"
+  },
+  "2132171177208709458": {
+   "name": "Aftertide",
+   "nameZh": "潮后霓虹 Aftertide",
+   "genre": "action",
+   "en": "Walk a neon night market under a holographic jellyfish and drive through the rain in a cyberpunk city.",
+   "zh": "雨夜赛博朋克城市：在全息水母下逛霓虹夜市，再开车穿过大雨。"
+  },
+  "2131697001763148184": {
+   "name": "Konbini",
+   "nameZh": "海边便利店 Konbini",
+   "genre": "explore",
+   "en": "Pop into a seaside 7-Eleven at night with ¥2,000 in your pocket.",
+   "zh": "兜里揣着 2000 日元，夜里走进海边的 7-Eleven。",
+   "keysEn": "WASD move, E enter the store",
+   "keysZh": "WASD 移动，E 进店"
+  },
+  "2134047048433365369": {
+   "name": "Rage Room",
+   "nameZh": "发泄屋 Rage Room",
+   "genre": "simulation",
+   "en": "Smash the furniture, break down the walls and spray paint what is left.",
+   "zh": "砸家具、拆墙，剩下的喷上油漆。"
+  },
+  "2135207447035854885": {
+   "name": "HARROW",
+   "nameZh": "哀地 HARROW",
+   "genre": "horror",
+   "en": "Third-person sci-fi survival horror in eight chapters. Nine subagents split the work over five and a half hours.",
+   "zh": "第三人称科幻生存恐怖，共八章。九个子智能体分工，用了五个半小时。"
+  },
+  "2132291168033714448": {
+   "name": "Dead Air",
+   "nameZh": "静默频道 Dead Air",
+   "genre": "shooter",
+   "en": "A free-for-all multiplayer shooter with one shared lobby, killstreaks, proximity chat and controller support.",
+   "zh": "多人混战射击，所有人在同一个大厅，有连杀奖励、近距离语音，支持手柄。"
+  },
+  "2135405034997506299": {
+   "name": "Night Cruise",
+   "nameZh": "夜航公路 Night Cruise",
+   "genre": "racing",
+   "en": "Forty-five seconds on the clock and an empty coast road at night. Every gate you reach buys more time.",
+   "zh": "夜里空荡荡的海岸公路，倒计时 45 秒，每过一道门就续一点时间。",
+   "keysEn": "WASD or arrows to drive, Space to slide, C cockpit view, R restart, P pause, M mute",
+   "keysZh": "WASD 或方向键 驾驶，空格 甩尾，C 座舱视角，R 重开，P 暂停，M 静音"
+  },
+  "2132199833381564776": {
+   "name": "APEX: San Francisco",
+   "nameZh": "旧金山大奖赛 APEX",
+   "genre": "racing",
+   "en": "A Formula 1 race through the streets and hills of San Francisco.",
+   "zh": "在旧金山的街道和陡坡上跑一场 F1。"
+  },
+  "2131731409853370508": {
+   "name": "Pocket Atlas",
+   "nameZh": "口袋地图台球 Pocket Atlas",
+   "genre": "sports",
+   "en": "Pool, but every table is the shape of a country. 300 maps, a daily challenge and a versus mode.",
+   "zh": "台球，但每张球台都是一个国家的形状。300 张地图，有每日挑战和对战。",
+   "keysEn": "Drag back anywhere to shoot, hold Space to break",
+   "keysZh": "任意处向后拖动出杆，按住空格 开球",
+   "shot": "live"
+  },
+  "2132513214852456497": {
+   "name": "Overslop",
+   "nameZh": "过量 Overslop",
+   "genre": "shooter",
+   "en": "A roguelike first-person arena shooter. The challenge is getting past round 30.",
+   "zh": "Roguelike 第一人称竞技场射击，挑战是撑过第 30 轮。",
+   "keysEn": "WASD move, mouse to aim and fire",
+   "keysZh": "WASD 移动，鼠标瞄准射击"
+  },
+  "2131690583085527332": {
+   "name": "Kowloon Afterimage",
+   "nameZh": "九龙残影 Kowloon Afterimage",
+   "genre": "shooter",
+   "en": "Blast through paper spirits on a neon Kowloon street. 18 minutes to make, 604 KB in total.",
+   "zh": "在霓虹九龙街头轰开一路纸人怪。18 分钟做完，总共 604 KB。"
+  },
+  "2131802898938102259": {
+   "name": "Pocket QB",
+   "nameZh": "口袋四分卫 Pocket QB",
+   "genre": "sports",
+   "en": "Pick a team, read the defense and lead a game-winning drive. A new challenge every day.",
+   "zh": "选一支球队，看穿防守，打出制胜推进。每天一个新挑战。",
+   "keysEn": "WASD move, 1 to 4 to pass",
+   "keysZh": "WASD 移动，1 到 4 传球"
+  },
+  "2132164049672757512": {
+   "name": "GPT Tricky",
+   "nameZh": "花式滑雪 GPT Tricky",
+   "genre": "sports",
+   "en": "Big air, big tricks and arcade scoring down a sunset strip, in the spirit of SSX Tricky.",
+   "zh": "大跳台、大动作、街机计分，沿着日落大道一路滑下，致敬 SSX Tricky。"
+  },
+  "2135387765554458899": {
+   "name": "Wreckchair",
+   "nameZh": "轮椅碰碰车 Wreckchair",
+   "genre": "action",
+   "en": "Pick one of four drivers and shove everyone else into the wall in a wheelchair demolition derby.",
+   "zh": "四名车手任选，在轮椅碰撞大赛里把其他人都怼到墙上。"
+  },
+  "2131511491702518091": {
+   "name": "Whisker Bay",
+   "nameZh": "猫须湾 Whisker Bay",
+   "genre": "simulation",
+   "en": "Be a cat in an open seaside town: roam, jump on things and meow at people.",
+   "zh": "在开放的海边小镇当一只猫：闲逛、上蹿下跳、对着人喵喵叫。",
+   "keysEn": "WASD move, Shift sprint, Space jump, E meow, drag to look",
+   "keysZh": "WASD 移动，Shift 冲刺，空格 跳跃，E 喵，拖动鼠标看"
+  },
+  "2134230485006201049": {
+   "name": "Flyboard: Nova Marina",
+   "nameZh": "水上飞板 Flyboard",
+   "genre": "sports",
+   "en": "Balance on a water jetpack over a neon marina and land flips. Staying upright is harder than it looks.",
+   "zh": "在霓虹码头踩着喷水飞板空翻。保持平衡比看上去难。"
+  },
+  "2131724303699730654": {
+   "name": "Volt Rush: Pulse",
+   "nameZh": "电流狂飙 Volt Rush",
+   "genre": "racing",
+   "en": "Race electric cars through Cape Town, Johannesburg and the Drakensberg, with a cup, quick race and time trial.",
+   "zh": "开电动车跑开普敦、约翰内斯堡和德拉肯斯山，有杯赛、快速比赛和计时赛。"
+  },
+  "2131740942574973122": {
+   "name": "Summit Valley",
+   "nameZh": "雪峰山谷 Summit Valley",
+   "genre": "simulation",
+   "en": "Design ski runs and lifts, balance the books, then ski what you built in first person.",
+   "zh": "设计雪道和缆车、管好账本，再用第一人称亲自滑一遍。",
+   "keysEn": "Mouse to build, first-person skiing on your own runs",
+   "keysZh": "鼠标建造，可切换第一人称滑雪"
+  },
+  "2131667152197583020": {
+   "hide": true
+  },
+  "2131731302869336080": {
+   "name": "Startup Kid",
+   "nameZh": "小小老板 Startup Kid",
+   "genre": "simulation",
+   "en": "Run neighborhood businesses as a kid: lemonade stands, dog walking, lawn mowing and more, in a Stardew Valley style.",
+   "zh": "《星露谷物语》风格，当个会做生意的小孩：卖柠檬水、遛狗、割草坪。"
+  },
+  "2131476340490580220": {
+   "name": "Stillwater",
+   "nameZh": "静水缸 Stillwater",
+   "genre": "simulation",
+   "en": "A calm 3D aquarium: arrange the tank, keep the water clean, care for Japanese fish and breed new ones.",
+   "zh": "安静的 3D 水族箱：布景、管水质、照顾日本鱼，再繁殖新品种。"
+  },
+  "2132578313331941823": {
+   "name": "AEGIS",
+   "nameZh": "钢铁神盾 AEGIS",
+   "genre": "action",
+   "en": "Fly an armored suit over the city: free flight, street patrol or closing an alien rift.",
+   "zh": "穿上飞行战甲掠过城市：自由飞行、街头巡逻，或者去关闭外星裂隙。"
+  },
+  "2133648897528799468": {
+   "name": "Undertow",
+   "nameZh": "暗流 Undertow",
+   "genre": "action",
+   "en": "A cinematic underwater adventure where the playable scenes were rebuilt in code from AI-generated cutscenes.",
+   "zh": "电影感水下冒险：先用 AI 生成过场动画，再用代码把场景重建成能玩的关卡。"
+  },
+  "2131878174145528269": {
+   "name": "Windup Bay",
+   "nameZh": "发条湾 Windup Bay",
+   "genre": "racing",
+   "en": "Collect cute little cars, level them up and unlock evolutions. Each race brings new powers.",
+   "zh": "收集可爱的小赛车，升级、解锁进化，每场比赛都能拿到新能力。"
+  },
+  "2134273292001583590": {
+   "name": "New York Is Lava",
+   "nameZh": "纽约是岩浆 New York Is Lava",
+   "genre": "platformer",
+   "en": "After 18 calm seconds in Times Square the floor turns to lava. Hop between taxis and buses to reach a rooftop.",
+   "zh": "在时代广场悠闲 18 秒后，地面变成岩浆。踩着出租车和公交车跳上屋顶。"
+  },
+  "2133825599965909496": {
+   "name": "Submerged Sun",
+   "nameZh": "沉海金沙",
+   "genre": "explore",
+   "en": "Dive into the sunken ruins of the ancient Shu civilization and wake its relics. Large first download.",
+   "zh": "潜入沉在海底的古蜀文明遗迹，唤醒一件件文物。首次下载较大。",
+   "keysEn": "E and F to interact, mouse to look",
+   "keysZh": "E、F 互动，鼠标看"
+  },
+  "2131547952401309803": {
+   "name": "Astra Boy Sky Circuit",
+   "nameZh": "天空环道 Astra Boy",
+   "genre": "platformer",
+   "en": "Dash and jump through golden rings on floating islands with a hero the AI modeled, rigged and animated itself.",
+   "zh": "在浮空岛上冲刺、跳跃、穿金环。主角的建模、绑骨、动画都是 AI 自己完成的。"
+  },
+  "2131466276329455851": {
+   "name": "Foundry Shift",
+   "nameZh": "铸造厂换班 Foundry Shift",
+   "genre": "shooter",
+   "en": "6v6 robot team shooter with six classes, in the spirit of Team Fortress 2. Play with bots or friends.",
+   "zh": "6v6 机器人团队射击，六个职业，致敬《军团要塞 2》。可以和机器人或朋友一起打。"
+  },
+  "2135099327836024869": {
+   "name": "Times Table",
+   "nameZh": "时光游戏表 Times Table",
+   "genre": "platformer",
+   "en": "The same idea played through 34 eras of game history, 61 levels in all. It began as one sentence from Ethan Mollick.",
+   "zh": "同一个关卡穿越游戏史的 34 个年代，共 61 关。起点只是 Ethan Mollick 的一句话。"
+  },
+  "2132651330653372839": {
+   "name": "Tidewall",
+   "nameZh": "水墙飞艇 Tidewall",
+   "genre": "racing",
+   "en": "Drive a speedboat up a vertical wall of water beside a container ship.",
+   "zh": "在集装箱船旁边，开快艇冲上一堵竖直的水墙。",
+   "keysEn": "Hold Space to stay on the wall, release to go airborne, C cockpit view",
+   "keysZh": "按住空格 贴墙，松开 腾空，C 座舱视角"
+  },
+  "2131918853018144772": {
+   "name": "Skybreak",
+   "nameZh": "破空 Skybreak",
+   "genre": "fighting",
+   "en": "A fast anime-style fighting game inspired by Dragon Ball Z, built in a little under eight hours.",
+   "zh": "快节奏的动漫风格斗，灵感来自《龙珠 Z》，不到八小时做完。"
+  },
+  "2133235123357368693": {
+   "name": "Infinite Blade Realm",
+   "nameZh": "无限剑域 Infinite Blade Realm",
+   "genre": "action",
+   "en": "The boss is your ammo supply: dodge his swords, collect them and fire up to 100 back at once.",
+   "zh": "Boss 就是你的弹药库：躲开飞剑，收集起来，一次最多射回 100 把。"
+  },
+  "2134429632875147641": {
+   "name": "Parallel Park: Public Shame",
+   "nameZh": "社死停车 Parallel Park",
+   "genre": "simulation",
+   "en": "Parallel park on three tight European streets while bystanders film you and roast every scrape.",
+   "zh": "在三条狭窄的欧洲街道侧方停车，路人一边拍你一边吐槽每一次剐蹭。"
+  },
+  "2131825089796825113": {
+   "name": "Sora",
+   "nameZh": "空 Sora",
+   "genre": "explore",
+   "en": "A phone wallpaper turned into a small 3D world you can move through.",
+   "zh": "把一张用了多年的手机壁纸变成能走进去的 3D 小世界。"
+  },
+  "2132077682850755055": {
+   "name": "Ashes of Heaven: The Siege",
+   "nameZh": "天之灰烬·围城 Ashes of Heaven",
+   "genre": "strategy",
+   "en": "Watch more than 10,000 soldiers storm a city, or take the camera and roam the battlefield. One 204 KB file.",
+   "zh": "一万多名士兵攻城，可以看电影模式，也可以自己拿镜头漫游战场。只有一个 204 KB 的文件。",
+   "keysEn": "Cinematic or free roam, with speed control",
+   "keysZh": "电影模式或自由漫游，可调速度"
+  },
+  "2135252778452959416": {
+   "name": "404 Dino",
+   "nameZh": "404 小恐龙",
+   "genre": "platformer",
+   "en": "A broken link lands you in a meadow with a sleeping pink dino. Wake it and start running.",
+   "zh": "点错链接，来到一片草地，粉色小恐龙正在睡觉。叫醒它，开跑。",
+   "keysEn": "Space to wake the dino and jump",
+   "keysZh": "空格 叫醒恐龙并跳跃",
+   "ok404": true
+  },
+  "2132185828801552811": {
+   "name": "APEX: Nordschleife",
+   "nameZh": "纽北计时赛 APEX Nordschleife",
+   "genre": "racing",
+   "en": "Chase a lap time around the full Nürburgring Nordschleife. The maker prompted all of it from a phone.",
+   "zh": "在完整的纽博格林北环刷圈速。作者全程用手机写提示词做成。"
+  },
+  "2133500358836019324": {
+   "name": "Kirino GoKart",
+   "nameZh": "Kirino 卡丁车",
+   "genre": "racing",
+   "en": "Tiny six-wheeled karts that drift and boost, 11 machines with their own skills and item battles.",
+   "zh": "小小的六轮卡丁车，能漂移能喷射，11 台车各有技能，还有道具战。",
+   "keysEn": "WASD drive, Space drift, Shift boost, E item",
+   "keysZh": "WASD 驾驶，空格 漂移，Shift 加速，E 道具"
+  },
+  "2131618841864343621": {
+   "name": "Stay Tuned",
+   "nameZh": "别换台 Stay Tuned",
+   "genre": "horror",
+   "en": "Halloween 1997. A cartoon host is loose in the yellow backrooms. Headphones recommended.",
+   "zh": "1997 年万圣夜，卡通主持人在黄色后室里游荡。建议戴耳机。"
+  },
+  "2131795096723206491": {
+   "name": "SKYRIFT: Sky City Racing",
+   "nameZh": "天空城赛道 SKYRIFT",
+   "genre": "racing",
+   "en": "Drift through the clouds on a highway hung between glass towers.",
+   "zh": "在悬于玻璃高塔之间的公路上，穿云漂移。"
+  },
+  "2132028190524621077": {
+   "name": "Hard Dock",
+   "nameZh": "硬对接 Hard Dock",
+   "genre": "simulation",
+   "en": "The spinning docking scene from Interstellar, except you have to match the rotation yourself.",
+   "zh": "《星际穿越》的旋转对接名场面，这次得由你亲手对准转速。"
+  },
+  "2133954944185385054": {
+   "name": "Finalissima",
+   "nameZh": "决赛之夜 Finalissima",
+   "genre": "sports",
+   "en": "Spain against Argentina in a World Cup final, with 80,000 fans, broadcast cameras and replays.",
+   "zh": "世界杯决赛，西班牙对阿根廷，八万观众、转播镜头和回放一应俱全。",
+   "keysEn": "WASD or arrows move, Shift sprint, Space action, mouse aim and shoot, gamepad supported",
+   "keysZh": "WASD 或方向键 移动，Shift 冲刺，空格 动作，鼠标瞄准射门，支持手柄"
+  },
+  "2131673569138479267": {
+   "name": "Cloudsea Four Realms",
+   "nameZh": "云海四境",
+   "genre": "action",
+   "en": "Run a red-scarfed adventurer through floating worlds and add levels of your own. No external assets.",
+   "zh": "戴红围巾的冒险者穿行云海世界，还能自己加关卡。没有用任何外部素材。"
+  },
+  "2131601732006486331": {
+   "name": "Stellar Prompt",
+   "nameZh": "星之提示词 星のプロンプト",
+   "genre": "other",
+   "en": "A full anime gacha show: summon twelve star spirits based on ChatGPT models. Free pulls, in Japanese.",
+   "zh": "完整的二次元抽卡演出：召唤以 ChatGPT 各代模型为原型的 12 位星灵。免费抽，日文界面。",
+   "keysEn": "Click to summon once or ten times",
+   "keysZh": "点击 单抽或十连",
+   "shot": "live"
+  },
+  "2135372183044059479": {
+   "name": "Wave Ride",
+   "nameZh": "浪管 Wave Ride",
+   "genre": "sports",
+   "en": "Surf deep inside a breaking wave with dolphins in the wall of water beside you, or sit back and watch the film.",
+   "zh": "冲进卷起的浪管深处，海豚就在身边的水墙里。也可以只看影片模式。"
+  },
+  "2131850007171244512": {
+   "name": "Shiftforge",
+   "nameZh": "变形熔炉 Shiftforge",
+   "genre": "action",
+   "en": "A mech that turns into a truck mid-stride. Fight across six planets, each unlocked by the last.",
+   "zh": "边跑边从卡车变成机甲，横扫六颗星球，打完一颗解锁下一颗。",
+   "keysEn": "F or T to shift between vehicle and robot",
+   "keysZh": "F 或 T 切换车辆和机器人形态"
+  },
+  "2134072256787857428": {
+   "name": "Hyakuya Frontline: RAIMEI",
+   "nameZh": "百夜前线·雷鸣 Hyakuya Frontline",
+   "genre": "action",
+   "en": "Pilot a four-meter mech, roller-dash through tank columns and punch what is left. A free Windows download on itch.io.",
+   "zh": "驾驶四米高的机甲，滑行冲散坦克纵队，剩下的用拳头解决。itch.io 上的免费 Windows 下载版。",
+   "keysEn": "Gamepad: A deploy, LB roller-dash, RT fire",
+   "keysZh": "手柄：A 出击，LB 滑行，RT 开火",
+   "kind": "download"
+  },
+  "2133662422581772337": {
+   "name": "Foxfire",
+   "nameZh": "狐火 Foxfire",
+   "genre": "action",
+   "en": "A small fox runs along the back of a giant dragon, jumps through fire, grows wings and crosses into a second world.",
+   "zh": "小狐狸在巨龙背上奔跑，跳过火圈，长出翅膀，飞进第二个世界。"
+  },
+  "2131642861619917060": {
+   "name": "Caldera Quay",
+   "nameZh": "火山港之夜 Caldera Quay",
+   "genre": "racing",
+   "en": "Drift a copper sports coupe through a rain-slicked harbor town at night, against the clock.",
+   "zh": "夜雨中的港口小镇，开着铜色跑车漂移计时赛。",
+   "keysEn": "C controls, Esc menu",
+   "keysZh": "C 看按键，Esc 菜单"
+  },
+  "2131674140650426604": {
+   "name": "SKYRIFT",
+   "nameZh": "天空裂隙 SKYRIFT",
+   "genre": "racing",
+   "en": "Fly through 22 glowing gates above the Emerald Strait as fast as you can. In Korean.",
+   "zh": "在翡翠海峡上空以最快速度穿过 22 道光门。界面为韩语。",
+   "keysEn": "Enter to start, WASD steer, Space boost, Esc pause",
+   "keysZh": "回车 开始，WASD 转向，空格 加速，Esc 暂停"
+  },
+  "2135162447145169323": {
+   "name": "Black Ice",
+   "nameZh": "黑冰 Black Ice",
+   "genre": "explore",
+   "en": "Skate across the ice at night after a fox made of northern lights. The full code is public.",
+   "zh": "夜里滑过冰面，追一只由极光变成的狐狸。代码全部公开。"
+  },
+  "2132916688987586816": {
+   "name": "Les Catalan Rooms",
+   "nameZh": "外婆家的圣诞 Les Catalan Rooms",
+   "genre": "horror",
+   "en": "Christmas 1996 at grandma's house, and the Catalan Christmas log is no longer where you left it.",
+   "zh": "1996 年圣诞，外婆家，那根加泰罗尼亚圣诞木头不在你放的地方了。"
+  },
+  "2135774947419316557": {
+   "name": "Last Drop",
+   "nameZh": "最后一滴油 Last Drop",
+   "genre": "racing",
+   "en": "Coax an old pickup over the hills to the next fuel can before the tank runs dry. A round takes a minute.",
+   "zh": "开着老皮卡翻过山坡，赶在油箱见底前够到下一桶油。一局一分钟。",
+   "keysEn": "Hold to drive, release to slow down, mouse to look around",
+   "keysZh": "按住 前进，松开 减速，移动鼠标 看四周"
+  },
+  "2131776728871887106": {
+   "name": "BREAK",
+   "nameZh": "破界 BREAK",
+   "genre": "action",
+   "en": "A silver-haired heroine dives off a skyscraper and slices through red mech squads.",
+   "zh": "银发女主从摩天楼一跃而下，切开成群的红色机甲。",
+   "keysEn": "W and Space swing, J blade, K fire, Shift dash, E special",
+   "keysZh": "W 加空格 摆荡，J 刀，K 射击，Shift 冲刺，E 必杀"
+  },
+  "2135753672202260743": {
+   "name": "Mountain King",
+   "nameZh": "山之王 Mountain King",
+   "genre": "action",
+   "en": "A warrior in a red cape, a green valley, and a mountain that opens its eyes and fights back.",
+   "zh": "红披风战士，翠绿山谷，还有一座睁开眼睛开始反击的山。"
+  },
+  "2135166935591494081": {
+   "name": "Silent Killer",
+   "nameZh": "沉默杀手 Silent Killer",
+   "genre": "simulation",
+   "en": "Command a WWII submarine through five missions. Ten agents finished it in 29 minutes.",
+   "zh": "指挥二战潜艇完成五个任务。十个智能体并行，29 分钟做完。"
+  },
+  "2135159090829836425": {
+   "name": "Below the Radar",
+   "nameZh": "雷达之下 Below the Radar",
+   "genre": "simulation",
+   "en": "Fly a jet low between Grand Canyon walls, meet a stealth bomber and chase a UFO.",
+   "zh": "驾驶战机在大峡谷峭壁间低飞，遭遇隐形轰炸机，还要追一架 UFO。"
+  },
+  "2135164356388180388": {
+   "name": "Soulgate",
+   "nameZh": "魂之门 Soulgate",
+   "genre": "rpg",
+   "en": "Vampire Survivors as an MMO: an open world with dungeons, raids, loot and player fights.",
+   "zh": "MMO 版《吸血鬼幸存者》：开放世界、地下城、团本、掉落和玩家对战。"
+  },
+  "2135143576145436890": {
+   "name": "Ocean Drive Racing",
+   "nameZh": "海滨大道 Ocean Drive",
+   "genre": "racing",
+   "en": "A sunny arcade race along a palm-lined seafront, from one prompt and 30 minutes of work.",
+   "zh": "棕榈海岸线上的阳光街机赛车，一条提示词，30 分钟完成。"
+  },
+  "2135173248115773480": {
+   "name": "Fledge",
+   "nameZh": "展翅 Fledge",
+   "genre": "explore",
+   "en": "A doodle bird takes off from the author's about page, and the further you fly the more real the world gets. Online for a limited time.",
+   "zh": "一只涂鸦小鸟从作者的简介页起飞，飞得越远，世界越真实。限时开放。",
+   "keysEn": "Space to start flying",
+   "keysZh": "空格 起飞",
+   "shot": "live"
+  },
+  "2135899952169763082": {
+   "name": "Fold Town",
+   "nameZh": "折纸小镇 Fold Town",
+   "genre": "simulation",
+   "en": "Click to fold little papercraft houses into a seaside town, in the spirit of Townscaper.",
+   "zh": "点一点，把纸房子折成一座海边小镇，灵感来自 Townscaper。",
+   "keysEn": "Click to build",
+   "keysZh": "鼠标点击建造"
+  },
+  "2135180160970145794": {
+   "name": "Brrrrt",
+   "nameZh": "疣猪狗斗 Brrrrt",
+   "genre": "simulation",
+   "en": "An A-10 dogfight over dry hills that at times looks more like footage than a game. Made in Godot.",
+   "zh": "驾驶 A-10 在荒山上空狗斗，有时看着更像实拍。用 Godot 制作。"
+  },
+  "2135188130395234750": {
+   "name": "MOTE",
+   "nameZh": "微尘 MOTE",
+   "genre": "simulation",
+   "en": "Be the god of a tiny world and watch it react. One 550 KB page with no textures and no engine.",
+   "zh": "当一个微小世界的神，看它如何回应你。一个 550 KB 的网页，没有贴图，没有引擎。"
+  },
+  "2135129312168735103": {
+   "name": "Hanami GP",
+   "nameZh": "浮世绘赛车 Hanami GP",
+   "genre": "racing",
+   "en": "Race through a living Japanese woodblock print. All code, no image files, made in 31 minutes for $9.38.",
+   "zh": "在会动的浮世绘里赛车。全部由代码画成，31 分钟，花费 9.38 美元。"
+  },
+  "2135735543317381296": {
+   "name": "Istanbul Ferry Captain",
+   "nameZh": "伊斯坦布尔轮渡船长",
+   "genre": "simulation",
+   "en": "Take ferries across the Bosphorus on time and earn enough to upgrade your ship. Menus are in Turkish.",
+   "zh": "在博斯普鲁斯海峡准点开渡轮，攒钱升级你的船。菜单为土耳其语。"
+  },
+  "2135182357816566016": {
+   "name": "Catch the Starship",
+   "nameZh": "接住星舰 Catch the Starship",
+   "genre": "simulation",
+   "en": "Bring a falling Starship back to the tower and settle it into the arms. It is much harder than SpaceX makes it look.",
+   "zh": "把坠落的星舰带回发射塔，稳稳放进机械臂。比 SpaceX 看起来难得多。"
+  },
+  "2135530031732715714": {
+   "name": "Cloudfall",
+   "nameZh": "云坠 Cloudfall",
+   "genre": "action",
+   "en": "A Zelda-like 3D adventure with no engine, no asset files and no audio files, made by a joint swarm of Opus 5.6 and Astra agents.",
+   "zh": "塞尔达式 3D 冒险，没有引擎、素材文件和音频文件，由 Opus 5.6 和 Astra 智能体合作完成。"
+  }
+ }
 }

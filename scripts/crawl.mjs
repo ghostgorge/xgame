@@ -62,16 +62,19 @@ for (const g of byPost.values()) {
   const k = g.feed === 'manual' ? 'manual:' + g.slug : playKey(g.play), o = byPlay.get(k);
   if (!o || (g.feed === 'manual') || (o.feed !== 'manual' && g.likes > o.likes)) byPlay.set(k, g);
 }
-let games = [...byPlay.values()].filter(g => g.feed === 'manual' || g.likes >= (cfg.minLikes[g.model] ?? 100) || curated.games[g.postId]);
+// The catalog is about X: outside the hand-picked entries, a game needs a post there.
+let games = [...byPlay.values()].filter(g => g.feed === 'manual' || g.postId && (g.likes >= (cfg.minLikes[g.model] ?? 100) || curated.games[g.postId]));
 
 /* 3 ── live numbers from the X post */
 async function xStats(id) {
   try {
-    const { tweet: t } = await (await get(`https://api.fxtwitter.com/status/${id}`, { tries: 2 })).json();
+    const res = await get(`https://api.fxtwitter.com/status/${id}`, { tries: 2, headers: { origin: 'https://ghostgorge.github.io' } });
+    report.xCors = res.headers.get('access-control-allow-origin');
+    const { tweet: t } = await res.json();
     if (!t) throw new Error('empty');
     const m = t.media || {}, vid = m.videos?.[0], pho = m.photos?.[0];
     return { likes: t.likes, reposts: t.retweets, replies: t.replies, views: t.views ?? null, posted: new Date(t.created_timestamp * 1000).toISOString(),
-      author: t.author?.name, handle: t.author?.screen_name, media: vid?.thumbnail_url || pho?.url || null, text: t.text };
+      author: t.author?.name, handle: t.author?.screen_name, media: vid?.thumbnail_url || pho?.url || null, video: vid?.url || null, text: t.text };
   } catch (e) {
     if (e.status === 404) return { gone: true };
     const t = await (await get(`https://cdn.syndication.twimg.com/tweet-result?id=${id}&token=a`, { tries: 2 })).json();
@@ -96,7 +99,7 @@ games = await pool(games, 6, async g => {
     posted: (live && s.posted) || g.posted || was?.posted || null,
     likes: live ? s.likes : Math.max(g.likes || 0, was?.likes || 0), reposts: live ? s.reposts ?? null : was?.reposts ?? null,
     replies: live ? s.replies ?? null : was?.replies ?? null, views: live ? s.views ?? was?.views ?? null : was?.views ?? null,
-    media: (live && s.media) || was?.media || null, postText: (live && s.text) || was?.postText || '', postGone: !!s?.gone, statsAt: live ? new Date().toISOString() : was?.statsAt || null,
+    media: (live && s.media) || was?.media || null, video: (live && s.video) || was?.video || null, ok404: !!c.ok404, postText: (live && s.text) || was?.postText || '', postGone: !!s?.gone, statsAt: live ? new Date().toISOString() : was?.statsAt || null,
     shotPick: c.shot || null, hide: !!c.hide, added: was?.added || new Date().toISOString().slice(0, 10)
   };
 });

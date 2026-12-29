@@ -239,7 +239,7 @@
   },
   {
    "id": "2131546330287784256",
-   "slug": "zombie-city-in-a-storm",
+   "slug": "black-rain-requiem",
    "model": "astra",
    "name": "Zombie City in a Storm",
    "nameZh": "",
@@ -277,7 +277,7 @@
   },
   {
    "id": "2132062028676112460",
-   "slug": "open-world-racing-game-turned-cyberpunk",
+   "slug": "shuto-edenfall",
    "model": "astra",
    "name": "Open-World Racing Game Turned Cyberpunk",
    "nameZh": "",
@@ -386,7 +386,7 @@
   },
   {
    "id": "2135388444490903605",
-   "slug": "raw-webgpu-playable-3d-demo-in-a-browser-tab",
+   "slug": "longboard-coast",
    "model": "opus",
    "name": "Raw WebGPU playable 3D demo in a browser tab",
    "nameZh": "",
@@ -421,7 +421,7 @@
   },
   {
    "id": "2131870709098107222",
-   "slug": "spider-man-game-in-the-spider-verse-style",
+   "slug": "swingverse",
    "model": "astra",
    "name": "Spider-Man Game in the Spider-Verse Style",
    "nameZh": "",
@@ -458,7 +458,7 @@
   },
   {
    "id": "2131539183445446770",
-   "slug": "dark-fantasy-rpg-with-a-gothic-cathedral",
+   "slug": "vespers-of-the-drowned",
    "model": "astra",
    "name": "Dark Fantasy RPG with a Gothic Cathedral",
    "nameZh": "",
@@ -533,7 +533,7 @@
   },
   {
    "id": "2135100311656366451",
-   "slug": "slopwater-2",
+   "slug": "slopwater-opus-edition",
    "model": "opus",
    "name": "Slopwater",
    "nameZh": "",
@@ -608,7 +608,7 @@
   },
   {
    "id": "2135357554809004311",
-   "slug": "rallybench",
+   "slug": "trollvei-84-rallybench",
    "model": "opus",
    "name": "RallyBench",
    "nameZh": "",
@@ -682,7 +682,7 @@
   },
   {
    "id": "2131561938668945746",
-   "slug": "pirate-ship-cannon-battle",
+   "slug": "blacktide",
    "model": "astra",
    "name": "Pirate Ship Cannon Battle",
    "nameZh": "",
@@ -756,7 +756,7 @@
   },
   {
    "id": "2131510340601233874",
-   "slug": "duskward-2",
+   "slug": "duskward-2-x",
    "model": "astra",
    "name": "Duskward",
    "nameZh": "",
@@ -903,7 +903,7 @@
   },
   {
    "id": "2134230485006201049",
-   "slug": "flyboard",
+   "slug": "flyboard-nova-marina",
    "model": "astra",
    "name": "Flyboard",
    "nameZh": "",
@@ -1014,7 +1014,7 @@
   },
   {
    "id": "2131815679796052441",
-   "slug": "fishing-boat-through-a-night-storm",
+   "slug": "storm-run",
    "model": "astra",
    "name": "Fishing Boat Through a Night Storm",
    "nameZh": "",
@@ -1088,7 +1088,7 @@
   },
   {
    "id": "2131795643161252294",
-   "slug": "barovia-from-curse-of-strahd",
+   "slug": "barovia",
    "model": "astra",
    "name": "Barovia from Curse of Strahd",
    "nameZh": "",
@@ -1232,7 +1232,7 @@
   },
   {
    "id": "2132511568579747850",
-   "slug": "anime-fighting-game",
+   "slug": "heaven-and-earth",
    "model": "astra",
    "name": "Anime Fighting Game",
    "nameZh": "",
@@ -1269,7 +1269,7 @@
   },
   {
    "id": "2131953259095204072",
-   "slug": "shibuya-open-world-driving-game",
+   "slug": "shibuya-afterglow",
    "model": "astra",
    "name": "Shibuya Open-World Driving Game",
    "nameZh": "",
@@ -1453,7 +1453,7 @@
   },
   {
    "id": "2131632836381962518",
-   "slug": "webgpu-biking-game",
+   "slug": "citadel-downhill",
    "model": "astra",
    "name": "WebGPU Biking Game",
    "nameZh": "",
@@ -1673,7 +1673,7 @@
   },
   {
    "id": "2131879754135408709",
-   "slug": "snowboarding-down-montreal",
+   "slug": "bonjour-high",
    "model": "astra",
    "name": "Snowboarding Down Montreal",
    "nameZh": "",
@@ -1780,7 +1780,7 @@
   },
   {
    "id": "2131833286834245657",
-   "slug": "breakwater-2",
+   "slug": "breakwater-skyfall",
    "model": "astra",
    "name": "Breakwater",
    "nameZh": "",
@@ -2000,7 +2000,7 @@
   },
   {
    "id": "2131966397328843036",
-   "slug": "ashen-pass",
+   "slug": "samurai-kitten-ashen-pass",
    "model": "astra",
    "name": "Ashen Pass",
    "nameZh": "",
@@ -2331,7 +2331,7 @@
   },
   {
    "id": "2131719671632306414",
-   "slug": "a-game-about-the-1956-hungarian-revolution",
+   "slug": "corvin-56",
    "model": "astra",
    "name": "A Game About the 1956 Hungarian Revolution",
    "nameZh": "",
@@ -2697,7 +2697,7 @@
   },
   {
    "id": "2132096974149104007",
-   "slug": "open-world-set-in-the-year-10",
+   "slug": "port-solana",
    "model": "astra",
    "name": "Open World Set in the Year 10",
    "nameZh": "",
@@ -2734,7 +2734,7 @@
   },
   {
    "id": "2131659049246581024",
-   "slug": "open-world-racing-on-dubai-roads",
+   "slug": "veloce-dubai",
    "model": "astra",
    "name": "Open-World Racing on Dubai Roads",
    "nameZh": "",
@@ -2772,7 +2772,7 @@
   },
   {
    "id": "2134072256787857428",
-   "slug": "hyakuya-frontline",
+   "slug": "hyakuya-frontline-raimei",
    "model": "astra",
    "name": "Hyakuya Frontline",
    "nameZh": "",
@@ -2923,7 +2923,7 @@
   },
   {
    "id": "2131795096723206491",
-   "slug": "skyrift",
+   "slug": "skyrift-sky-city-racing",
    "model": "astra",
    "name": "SKYRIFT",
    "nameZh": "",
@@ -3067,7 +3067,7 @@
   },
   {
    "id": "2132291168033714448",
-   "slug": "degods-multiplayer-fps-in-the-browser",
+   "slug": "dead-air",
    "model": "astra",
    "name": "DeGods Multiplayer FPS in the Browser",
    "nameZh": "",
@@ -3141,7 +3141,7 @@
   },
   {
    "id": "2132199833381564776",
-   "slug": "apex",
+   "slug": "apex-san-francisco",
    "model": "astra",
    "name": "APEX",
    "nameZh": "",
@@ -3364,7 +3364,7 @@
   },
   {
    "id": "2131878174145528269",
-   "slug": "racing-game-where-the-cars-are-rpg-characters",
+   "slug": "windup-bay",
    "model": "astra",
    "name": "Racing Game Where the Cars Are RPG Characters",
    "nameZh": "",
@@ -3401,7 +3401,7 @@
   },
   {
    "id": "2131724303699730654",
-   "slug": "volt-rush",
+   "slug": "volt-rush-pulse",
    "model": "astra",
    "name": "Volt Rush",
    "nameZh": "",
@@ -3475,7 +3475,7 @@
   },
   {
    "id": "2133825599965909496",
-   "slug": "jinsha-submerged-sun",
+   "slug": "submerged-sun",
    "model": "astra",
    "name": "Jinsha Submerged Sun",
    "nameZh": "",
@@ -3512,7 +3512,7 @@
   },
   {
    "id": "2131667152197583020",
-   "slug": "wake-up",
+   "slug": "wake-up-x",
    "model": "astra",
    "name": "WAKE UP",
    "nameZh": "",
@@ -3586,7 +3586,7 @@
   },
   {
    "id": "2131731302869336080",
-   "slug": "stardew-style-game-about-kids-businesses",
+   "slug": "startup-kid",
    "model": "astra",
    "name": "Stardew-Style Game About Kids' Businesses",
    "nameZh": "",
@@ -3697,7 +3697,7 @@
   },
   {
    "id": "2131601732006486331",
-   "slug": "g-2131601732006486331",
+   "slug": "stellar-prompt",
    "model": "astra",
    "name": "星のプロンプト",
    "nameZh": "",
@@ -3917,7 +3917,7 @@
   },
   {
    "id": "2131850007171244512",
-   "slug": "mecha-battles-across-six-planets",
+   "slug": "shiftforge",
    "model": "astra",
    "name": "Mecha Battles Across Six Planets",
    "nameZh": "",
@@ -4137,7 +4137,7 @@
   },
   {
    "id": "2135252778452959416",
-   "slug": "the-dino-who-lives-on-a-404-page",
+   "slug": "404-dino",
    "model": "opus",
    "name": "The dino who lives on a 404 page",
    "nameZh": "",
@@ -4174,7 +4174,7 @@
   },
   {
    "id": "2134429632875147641",
-   "slug": "parallel-park",
+   "slug": "parallel-park-public-shame",
    "model": "astra",
    "name": "Parallel Park",
    "nameZh": "",
@@ -4285,7 +4285,7 @@
   },
   {
    "id": "2132077682850755055",
-   "slug": "siege",
+   "slug": "ashes-of-heaven-the-siege",
    "model": "astra",
    "name": "Siege",
    "nameZh": "",
@@ -4360,7 +4360,7 @@
   },
   {
    "id": "2132185828801552811",
-   "slug": "nordschleife-time-attack",
+   "slug": "apex-nordschleife",
    "model": "astra",
    "name": "Nordschleife Time Attack",
    "nameZh": "",
@@ -4434,7 +4434,7 @@
   },
   {
    "id": "2131673569138479267",
-   "slug": "3d-game-where-you-can-add-levels",
+   "slug": "cloudsea-four-realms",
    "model": "astra",
    "name": "3D Game Where You Can Add Levels",
    "nameZh": "",
@@ -4656,7 +4656,7 @@
   },
   {
    "id": "2131674140650426604",
-   "slug": "skyrift-2",
+   "slug": "skyrift",
    "model": "astra",
    "name": "SKYRIFT",
    "nameZh": "",
@@ -4841,7 +4841,7 @@
   },
   {
    "id": "2135143576145436890",
-   "slug": "ocean-drive",
+   "slug": "ocean-drive-racing",
    "model": "opus",
    "name": "Ocean Drive",
    "nameZh": "",

@@ -1,4 +1,6 @@
 name: Update catalog
+# Every 6 hours: refresh X numbers and link checks (about a minute).
+# Only games that are new or lack a screenshot get a browser visit.
 on:
   schedule:
     - cron: '17 */6 * * *'
@@ -14,6 +16,10 @@ jobs:
   crawl:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      shards: ${{ steps.check.outputs.shards }}
+      only: ${{ steps.check.outputs.only }}
+      sha: ${{ steps.push.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,58 +27,68 @@ jobs:
       - name: Crawl X numbers and game lists
         env: { X_BEARER_TOKEN: '${{ secrets.X_BEARER_TOKEN }}' }
         run: node scripts/crawl.mjs
-      - uses: actions/upload-artifact@v4
-        with:
-          name: catalog
-          retention-days: 1
-          path: |
-            data/catalog.json
-            data/candidates.json
-            site/data/history.json
-  probe:
+      - name: Check every play link
+        id: check
+        run: node scripts/check.mjs
+      - run: node scripts/build.mjs
+      - name: Commit
+        id: push
+        run: bash scripts/commit.sh "data: refresh heat and links"
+  shots:
     needs: crawl
+    if: ${{ needs.crawl.outputs.shards != '[]' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     strategy:
       fail-fast: false
-      matrix: { shard: [0, 1, 2, 3, 4, 5] }
+      matrix: { shard: '${{ fromJSON(needs.crawl.outputs.shards) }}' }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: '${{ needs.crawl.outputs.sha }}' }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - uses: actions/download-artifact@v4
-        with: { name: catalog }
       - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
-      - name: Open the games, take screenshots
-        env: { SHARD: '${{ matrix.shard }}/6', JOBS: '3' }
-        run: node scripts/probe.mjs
+      - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg)
+      - run: touch /tmp/start && sleep 1 && node scripts/probe.mjs
+        env: { SHARD: '${{ matrix.shard }}', ONLY: '${{ needs.crawl.outputs.only }}' }
+      - name: Collect new files
+        if: ${{ !cancelled() }}
+        run: mkdir -p pack && find site/shots out -type f -newer /tmp/start 2>/dev/null | tar cf pack/files.tar -T -
       - uses: actions/upload-artifact@v4
-        with:
-          name: probe-${{ matrix.shard }}
-          retention-days: 1
-          path: |
-            out/
-            site/shots/
-  commit:
-    needs: probe
-    if: ${{ !cancelled() && needs.probe.result != 'skipped' }}
+        if: ${{ !cancelled() }}
+        with: { name: 'shots-${{ strategy.job-index }}', path: pack/files.tar, retention-days: 1 }
+  merge:
+    needs: [crawl, shots]
+    if: ${{ !cancelled() && needs.shots.result != 'skipped' && needs.crawl.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - uses: actions/download-artifact@v4
-        with: { merge-multiple: true }
-      - run: node scripts/merge-probes.mjs
-      - name: Build site data
-        run: if [ -f scripts/build.mjs ]; then node scripts/build.mjs; fi
-      - name: Commit fresh data
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A data site
-          git diff --cached --quiet && exit 0
-          git commit -m "data: refresh catalog $(date -u +%FT%H:%MZ)"
-          git pull --rebase -X theirs origin "$GITHUB_REF_NAME"
-          git push origin "HEAD:$GITHUB_REF_NAME"
+        with: { path: packs }
+      - run: for f in packs/*/files.tar; do tar xf "$f"; done; rm -rf packs
+      - run: node scripts/merge-probes.mjs && node scripts/build.mjs
+      - run: bash scripts/commit.sh "data: add screenshots"
+  deploy:
+    needs: [crawl, shots, merge]
+    if: ${{ !cancelled() && needs.crawl.result == 'success' && github.ref_name == github.event.repository.default_branch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: read, pages: write, id-token: write }
+    environment: { name: github-pages }
+    steps:
+      - name: Is GitHub Pages switched on?
+        id: pages
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1 && echo on=true >> "$GITHUB_OUTPUT" || echo "Pages is off; skipping deploy" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/checkout@v4
+        if: steps.pages.outputs.on
+        with: { ref: '${{ github.ref_name }}' }
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outputs.on
+        with: { path: site }
+      - uses: actions/deploy-pages@v4
+        if: steps.pages.outputs.on
