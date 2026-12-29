@@ -52,9 +52,9 @@
    "reposts": 967,
    "replies": 457,
    "views": 1546159,
-   "shot": null,
-   "gpu": false,
-   "mb": null,
+   "shot": "shots/afterlight.x.webp",
+   "gpu": true,
+   "mb": 58.6,
    "status": "ok"
   },
   {
@@ -220,9 +220,9 @@
    "reposts": 581,
    "replies": 482,
    "views": 2146206,
-   "shot": null,
-   "gpu": false,
-   "mb": null,
+   "shot": "shots/shuto-edenfall.x.webp",
+   "gpu": true,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -388,9 +388,9 @@
    "reposts": 415,
    "replies": 146,
    "views": 479115,
-   "shot": null,
-   "gpu": false,
-   "mb": null,
+   "shot": "shots/tenochtitlan.x.webp",
+   "gpu": true,
+   "mb": 290.9,
    "status": "ok"
   },
   {
@@ -416,7 +416,7 @@
    "reposts": 84,
    "replies": 204,
    "views": 349830,
-   "shot": "shots/slopwater-opus-edition.live.webp",
+   "shot": "shots/slopwater-opus-edition.x.webp",
    "gpu": false,
    "mb": 6.5,
    "status": "ok"
@@ -556,9 +556,9 @@
    "reposts": 187,
    "replies": 74,
    "views": 597573,
-   "shot": null,
-   "gpu": false,
-   "mb": null,
+   "shot": "shots/formula-racer.x.webp",
+   "gpu": true,
+   "mb": 4.7,
    "status": "ok"
   },
   {
@@ -584,9 +584,9 @@
    "reposts": null,
    "replies": null,
    "views": null,
-   "shot": null,
-   "gpu": false,
-   "mb": null,
+   "shot": "shots/hollow-wake-2-0.live.webp",
+   "gpu": true,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -670,7 +670,7 @@
    "views": 428416,
    "shot": "shots/flyboard-nova-marina.x.webp",
    "gpu": false,
-   "mb": 45,
+   "mb": 45.3,
    "status": "ok"
   },
   {
@@ -696,9 +696,9 @@
    "reposts": 170,
    "replies": 63,
    "views": 156485,
-   "shot": null,
+   "shot": "shots/whisperwood-travelers.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 51.8,
    "status": "ok"
   },
   {
@@ -838,7 +838,7 @@
    "views": 196913,
    "shot": "shots/torchlight-depths.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.2,
    "status": "ok"
   },
   {
@@ -864,9 +864,9 @@
    "reposts": 109,
    "replies": 69,
    "views": 188417,
-   "shot": null,
+   "shot": "shots/breakwater.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 16.6,
    "status": "ok"
   },
   {
@@ -894,7 +894,7 @@
    "views": 174660,
    "shot": "shots/guizang-isle.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -922,7 +922,7 @@
    "views": 129846,
    "shot": "shots/heaven-and-earth.x.webp",
    "gpu": false,
-   "mb": 14.6,
+   "mb": 14.7,
    "status": "ok"
   },
   {
@@ -1032,7 +1032,7 @@
    "reposts": 112,
    "replies": 164,
    "views": 215901,
-   "shot": null,
+   "shot": "shots/changfeng.x.webp",
    "gpu": false,
    "mb": null,
    "status": "ok"
@@ -1146,7 +1146,7 @@
    "views": 138038,
    "shot": "shots/thirty-floors-up.x.webp",
    "gpu": true,
-   "mb": 1.5,
+   "mb": 0.3,
    "status": "guarded"
   },
   {
@@ -1172,9 +1172,9 @@
    "reposts": 57,
    "replies": 49,
    "views": 115408,
-   "shot": null,
+   "shot": "shots/the-wandering-house.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 3,
    "status": "ok"
   },
   {
@@ -1340,9 +1340,9 @@
    "reposts": 93,
    "replies": 80,
    "views": 78339,
-   "shot": null,
+   "shot": "shots/hell-yeah-knights-on-bikes.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 23.9,
    "status": "ok"
   },
   {
@@ -1370,7 +1370,7 @@
    "views": 124736,
    "shot": "shots/empty.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 8.6,
    "status": "ok"
   },
   {
@@ -1454,7 +1454,7 @@
    "views": 86360,
    "shot": "shots/sudestada.x.webp",
    "gpu": false,
-   "mb": 12.6,
+   "mb": 15,
    "status": "ok"
   },
   {
@@ -1508,9 +1508,9 @@
    "reposts": 46,
    "replies": 47,
    "views": 118256,
-   "shot": null,
+   "shot": "shots/lost-marbles-2.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 20.3,
    "status": "ok"
   },
   {
@@ -1538,7 +1538,7 @@
    "views": 39136,
    "shot": "shots/emberfall-hollow.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -1650,7 +1650,7 @@
    "views": 71362,
    "shot": "shots/ashes-of-the-bells.x.webp",
    "gpu": true,
-   "mb": 1.5,
+   "mb": 0.4,
    "status": "guarded"
   },
   {
@@ -1676,9 +1676,9 @@
    "reposts": 37,
    "replies": 29,
    "views": 77574,
-   "shot": null,
+   "shot": "shots/openshanshui.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 37.5,
    "status": "ok"
   },
   {
@@ -1817,8 +1817,8 @@
    "replies": 15,
    "views": 37108,
    "shot": "shots/rubcraft.x.webp",
-   "gpu": false,
-   "mb": null,
+   "gpu": true,
+   "mb": 11.2,
    "status": "ok"
   },
   {
@@ -1844,9 +1844,9 @@
    "reposts": 44,
    "replies": 53,
    "views": 20685,
-   "shot": null,
+   "shot": "shots/smoov.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -1986,7 +1986,7 @@
    "views": 40289,
    "shot": "shots/standing-rain.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.3,
    "status": "ok"
   },
   {
@@ -2012,9 +2012,9 @@
    "reposts": 32,
    "replies": 43,
    "views": 19967,
-   "shot": null,
+   "shot": "shots/port-solana.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 2.9,
    "status": "ok"
   },
   {
@@ -2042,7 +2042,7 @@
    "views": 55314,
    "shot": "shots/veloce-dubai.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.6,
    "status": "ok"
   },
   {
@@ -2098,7 +2098,7 @@
    "views": 26909,
    "shot": "shots/aftertide.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 2.8,
    "status": "ok"
   },
   {
@@ -2126,7 +2126,7 @@
    "views": 19523,
    "shot": "shots/konbini.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -2154,7 +2154,7 @@
    "views": 30485,
    "shot": "shots/kirino-gokart.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 3.7,
    "status": "ok"
   },
   {
@@ -2180,9 +2180,9 @@
    "reposts": 26,
    "replies": 27,
    "views": 61997,
-   "shot": null,
+   "shot": "shots/skyrift-sky-city-racing.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 4.1,
    "status": "ok"
   },
   {
@@ -2266,7 +2266,7 @@
    "views": 52939,
    "shot": "shots/times-table.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.2,
    "status": "ok"
   },
   {
@@ -2348,9 +2348,9 @@
    "reposts": 4,
    "replies": 30,
    "views": 20532,
-   "shot": null,
+   "shot": "shots/apex-san-francisco.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 4.1,
    "status": "ok"
   },
   {
@@ -2434,7 +2434,7 @@
    "views": 38171,
    "shot": "shots/kowloon-afterimage.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -2516,9 +2516,9 @@
    "reposts": 12,
    "replies": 16,
    "views": 14680,
-   "shot": null,
+   "shot": "shots/windup-bay.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 14.4,
    "status": "ok"
   },
   {
@@ -2546,7 +2546,7 @@
    "views": 15879,
    "shot": "shots/volt-rush-pulse.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 13,
    "status": "ok"
   },
   {
@@ -2656,9 +2656,9 @@
    "reposts": 9,
    "replies": 26,
    "views": 16300,
-   "shot": null,
+   "shot": "shots/startup-kid.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -2686,7 +2686,7 @@
    "views": 37397,
    "shot": "shots/astra-boy-sky-circuit.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.8,
    "status": "ok"
   },
   {
@@ -2714,7 +2714,7 @@
    "views": 18622,
    "shot": "shots/skybreak.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 28.3,
    "status": "ok"
   },
   {
@@ -2798,7 +2798,7 @@
    "views": 12469,
    "shot": "shots/stillwater.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 1.2,
    "status": "ok"
   },
   {
@@ -2824,7 +2824,7 @@
    "reposts": 9,
    "replies": 8,
    "views": 13551,
-   "shot": null,
+   "shot": "shots/undertow.x.webp",
    "gpu": false,
    "mb": null,
    "status": "ok"
@@ -2853,8 +2853,8 @@
    "replies": 16,
    "views": 10294,
    "shot": "shots/below-the-radar.x.webp",
-   "gpu": false,
-   "mb": null,
+   "gpu": true,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -2938,7 +2938,7 @@
    "views": 16692,
    "shot": "shots/infinite-blade-realm.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 19.6,
    "status": "ok"
   },
   {
@@ -2992,9 +2992,9 @@
    "reposts": 13,
    "replies": 7,
    "views": 17123,
-   "shot": null,
+   "shot": "shots/foundry-shift.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 55.7,
    "status": "ok"
   },
   {
@@ -3022,7 +3022,7 @@
    "views": 14163,
    "shot": "shots/tidewall.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -3050,7 +3050,7 @@
    "views": 8386,
    "shot": "shots/parallel-park-public-shame.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 1.7,
    "status": "ok"
   },
   {
@@ -3106,7 +3106,7 @@
    "views": 6209,
    "shot": "shots/404-dino.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 1.7,
    "status": "ok"
   },
   {
@@ -3160,9 +3160,9 @@
    "reposts": 9,
    "replies": 11,
    "views": 11028,
-   "shot": null,
+   "shot": "shots/sora.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 33.5,
    "status": "ok"
   },
   {
@@ -3274,7 +3274,7 @@
    "views": 9789,
    "shot": "shots/hard-dock.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 31.9,
    "status": "ok"
   },
   {
@@ -3302,7 +3302,7 @@
    "views": 11524,
    "shot": "shots/cloudsea-four-realms.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -3328,7 +3328,7 @@
    "reposts": 26,
    "replies": 22,
    "views": 10211,
-   "shot": null,
+   "shot": "shots/les-catalan-rooms.x.webp",
    "gpu": false,
    "mb": null,
    "status": "ok"
@@ -3386,7 +3386,7 @@
    "views": 38413,
    "shot": "shots/silent-killer.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.5,
    "status": "ok"
   },
   {
@@ -3442,7 +3442,7 @@
    "views": 8165,
    "shot": "shots/foxfire.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -3496,9 +3496,9 @@
    "reposts": 5,
    "replies": 7,
    "views": 17665,
-   "shot": null,
+   "shot": "shots/black-ice.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.4,
    "status": "ok"
   },
   {
@@ -3526,7 +3526,7 @@
    "views": 8396,
    "shot": "shots/brrrrt.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 33.7,
    "status": "ok"
   },
   {
@@ -3582,7 +3582,7 @@
    "views": 27337,
    "shot": "shots/mote.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.1,
    "status": "ok"
   },
   {
@@ -3664,10 +3664,10 @@
    "reposts": 18,
    "replies": 27,
    "views": 4921,
-   "shot": null,
-   "gpu": false,
-   "mb": null,
-   "status": "ok"
+   "shot": "shots/hanami-gp.x.webp",
+   "gpu": true,
+   "mb": 0.2,
+   "status": "guarded"
   },
   {
    "id": "2135735543317381296",
@@ -3694,7 +3694,7 @@
    "views": 12908,
    "shot": "shots/istanbul-ferry-captain.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 20.8,
    "status": "ok"
   },
   {
@@ -3721,8 +3721,8 @@
    "replies": 3,
    "views": 1956,
    "shot": "shots/cloudfall.x.webp",
-   "gpu": false,
-   "mb": null,
+   "gpu": true,
+   "mb": 28.7,
    "status": "ok"
   },
   {

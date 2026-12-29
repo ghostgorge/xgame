@@ -7,7 +7,17 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1,
+  "title": "Page not found - Ann Nguyen",
+  "text": "Page not found There's only a meadow here. Try: Checking the address Going back home Waking the dino (press space) HTTP ERROR 404 The private frontend for AI TypingMind Advertise your brand Created by Ann Nguyen You're the only one lost here right now",
+  "text2": "Page not found There's only a meadow here. Try: Checking the address Going back home Waking the dino (press space) HTTP ERROR 404 Page not found HTTP ERROR 404 · Go back home The private frontend for AI TypingMind Advertise your brand Created by Ann Nguyen 0 flowers You're the only one lost here right now",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 1.7,
+  "challenge": false,
+  "lq": 8.79,
+  "shotAt": "2026-12-29T10:04:20.802Z"
  },
  "aegis": {
   "at": "2026-12-29T09:47:40.054Z",
@@ -22,7 +32,10 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "xq": 9.47,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132578110553870336/img/OoLxjNsLD7BmvuEl.jpg",
+  "tries": 1
  },
  "afterlight": {
   "http": 200,
@@ -30,7 +43,19 @@
   "at": "2026-12-29T09:47:37.096Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.63,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131676259318939648/img/QWalpnq3MUB8JRuK.jpg",
+  "tries": 1,
+  "title": "Afterlight · Piscine des Ormes",
+  "text": "Afterlight Opening Piscine des Ormes",
+  "text2": "Afterlight Loading surfaces and light",
+  "canvas": true,
+  "webgpu": true,
+  "mb": 58.6,
+  "challenge": false,
+  "lq": 6.26,
+  "shotAt": "2026-12-29T09:49:44.980Z"
  },
  "aftershock": {
   "at": "2026-12-29T09:47:37.139Z",
@@ -59,7 +84,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Aftertide • Night Service",
+  "text": "AFTERTIDE Opening Night Market AFTERTIDE O SWING Tab MAP M RADIO P CONTROLS WASD Move Drag Look Shift Sprint Space Jump C View L Outfit I Umbrella K Weather",
+  "text2": "AFTERTIDE Signal 01 · Jellyfish Crossing O SWING Tab MAP M RADIO P CONTROLS 38 m NIGHT MARKET EDrive Nacre 07 USkywalk TGlassline WASD Move Drag Look Shift Sprint Space Jump C View L Outfit I Umbrella K Weather",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 2.8,
+  "challenge": false,
+  "lq": 7.69,
+  "shotAt": "2026-12-29T09:56:48.652Z"
  },
  "apex-nordschleife": {
   "at": "2026-12-29T09:47:40.821Z",
@@ -86,7 +121,17 @@
   "at": "2026-12-29T09:47:39.237Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 8.53,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132199547799805952/img/xbJ_-j9u2YW6mxYz.jpg",
+  "tries": 1,
+  "title": "APEX — San Francisco 2086",
+  "text": "Sound off FORMULA 1 2086 SAN FRANCISCO Start race Watch trailer 0:30 01 GOLDEN GATE",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 4.1,
+  "challenge": false
  },
  "arrakeen": {
   "at": "2026-12-29T09:47:37.287Z",
@@ -114,15 +159,16 @@
   "http": 200,
   "title": "Ashen Bell III • Caerwyn",
   "canvas": true,
-  "text": "LIGHTING THE VALLEY ASHEN BELL THE VALLEY OF CAERWYN ENTER THE VALLEY CONTROLS GRAPHICS · HIGH AUDIO ON WebGL 2",
-  "text2": "3 R N THE ASHEN BELL Speak to Captain Iven · 10 m CAERWYN WASDMove ShiftSprint HCall horse MMap PPause",
+  "text": "ASHEN BELL ASHEN BELL THE VALLEY OF CAERWYN ENTER THE VALLEY CONTROLS GRAPHICS · HIGH AUDIO ON WebGL 2",
+  "text2": "R N",
   "webgpu": true,
   "mb": 0,
   "challenge": false,
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "ashes-of-heaven-the-siege": {
   "at": "2026-12-29T09:47:40.962Z",
@@ -150,15 +196,18 @@
   "http": 200,
   "title": "Just a moment...",
   "canvas": false,
-  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Why is this verification taking longer? This verification can take longer due to an older computer or a slow internet connection. What to do next: Wait briefly. Refreshing the page will restart the security verification and may take longer. If the verification still does not complete, refresh this page. If you are still stuck on this page after a page refresh, refer to Cloudflare’s troubleshooting documentation for more help. If the problem persists, please submit a feedback report. Ray ID: a716e5910b42ace8 Performance and Security by Cloudflare Privacy",
-  "text2": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a716e5910b42ace8 Performance and Security by Cloudflare Privacy",
+  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a717eb43fed70a5e Performance and Security by Cloudflare Privacy",
+  "text2": "",
   "webgpu": true,
-  "mb": 1.5,
+  "mb": 0.4,
   "challenge": true,
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1,
+  "lq": 1.19,
+  "shotAt": "2026-12-29T09:54:03.564Z"
  },
  "astra-boy-sky-circuit": {
   "at": "2026-12-29T09:47:39.635Z",
@@ -168,7 +217,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Astra Boy · Sky Circuit",
+  "text": "SKY CIRCUIT 0 / 8 0 FPS High W A S D Move Mouse Look Space Jump Space ×2 Fly",
+  "text2": "SKY CIRCUIT 0 / 8 1 FPS High W A S D Move Mouse Look Space Jump Space ×2 Fly",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0.8,
+  "challenge": false,
+  "lq": 9.06,
+  "shotAt": "2026-12-29T09:57:49.745Z"
  },
  "barovia": {
   "at": "2026-12-29T09:47:37.804Z",
@@ -185,7 +244,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "below-the-radar": {
   "at": "2026-12-29T09:47:40.479Z",
@@ -195,7 +255,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Below the Radar",
+  "text": "Friends Sound Make one like this Share",
+  "text2": "",
+  "canvas": false,
+  "webgpu": true,
+  "mb": 0,
+  "challenge": false,
+  "lq": 5.93,
+  "shotAt": "2026-12-29T10:01:48.825Z"
  },
  "bite-size-town": {
   "at": "2026-12-29T07:01:50.939Z",
@@ -208,7 +278,19 @@
   "at": "2026-12-29T09:47:41.147Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 7.21,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2135158317680865280/img/WrP13VwNMAE_BCya.jpg",
+  "tries": 1,
+  "title": "Black Ice",
+  "text": "Rink 0% Tonight Tab hide Built with Claude Opus 5.6 Black Ice The aurora has a tail. Follow it. Open on a computer",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0.4,
+  "challenge": false,
+  "lq": 8.08,
+  "shotAt": "2026-12-29T10:03:26.755Z"
  },
  "black-rain-requiem": {
   "at": "2026-12-29T09:47:37.198Z",
@@ -225,7 +307,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "blackout-district": {
   "at": "2026-12-29T09:47:37.936Z",
@@ -309,7 +392,19 @@
   "at": "2026-12-29T09:47:37.819Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.05,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131490352137646080/img/lGs-sf2kwV26eIiC.jpg",
+  "tries": 1,
+  "title": "BREAKWATER · Play in your browser",
+  "text": "RELAY STATION 07 Windows v1.0 Source code NORTH ATLANTIC / SINGLE-PLAYER FPS Restore the uplink, race a blackout, take on Leviathan or hold the deck in endless Survival. PLAY IN BROWSER WATCH TRAILER 0:26 WASD Move Mouse Aim LMB Pulse RMB Focus Space Jump Controls",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 16.6,
+  "challenge": false,
+  "lq": 8.39,
+  "shotAt": "2026-12-29T09:50:20.072Z"
  },
  "breakwater-skyfall": {
   "at": "2026-12-29T09:47:38.405Z",
@@ -338,7 +433,15 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Brrrrt Dogfight by Fork Dev",
+  "text": "View all by Fork Dev Follow Fork Dev Add To Collection Related games Support This Game Control the iconic A10 Warthog in this realistic war sim. More information Development log Patch notes #2 2 days ago Migrated to Three.js, Improved the gameplay 3 days ago Leave a comment Log in with itch.io to leave a comment. itch.io · View all by Fork Dev · Report · Embed · Updated 2 days ago Games › Simulation › Free",
+  "text2": "",
+  "canvas": false,
+  "webgpu": false,
+  "mb": 33.7,
+  "challenge": false
  },
  "caldera-quay": {
   "at": "2026-12-29T09:47:39.076Z",
@@ -367,7 +470,8 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1
  },
  "changfeng": {
   "http": 200,
@@ -375,7 +479,10 @@
   "at": "2026-12-29T09:47:37.997Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.23,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132077094800859136/img/ZtuP2EmbaA0MlGJB.jpg",
+  "tries": 1
  },
  "citadel-downhill": {
   "at": "2026-12-29T09:47:38.033Z",
@@ -404,7 +511,15 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Cloudfall",
+  "text": "Play Settings Full screen Best with sound. The game saves itself.",
+  "text2": "",
+  "canvas": true,
+  "webgpu": true,
+  "mb": 28.7,
+  "challenge": false
  },
  "cloudsea-four-realms": {
   "at": "2026-12-29T09:47:40.941Z",
@@ -414,7 +529,17 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "云海四境 · 旷野骑行 | Windloom Ridge",
+  "text": "WINDLOOM RIDGE 山路已就绪 100%",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false,
+  "lq": 9.18,
+  "shotAt": "2026-12-29T10:05:41.098Z"
  },
  "corvin-56": {
   "at": "2026-12-29T09:47:38.969Z",
@@ -431,7 +556,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "costco-run": {
   "at": "2026-12-29T09:47:39.739Z",
@@ -522,7 +648,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Emberfall • The Hollow Below",
+  "text": "THE HOLLOW BELOW Warrior Armored melee Create character Warrior Wizard Ranger Preview skills F Cleave Learned Q Whirlwind Lv 2 · 1 pt R Sunbreaker Lv 5 · 1 pt Name ENTER WORLD Import",
+  "text2": "THE HOLLOW BELOW Warrior Armored melee Create character Warrior Wizard Ranger Preview skills F Cleave Learned Q Whirlwind Lv 2 · 1 pt R Sunbreaker Lv 5 · 1 pt Name ENTER WORLD Enter a name or roll the die. Import",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false,
+  "lq": 9.06,
+  "shotAt": "2026-12-29T09:51:31.198Z"
  },
  "empty": {
   "at": "2026-12-29T09:47:38.666Z",
@@ -532,7 +668,15 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "ブラウザゲーム",
+  "text": "設定 画質 軽量 標準 高 映像 全画面 音あり 全体音量 100% 音楽 100% 環境音・効果音 100% WASD 移動 ・ マウス 見回す ・ E で記憶に触れる ・ Esc 設定 Start クレジット",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 8.6,
+  "challenge": false
  },
  "fall-up": {
   "at": "2026-12-29T09:47:38.348Z",
@@ -568,7 +712,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "finalissima": {
   "at": "2026-12-29T09:47:43.236Z",
@@ -615,15 +760,18 @@
   "http": 200,
   "title": "Flyboard: Nova Marina – Free 3D Sports Game Online | Meshy",
   "canvas": true,
-  "text": "Skip to content Play Skills Community Sign Up Free Log In All Games Flyboard: Nova Marina Flyboard: Nova Marina Flyboard: Nova Marina robin 468 followers · 26 games Follow Ride twin jets above Nova Marina, chain spins and flips, then catch the jets to stick the landing across 25 challenges. 6 0 Share Want to make your own game? Describe your idea to Meshy Agent, then publish to Meshy Land in one click. Start Creating 0 Comments Hottest Recent No comments yet Post comment, image or @mention ... Featured games Sports One Shot Pool One Shot Pool robin 1 1 like 0 Add to collection, 0 favorites 71 Plays 71 Sports Pin Pals Bowling Pin Pals Bowling guohelv 7 7 likes 0 Add to collection, 0 favorites 8K Plays 8,021 Sports Dodgeball Duel Dodgeball Duel Raybo 16 16 likes 0 Add to collection, 0 favorites 7.9K Plays 7,880 Sports Flop Dive Flop Dive Raybo 20 20 likes 0 Add to collection, 0 favorites 7.9K Plays 7,858 Sports Swing Time Swing Time Nobi 5 5 likes 0 Add to collection, 0 favorites 6.4K Plays 6,364 Sports Meadow Archery Meadow Archery guohelv 4 4 likes 1 Add to collection, 1 favorite 6.2K Plays 6,195 Sports Mini Golf Isles Mini Golf Isles guohelv 6 6 likes 0 Add to collection, 0 favorites 5.7K Plays 5,695 Sports Rooftop Threes Rooftop Threes Deebo 18 18 likes 0 Add to collection, 0 favorites 5K Plays 5,030 Terms Of Use Privacy Policy",
+  "text": "Skip to content Play Skills Community Sign Up Free Log In All Games Flyboard: Nova Marina Flyboard: Nova Marina Flyboard: Nova Marina robin 470 followers · 26 games Follow Ride twin jets above Nova Marina, chain spins and flips, then catch the jets to stick the landing across 25 challenges. 6 0 Share Want to make your own game? Describe your idea to Meshy Agent, then publish to Meshy Land in one click. Start Creating 0 Comments Hottest Recent No comments yet Featured games Sports One Shot Pool One Shot Pool robin Like Add to collection 82 Plays 82 Sports Pin Pals Bowling Pin Pals Bowling guohelv Like Add to collection 8K Plays 8,042 Sports Dodgeball Duel Dodgeball Duel Raybo Like Add to collection 7.9K Plays 7,892 Sports Flop Dive Flop Dive Raybo Like Add to collection 7.9K Plays 7,868 Sports Swing Time Swing Time Nobi Like Add to collection 6.4K Plays 6,376 Sports Meadow Archery Meadow Archery guohelv Like Add to collection 6.2K Plays 6,205 Sports Mini Golf Isles Mini Golf Isles guohelv Like Add to collection 5.7K Plays 5,698 Sports Rooftop Threes Rooftop Threes Deebo Like Add to collection 5K Plays 5,032 Terms Of Use Privacy Policy",
   "text2": "",
   "webgpu": false,
-  "mb": 45,
+  "mb": 45.3,
   "challenge": false,
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1,
+  "lq": 6.45,
+  "shotAt": "2026-12-29T09:52:34.783Z"
  },
  "fold-town": {
   "at": "2026-12-29T09:47:40.408Z",
@@ -650,7 +798,19 @@
   "at": "2026-12-29T09:47:37.911Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.55,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131831967486197760/img/LQllqrAtOw6zusSn.jpg",
+  "tries": 1,
+  "title": "Formula Racer",
+  "text": "W 4.2 Friends Sound Make one like this Share",
+  "text2": "",
+  "canvas": false,
+  "webgpu": true,
+  "mb": 4.7,
+  "challenge": false,
+  "lq": 8.83,
+  "shotAt": "2026-12-29T09:50:56.935Z"
  },
  "fortsembly": {
   "at": "2026-12-29T09:47:37.645Z",
@@ -667,7 +827,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "foundry-shift": {
   "http": 200,
@@ -675,7 +836,19 @@
   "at": "2026-12-29T09:47:40.701Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.19,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF.jpg",
+  "tries": 1,
+  "title": "FOUNDRY SHIFT — Lock 17",
+  "text": "FOUNDRY SHIFT EN Deutsch English Español Français 简体中文 Русский العربية PRIVATE ROOM FULLSCREEN V RECON & TRANSPORT RUNNER Grab the core and bring it to your depot. You’re the fastest on the team, but fragile. Q DASH E BOOST CHOOSE A CLASS INTRUDER RIGGER RUNNER BULWARK FIELD TECH RANGER LOCK 17 Choose map CAPTURE THE CORE 6v6 · Bots TEXTURES 28 / 51 Support via PayPal Optional. The game stays free.",
+  "text2": "FOUNDRY SHIFT EN Deutsch English Español Français 简体中文 Русский العربية PRIVATE ROOM FULLSCREEN V RECON & TRANSPORT RUNNER Grab the core and bring it to your depot. You’re the fastest on the team, but fragile. Q DASH E BOOST CHOOSE A CLASS INTRUDER RIGGER RUNNER BULWARK FIELD TECH RANGER LOCK 17 Choose map CAPTURE THE CORE 6v6 · Bots TEXTURES 47 / 51 Support via PayPal Optional. The game stays free.",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 55.7,
+  "challenge": false,
+  "lq": 9.21,
+  "shotAt": "2026-12-29T09:57:24.095Z"
  },
  "foxfire": {
   "at": "2026-12-29T09:47:41.625Z",
@@ -685,7 +858,15 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Foxfire | Dragon Run | Ivana's AI Lab",
+  "text": "← IVANA'S AI LAB FOXFIRE / DRAGON RUN Full window ↗",
+  "text2": "",
+  "canvas": false,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false
  },
  "gpt-tricky": {
   "at": "2026-12-29T09:47:39.760Z",
@@ -714,7 +895,15 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Isle of Reverie",
+  "text": "歸藏 Download as desktop wallpaper Download as desktop wallpaper macOS 13+ Windows · Coming soon",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false
  },
  "half-breath": {
   "at": "2026-12-29T09:47:37.982Z",
@@ -731,7 +920,10 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1,
+  "lq": 1.1,
+  "shotAt": "2026-12-29T09:52:20.896Z"
  },
  "hanami-gp": {
   "http": 200,
@@ -739,7 +931,19 @@
   "at": "2026-12-29T09:47:41.007Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.54,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2135129042407895040/img/fFqR6WTwKFW3-u6Q.jpg",
+  "tries": 1,
+  "title": "Just a moment...",
+  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a717fd34a9fbeb34 Performance and Security by Cloudflare Privacy",
+  "text2": "",
+  "canvas": false,
+  "webgpu": true,
+  "mb": 0.2,
+  "challenge": true,
+  "lq": 1.19,
+  "shotAt": "2026-12-29T10:06:18.359Z"
  },
  "hard-dock": {
   "at": "2026-12-29T09:47:40.499Z",
@@ -749,7 +953,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Hard Dock • Endurance",
+  "text": "APOGEE ENDURANCE / ORBITAL RESCUE HARD DOCK An airlock is about to fail. Take the controls, match the spin and bring the crew back. PLAY MISSION TUTORIAL SCENE SELECT WATCH WITH CASE FLIGHT MANUAL TARGET ENDURANCE SPIN 67–68 RPM RUN TIME 07:02 SYSTEMS ONLINE",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 31.9,
+  "challenge": false,
+  "lq": 7.6,
+  "shotAt": "2026-12-29T10:05:58.872Z"
  },
  "harrow": {
   "at": "2026-12-29T09:47:38.898Z",
@@ -778,14 +992,17 @@
   "title": "HEAVEN AND EARTH | Astrocade",
   "canvas": false,
   "text": "HEAVEN AND EARTH - Free Online Game on Astrocade alex Browse their games Follow Scores 20 6 8 Favorite Explore Feed Get App Sign In",
-  "text2": "",
+  "text2": "HEAVEN AND EARTH - Free Online Game on Astrocade Replay Volume Feedback Scores 20 6 8 Favorite Explore Feed",
   "webgpu": false,
-  "mb": 14.6,
+  "mb": 14.7,
   "challenge": false,
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1,
+  "lq": 4.94,
+  "shotAt": "2026-12-29T09:53:18.555Z"
  },
  "hell-yeah-knights-on-bikes": {
   "http": 200,
@@ -793,7 +1010,19 @@
   "at": "2026-12-29T09:47:38.397Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 8.52,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132581002145116160/img/oxHLlMGutO7gC-HD.jpg",
+  "tries": 1,
+  "title": "Hell Yeah! Knights on Bikes · PlayerTwo",
+  "text": "THE ROOM HELL YEAH! KNIGHTS ON BIKES THE GAME FEATURES THE BUILDER UPDATES REVIEWS DISCUSSION 4 FREE TO PLAY RACING · ACTION · MULTIPLAYER · ARENA HELL YEAH! KNIGHTS ON BIKES Race through Crown Gate in a suit of armour. Play free Invite a friend 4 1,818 HOURS PLAYED 0 IN GAME 20,130 PLAYERS 01 THE GAME Race through Crown Gate in a suit of armour. TRAILER Play free Six knights. Three superbikes. Two laps through a walled market city. Pick your colours, lean through rain-slick bends and fight for the line. A fallen rider can send the whole pack tumbling. GENRE Racing 9 Action 16 Multiplayer 23 Arena 7 PLAYS ON Browser 40 LAUNCHED ON December 14th, 2026 24 2 weeks ago VIEW MORE 4.3 from 4 owners dude.work 02 FEATURES What you get to play Meet another rider online or bring friends into a private room. Race for the crown, fight for four knockouts in Lion Court or ride solo through the lanterns on Sakura Row. Knight and Templar are free. Preview the other eleven in the garage before unlocking one or the entire roster. Gameplay music — “The Wreck” by Zander Noriega. Edited for this video under CC BY 3.0. https://opengameart.org/content/the-wreck · https://creativecommons.org/licenses/by/3.0/ Gameplay music — “The Wreck” by Zander Noriega. Edited for this video under CC BY 3.0. https://opengameart.org/content/the-wreck · https://creativecommons.org/licenses/by/3.0/ 01 Race through Crown Gate in a suit of armour. 03 THE BUILDER Who made it Dude Games Solo Indie Dev · Building on PlayerTwo since October 2026 $50 EARNED 18 GAMES 123 DAY STREAK dude.work Follow Dude Games 13 followers Message A NOTE FROM DUDE GAMES “Hey. I'm a curious guy with a habit of turning \"what if?\" into another project. These days, I'm building a whole lot of hobby projects and games I dreamed of playing as",
+  "text2": "NOW PLAYING · HELL YEAH! KNIGHTS ON BIKES FREE · 9:57 LEFT Sign in Record Close",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 23.9,
+  "challenge": false,
+  "lq": 7.11,
+  "shotAt": "2026-12-29T09:56:08.956Z"
  },
  "hollow-wake-2-0": {
   "at": "2026-12-29T09:47:37.979Z",
@@ -801,7 +1030,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Hollow Wake | Orpheus",
+  "text": "ORPHEUS / ONLINE ORPHEUS / DEEP SALVAGE NEW GAME FIELD MANUAL SETTINGS HEADPHONES RECOMMENDED SYS. 06 WEBGPU + WEBGL2",
+  "text2": "",
+  "canvas": true,
+  "webgpu": true,
+  "mb": 0,
+  "challenge": false,
+  "lq": 2.4,
+  "shotAt": "2026-12-29T09:49:24.625Z"
  },
  "hyakuya-frontline-raimei": {
   "at": "2026-12-29T06:56:13.542Z",
@@ -830,7 +1069,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Infinite Blade Realm · Duel of Blades",
+  "text": "Preparing game assets… Rendering the battlefield 88%",
+  "text2": "Infinite Blade Realm Duel of Blades Helion, Lord of Eclipse Elapsed time 00:03 Rin 160 / 160 Mana 100 / 100 Ward 5 / 5 0 / 30 Power +0% 1 Fan Volley 2 Piercing Star 3 Sword Rain 4 Blade Tempest WASD to move Shift Sprint E Hold to gather LMB Fire RMB Ward Space Dodge",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 19.6,
+  "challenge": false,
+  "lq": 2.85,
+  "shotAt": "2026-12-29T09:57:38.457Z"
  },
  "istanbul-ferry-captain": {
   "at": "2026-12-29T09:47:41.688Z",
@@ -840,7 +1089,15 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "İstanbul Vapur Kaptanı",
+  "text": "İ İ İ İ İ İ S S S S S S T T T T T T A A A A A A N N N N N N B B B B B B U U U U U U L L L L L L VAPUR KAPTANI VAPUR KAPTANI SEFERE ÇIK 07:30 Beşiktaş - Üsküdar Sıradaki hedef İlk seferini tamamla 1 Adsız Kaptan Miço Çımacı için 120 puan ₺3.500 3,0 1. gün Günün meydan okuması Eminönü - Üsküdar Yoğun Sis veya üstü ₺5.900 için oyna Tarife Tersane Hızlı Sefer Serbest Gezinti Görevler Liderlik Canlı Akış Ayarlar Yardım Kaptana Destek Hakkında ve kaynaklar Harita verisi © OpenStreetMap katkıcıları Hoş geldin kaptan! İlk vapurun hazır, kasanda biraz para var. Mürettebat sana ne diye seslensin? Göreve başla",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 20.8,
+  "challenge": false
  },
  "jeep-pass": {
   "at": "2026-12-29T09:47:38.582Z",
@@ -850,7 +1107,8 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1
  },
  "keyboard-skies": {
   "at": "2026-12-29T09:47:38.462Z",
@@ -867,7 +1125,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "kirino-gokart": {
   "at": "2026-12-29T09:47:39.029Z",
@@ -877,7 +1136,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "KirinoGo Kart · Playtest",
+  "text": "◀◀ ▶▶ Long 2× AT MT KM/H EN ‹ 01 / 06 🪙 ×2 Alpine Valley › RACE NOW ❯❯ Time trial Drift school Garage ‹ NO. 01 AERO-01 NOVA › W A S D Drive SPACE Drift SHIFT Boost E Item Sign in Online Ranks GO! Watch preview NEW COURSE Pure racing · 37 boost gates Hakone Sunrise Race from Tokyo’s Otemachi over Hakone Pass to Lake Ashi. All five legs, one 107.5 km run. Equip a +2 engine to enter. You can tune your stock engine in two steps. +1 150 G +2 300 G Later Tune engine",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 3.7,
+  "challenge": false,
+  "lq": 8.17,
+  "shotAt": "2026-12-29T09:55:11.290Z"
  },
  "konbini": {
   "at": "2026-12-29T09:47:39.012Z",
@@ -887,7 +1156,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Konbini · A seaside 7-Eleven",
+  "text": "¥2,000 0 Day W A S D Move E Enter store B Basket",
+  "text2": "¥2,000 0 Day W A S D Move Walking… B Basket",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false,
+  "lq": 9.5,
+  "shotAt": "2026-12-29T09:57:34.207Z"
  },
  "kowloon-afterimage": {
   "at": "2026-12-29T09:47:39.296Z",
@@ -897,7 +1176,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "九龙夜摄 · Kowloon Afterimage",
+  "text": "进入夜巷 进入夜巷",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false,
+  "lq": 8.88,
+  "shotAt": "2026-12-29T09:59:08.420Z"
  },
  "last-drop": {
   "at": "2026-12-29T09:47:41.054Z",
@@ -924,7 +1213,10 @@
   "at": "2026-12-29T09:47:40.964Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.44,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132916332375003136/img/cSwgWGuv3gqDAhw_.jpg",
+  "tries": 1
  },
  "longboard-coast": {
   "at": "2026-12-29T09:47:37.205Z",
@@ -951,7 +1243,19 @@
   "at": "2026-12-29T09:47:38.562Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.08,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132849370399744002/img/b8DCgfnmQXKzLmJv.jpg",
+  "tries": 1,
+  "title": "Lost Marbles 2 · OpenGame",
+  "text": "Skip to content OpenGame Play Feed Jams Community Resources Get started Skip to Play next Play / Lost Marbles 2 Volume Play now Add to library Leave feedback Share Your browser is using software graphics. If play feels slow, enable hardware acceleration in your browser settings. Lost Marbles 2 by @meticulai Follow Racing & sports Single player 1,981 plays Published 15 Dec 2026 Updated 16 Dec 2026 About Updates Leaderboard Achievements Details Race 49 marbles through portals to 16 worlds in Survival World Tour. Steer, jump and boost past rivals to survive each cut and be the last marble rolling. Update 16 December 2026 Version 1.2 World Tour rankings and rewards Track your career, earn 15 achievements, and unlock two new marble finishes. Compare wins, win rate, and marbles outlasted. Send a friend your exact course to beat your finish, or pick a station on OG Radio. All updates Play next All From @meticulai Similar Hidden gems KICKRUSH! @lokasta 59 plays The Unfading @sargetun 51 plays Cold Deck @meticulai 121 plays Air Riot @whytepeter 79 plays Tactical Jesus @Blitz 282 plays MASH @HelmWorkshop Azarakhsh @Xstudio 103 plays Longdrift @mainichi 186 plays Powder Keg @ghostjogger 205 plays Hard Dock @danatsh HELL YEAH! Knights on Bikes @TheDude 136 plays Comet Chasers @r3c0n75 85 plays The Blind Farm: A Dystopick Tale @janmbaco 130 plays Drown Them Twice @x3vyx Kaido Rally: Real Roads of Japan @angry_coder The Sword in the Stone @goconnor FEINTLINE @soya 391 plays Skald's Song @piotrkarwala Crank Angle @philocypher Disc Planet @Newmanzest 354 plays OG Retro Arcade @fate 200 plays Graphene Frontier @lambdo87 Wingline @mentria-ai SEAM @nikhilpuri Flat Over Crest @halfmind 527 plays Contractually Evil @cale Panza Drift Girls vs Zombies @otakuracer 351 plays Shredbox: Extreme S",
+  "text2": "Skip to content OpenGame Play Feed Jams Community Resources Get started Skip to Play next Play / Lost Marbles 2 Click the game to play Your browser is using software graphics. If play feels slow, enable hardware acceleration in your browser settings. Lost Marbles 2 by @meticulai Follow Racing & sports Single player 1,981 plays Published 15 Dec 2026 Updated 16 Dec 2026 About Updates Leaderboard Achievements Details Race 49 marbles through portals to 16 worlds in Survival World Tour. Steer, jump and boost past rivals to survive each cut and be the last marble rolling. Update 16 December 2026 Version 1.2 World Tour rankings and rewards Track your career, earn 15 achievements, and unlock two new marble finishes. Compare wins, win rate, and marbles outlasted. Send a friend your exact course to beat your finish, or pick a station on OG Radio. All updates Play next All From @meticulai Similar Hidden gems KICKRUSH! @lokasta 59 plays The Unfading @sargetun 51 plays Cold Deck @meticulai 121 plays Air Riot @whytepeter 79 plays Tactical Jesus @Blitz 282 plays MASH @HelmWorkshop Azarakhsh @Xstudio 103 plays Longdrift @mainichi 186 plays Powder Keg @ghostjogger 205 plays Hard Dock @danatsh HELL YEAH! Knights on Bikes @TheDude 136 plays Comet Chasers @r3c0n75 85 plays The Blind Farm: A Dystopick Tale @janmbaco 130 plays Drown Them Twice @x3vyx Kaido Rally: Real Roads of Japan @angry_coder The Sword in the Stone @goconnor FEINTLINE @soya 391 plays Skald's Song @piotrkarwala Crank Angle @philocypher Disc Planet @Newmanzest 354 plays OG Retro Arcade @fate 200 plays Graphene Frontier @lambdo87 Wingline @mentria-ai SEAM @nikhilpuri Flat Over Crest @halfmind 527 plays Contractually Evil @cale Panza Drift Girls vs Zombies @otakuracer 351 plays Shredbox: Extreme Sports Playground @shredbox 13",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 20.3,
+  "challenge": false,
+  "lq": 8.66,
+  "shotAt": "2026-12-29T09:53:57.981Z"
  },
  "mossmere": {
   "at": "2026-12-29T09:47:38.062Z",
@@ -968,7 +1272,9 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "xq": 8.43,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg"
  },
  "mote": {
   "at": "2026-12-29T09:47:41.287Z",
@@ -978,7 +1284,15 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "MOTE",
+  "text": "A tiny living planet, in your hands. Your browser draws without the graphics card. With graphics acceleration turned on in its settings, this is much faster. Click to keep playing Something broke while the planet was being made. Reloading usually helps.",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0.1,
+  "challenge": false
  },
  "mountain-king": {
   "at": "2026-12-29T09:47:40.441Z",
@@ -1033,7 +1347,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "no-flat-ground": {
   "at": "2026-12-29T09:47:37.428Z",
@@ -1061,7 +1376,7 @@
   "http": 200,
   "title": "Just a moment...",
   "canvas": false,
-  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Why is this verification taking longer? This verification can take longer due to an older computer or a slow internet connection. What to do next: Wait briefly. Refreshing the page will restart the security verification and may take longer. If the verification still does not complete, refresh this page. If you are still stuck on this page after a page refresh, refer to Cloudflare’s troubleshooting documentation for more help. If the problem persists, please submit a feedback report. Ray ID: a716ee3d7c842a30 Performance and Security by Cloudflare Privacy",
+  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a717fd58ba92d6e1 Performance and Security by Cloudflare Privacy",
   "text2": "",
   "webgpu": true,
   "mb": 1,
@@ -1069,7 +1384,10 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1,
+  "lq": 1.19,
+  "shotAt": "2026-12-29T10:06:24.030Z"
  },
  "openshanshui": {
   "http": 200,
@@ -1077,7 +1395,19 @@
   "at": "2026-12-29T09:47:38.509Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 8.73,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131334357331972096/img/yQlHhgNUkP7xpqKK.jpg",
+  "tries": 1,
+  "title": "Open山水 · fly through Ink, Then Mountains in your browser",
+  "text": "Open山水 · OpenShanshuiInk, Then Mountains · real-time sketch Play 0.0 s Fly freely (F) Remix on Flowith ↗ ▶ Play with sound Ink, Then Mountains · 26 s · drag the timeline or fly freely",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 37.5,
+  "challenge": false,
+  "lq": 6.19,
+  "shotAt": "2026-12-29T09:54:22.565Z"
  },
  "overslop": {
   "at": "2026-12-29T09:47:39.287Z",
@@ -1130,7 +1460,17 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Parallel Park While Everyone Watches",
+  "text": "PARALLEL PARK While Everyone Watches STREET 01 / 03 EASY The Sunday Cafe START PARKING Built by Sinda | fistbump.world",
+  "text2": "STREET 01 The Sunday Cafe TIME 0:00.5 CURB DISTANCE 268 cm PUBLIC SHAME 0% Reverse into the painted bay WS Drive AD Steer Space Brake C Camera R Retry Built by Sinda | fistbump.world",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 1.7,
+  "challenge": false,
+  "lq": 8.99,
+  "shotAt": "2026-12-29T10:02:59.932Z"
  },
  "pocket-atlas": {
   "at": "2026-12-29T09:47:39.169Z",
@@ -1176,7 +1516,19 @@
   "at": "2026-12-29T09:47:38.922Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.46,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132096778669338624/img/ZBmI5CKSpcf4G8-h.jpg",
+  "tries": 1,
+  "title": "Port Solana",
+  "text": "MERIDIAN 10 000 CE FURNISHING WINDOWS 8% MERIDIAN / PLANETARY LINK",
+  "text2": "MERIDIAN 10 000 CE LUMEN BAY 19% MERIDIAN / PLANETARY LINK",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 2.9,
+  "challenge": false,
+  "lq": 7.88,
+  "shotAt": "2026-12-29T09:59:38.693Z"
  },
  "rage-room": {
   "at": "2026-12-29T09:47:38.395Z",
@@ -1224,7 +1576,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Rubcraft",
+  "text": "",
+  "text2": "",
+  "canvas": true,
+  "webgpu": true,
+  "mb": 11.2,
+  "challenge": false,
+  "lq": 1.68,
+  "shotAt": "2026-12-29T09:56:56.213Z"
  },
  "ruhrside": {
   "at": "2026-12-29T09:47:37.382Z",
@@ -1260,7 +1622,10 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1,
+  "lq": 8.83,
+  "shotAt": "2026-12-29T09:56:28.081Z"
  },
  "shibuya-afterglow": {
   "at": "2026-12-29T09:47:38.564Z",
@@ -1306,7 +1671,19 @@
   "at": "2026-12-29T09:47:37.629Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.09,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg",
+  "tries": 1,
+  "title": "SHUTO / EDENFALL",
+  "text": "//SHUTO EDENFALL FINISHING THE STARTING GRID",
+  "text2": "",
+  "canvas": true,
+  "webgpu": true,
+  "mb": 0,
+  "challenge": false,
+  "lq": 3.47,
+  "shotAt": "2026-12-29T09:50:12.629Z"
  },
  "silent-killer": {
   "at": "2026-12-29T09:47:40.983Z",
@@ -1316,7 +1693,17 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Silent Killer · Astra Games",
+  "text": "ASTRA GAMES Five patrols, 1939 to 1944 SILENT KILLER Find the target, close in unseen, fire, and get away before the escorts find you. Night Convoy North Atlantic October 1942 Sink 15,000 tons of shipping The Narrow Sound Scapa Flow, Orkney October 1939 Sink the battleship, then withdraw Fast Liners Off Tripoli, Mediterranean September 1941 Sink two liners Harbour at Noon Wewak, New Guinea January 1943 Sink the destroyer, then withdraw Carrier Group Philippine Sea June 1944 Sink the carrier",
+  "text2": "Off Tripoli, Mediterranean, September 1941. U class boat Fast Liners Three troop liners are running south for Tripoli at 17 knots with four destroyers around them. They will cross ahead of you at first light. Your boat is small and slow, so there will probably be one good firing position. Sink two liners Controls WS Engine telegraph AD Rudder QE Shallower, deeper C Crash dive X Periscope, at 12 m or less FSpace Lock target, fire BG Binoculars, deck gun M14 Map, time x1 to x8 Mouse drag Look around, wheel to zoom Start patrol Back",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0.5,
+  "challenge": false,
+  "lq": 7.78,
+  "shotAt": "2026-12-29T09:57:48.419Z"
  },
  "skybreak": {
   "at": "2026-12-29T09:47:39.694Z",
@@ -1326,7 +1713,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Skybreak",
+  "text": "Skybreak Arcade Versus Training Controls Defeat all five rivals in a row. ↑ ↓ MOVE ENTER SELECT",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 28.3,
+  "challenge": false,
+  "lq": 8.64,
+  "shotAt": "2026-12-29T10:02:12.320Z"
  },
  "skyrift": {
   "at": "2026-12-29T09:47:41.409Z",
@@ -1353,7 +1750,19 @@
   "at": "2026-12-29T09:47:38.854Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.82,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131795041383510017/img/w6XaPWl9WGXhEz_M.jpg",
+  "tries": 1,
+  "title": "SKYRIFT: Sky City Racing | Astrocade",
+  "text": "SKYRIFT: Sky City Racing - Free Online Game on Astrocade Astrocadegamer123 Browse their games Follow Scores 49 0 24 Favorite Explore Feed Get App Sign In",
+  "text2": "SKYRIFT: Sky City Racing - Free Online Game on Astrocade Replay Volume Feedback Scores 49 0 24 Favorite Explore Feed",
+  "canvas": false,
+  "webgpu": false,
+  "mb": 4.1,
+  "challenge": false,
+  "lq": 4.3,
+  "shotAt": "2026-12-29T09:55:37.146Z"
  },
  "slopwater": {
   "at": "2026-12-29T09:47:37.167Z",
@@ -1389,7 +1798,9 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "xq": 7.4,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2135099990125191168/img/K8KMRu0q4eLh1D_Y.jpg"
  },
  "smoov": {
   "http": 200,
@@ -1397,7 +1808,19 @@
   "at": "2026-12-29T09:47:38.775Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.54,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132172415203442688/img/eDSa-mgmAJTJQCOo.jpg",
+  "tries": 1,
+  "title": "Smoove Hollow • Grand Tour",
+  "text": "",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false,
+  "lq": 9.43,
+  "shotAt": "2026-12-29T09:54:33.147Z"
  },
  "snowbody": {
   "at": "2026-12-29T09:47:37.456Z",
@@ -1424,7 +1847,17 @@
   "at": "2026-12-29T09:47:41.530Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.03,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131824552124743680/img/PQdDPT9zAwmun7qT.jpg",
+  "tries": 1,
+  "title": "Clear Skies",
+  "text": "Settings Controls Clear Skies Begin flight",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 33.5,
+  "challenge": false
  },
  "soulgate": {
   "at": "2026-12-29T09:47:41.550Z",
@@ -1453,7 +1886,15 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Standing Rain",
+  "text": "The Tender Hold Q to stop the storm 30180 Standing Rain The last rig in the North Sea is going under, and something is climbing out of the water. Hold Q, and the storm stops for you. Step outside WASDmove Mouseaim and fire Right mousesights Qstop the storm Rreload Shiftsprint Spacejump Ccrouch Gflare Ftorch Resolution Full 75% 50% Sensitivity Volume ",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0.3,
+  "challenge": false
  },
  "starglade": {
   "at": "2026-12-29T09:47:37.442Z",
@@ -1480,7 +1921,19 @@
   "at": "2026-12-29T09:47:40.259Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.26,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131730758913970176/img/YSLOBh97-H2qI8Ry.jpg",
+  "tries": 1,
+  "title": "Startup Kid · Maple Lane",
+  "text": "2 0 E",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false,
+  "lq": 7.96,
+  "shotAt": "2026-12-29T09:56:43.646Z"
  },
  "stay-tuned": {
   "at": "2026-12-29T09:47:40.156Z",
@@ -1528,7 +1981,17 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Stillwater",
+  "text": "Stillwater. Watch Aquarium Water Garden Moonlight Nursery Care settled 94%96%24°93% Coins 150 LIVING EXHIBITION A little world, all your own. What might Sunny and Clover pass on? Preview their fry for free, or start with a meal. Preview Willow Feed your fish Plant a cove Explore freely · skip guide Your aquarium saves automatically Feed Residents Decor Care Journal More ✓",
+  "text2": "Stillwater. Watch Aquarium Water Garden Moonlight Nursery Care settled 94%96%24°93% Coins 150 Feed Residents Decor Care Journal More ✓ CHERRY BARB Roo Cherry · Lateral band · Copper · Aquarium Inspect Roo Ruby-red community fish that feel safer in groups of six. ADULT APPEARANCE Cherry · Lateral band · Copper Cherry · Unbroken side stripe · Copper reflection · Carries Broken band A founding variety. Genes & pedigree How could I breed this? Family album Open Lineages Care needs look settled Adult 180.0 biological days Estimated starter age Physical development · 100.0% Physically mature. Sale & transfer timing Home Aquarium Family Male · generation 0 Fullness 84% Comfort 94% Preferred temperature 20–27°C Adult stocking space 1 A name of their own Save Current quote · 39 coins. Sale requirements · needs care Feed this tankMove between displaysSell · 39 ◈",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 1.2,
+  "challenge": false,
+  "lq": 8.74,
+  "shotAt": "2026-12-29T10:00:56.508Z"
  },
  "storm-passage": {
   "at": "2026-12-29T09:47:38.841Z",
@@ -1545,7 +2008,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "storm-run": {
   "at": "2026-12-29T09:47:38.231Z",
@@ -1609,15 +2073,20 @@
   "http": 200,
   "title": "SUDESTADA — Buenos Aires",
   "canvas": true,
-  "text": "BUENOS AIRES ARGENTINA EN SUDESTADA A swarm has knocked out the emergency network. Clear the rooftops and reconnect Buenos Aires. START CAMPAIGN MISSIONS CONTROLS SETTINGS SAN NICOLÁS / 20:14 ART AVENIDA 9 DE JULIO 34° 36′ S 58° 23′ W SUDESTADA 100%",
-  "text2": "BUENOS AIRES ARGENTINA EN SUDESTADA A swarm has knocked out the emergency network. Clear the rooftops and reconnect Buenos Aires. START CAMPAIGN MISSIONS CONTROLS SETTINGS SAN NICOLÁS / 20:14 ART AVENIDA 9 DE JULIO 34° 36′ S 58° 23′ W",
+  "text": "BUENOS AIRES ARGENTINA EN SUDESTADA A swarm has knocked out the emergency network. Clear the rooftops and reconnect Buenos Aires. START CAMPAIGN MISSIONS CONTROLS SETTINGS SAN NICOLÁS / 20:14 ART AVENIDA 9 DE JULIO 34° 36′ S 58° 23′ W",
+  "text2": "",
   "webgpu": false,
-  "mb": 12.6,
+  "mb": 15,
   "challenge": false,
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "xq": 8.55,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131549559415357441/img/ZRhtAWevHQeil_aQ.jpg",
+  "tries": 1,
+  "lq": 9.1,
+  "shotAt": "2026-12-29T09:53:38.474Z"
  },
  "summit-valley": {
   "at": "2026-12-29T09:47:40.163Z",
@@ -1701,7 +2170,17 @@
   "at": "2026-12-29T09:47:37.349Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.77,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132951423625179136/img/Md-gv0yx4R8obncD.jpg",
+  "tries": 1,
+  "title": "Tenochtitlan • Flight of the Eagle",
+  "text": "TENOCHTITLAN LAKE TEXCOCO ◆ 1519 Arcade Realistic SPACE TAKE FLIGHT WINDOW RUN GUIDED FLIGHT G AD Steer SW Climb / Dive Shift Skim E Tuck / Grip Tab Flight guide TENOCHTITLAN LAKE TEXCOCO ◆ 1519 Dressing the streets 54% 301.7 / 304 MB",
+  "text2": "TENOCHTITLAN LAKE TEXCOCO ◆ 1519 Arcade Realistic SPACE TAKE FLIGHT WINDOW RUN GUIDED FLIGHT G AD Steer SW Climb / Dive Shift Skim E Tuck / Grip Tab Flight guide TENOCHTITLAN LAKE TEXCOCO ◆ 1519 Dressing the streets 55% 303.2 / 304 MB",
+  "canvas": true,
+  "webgpu": true,
+  "mb": 290.9,
+  "challenge": false
  },
  "the-last-flight": {
   "at": "2026-12-29T09:47:38.820Z",
@@ -1711,7 +2190,8 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1
  },
  "the-wandering-house": {
   "http": 200,
@@ -1719,7 +2199,19 @@
   "at": "2026-12-29T09:47:38.244Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.38,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131623495079792640/img/v01LVeeQWTeRAcKo.jpg",
+  "tries": 1,
+  "title": "The Wandering House by @blendi · patch",
+  "text": "Skip to content patch Ctrl K Create Play Discover Library Get the app Sign in The Wandering House @blendi patch licence 15K views 3 remixes 2 weeks ago 8 Remix Clone Share Presets Hill walk Sunset pilot At home Triggers Back to meadow View Exterior Wheelhouse On foot Auto-steer off Stride speed 100 % Sunset off Chase distance 42 m For your agent Readme Files Commits Requests Releases Remixes 3 The Wandering House A walkable vehicle with four mechanical legs. Each foot stays planted while the house moves past it, then reaches for a new foothold. Board the wheelhouse, leave the helm while the house is walking, or turn on Auto-steer and follow the road to a cloud bell. Try it Hill walk starts the house moving. Drag to orbit, scroll to zoom, or drive with WASD. Hold Shift for a longer stride. Steering manually takes over from Auto-steer. Space anchors the house. C switches between the exterior and the wheelhouse. Press F at the wheel to rise from the seat and step aside. Press F again to take the helm. From outside, F goes straight to the saloon. Click inside for mouse look and use Esc to release the pointer. If mouse capture is unavailable, drag to look around. Walk with WASD. Press R while walking to steer toward the next bell automatically. E rings a nearby bell or sounds the horn. Indoors, look at a furnishing and press E to interact. Wind the clock, brew tea, read the map or pet Mallow. Q beside Mallow changes the light. M toggles sound. Back to meadow resets the route and the house in place without loading the scene again. Use the walking rig Run npm ci, then npm run build. Run npm run preview with pch installed, or serve dist/ over HTTP. The demo includes its own scripts, music and licence notices. It uses WebGL 2 and a keyboard and mouse. The vehicle uses metres, se",
+  "text2": "",
+  "canvas": false,
+  "webgpu": false,
+  "mb": 3,
+  "challenge": false,
+  "lq": 8.09,
+  "shotAt": "2026-12-29T09:53:29.559Z"
  },
  "thirty-floors-up": {
   "at": "2026-12-29T09:47:38.013Z",
@@ -1728,15 +2220,18 @@
   "http": 200,
   "title": "Just a moment...",
   "canvas": false,
-  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Why is this verification taking longer? This verification can take longer due to an older computer or a slow internet connection. What to do next: Wait briefly. Refreshing the page will restart the security verification and may take longer. If the verification still does not complete, refresh this page. If you are still stuck on this page after a page refresh, refer to Cloudflare’s troubleshooting documentation for more help. If the problem persists, please submit a feedback report. Ray ID: a716e590bfc8710e Performance and Security by Cloudflare Privacy",
-  "text2": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a716e590bfc8710e Performance and Security by Cloudflare Privacy",
+  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a717e6d97e9dae26 Performance and Security by Cloudflare Privacy",
+  "text2": "",
   "webgpu": true,
-  "mb": 1.5,
+  "mb": 0.3,
   "challenge": true,
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1,
+  "lq": 1.19,
+  "shotAt": "2026-12-29T09:51:02.694Z"
  },
  "tidewall": {
   "at": "2026-12-29T09:47:40.424Z",
@@ -1746,7 +2241,15 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "TIDEWALL",
+  "text": "",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0,
+  "challenge": false
  },
  "times-table": {
   "at": "2026-12-29T09:47:39.006Z",
@@ -1756,7 +2259,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Times Table: year × genre",
+  "text": "1 of 61 First steps 0 coins after Super Mario Bros. 2, the Japanese one T more 1986 × PLATFORMER after Super Mario Bros. 2 TIMES× TABLE Change the year and the genre of the game while you play, and the graphics and the rules change with them. There are 34 games, each modeled on a real game of its time. You start with one and find the others on your way through 61 levels. Play Road of the day Endless Free play Click any of the games to see it full size. Free play opens all of them at once. Endless is one long road for all of them. The road of the day lasts five minutes, and everyone gets the same one. WASD moves, Space acts, the arrow keys change the year and the genre. A gamepad works too. Turn the sound on. Loading games: 12 of 34",
+  "text2": "1 of 61 First steps 0 coins after Super Mario Bros. 2, the Japanese one T more 1986 × PLATFORMER after Super Mario Bros. 2 TIMES× TABLE Change the year and the genre of the game while you play, and the graphics and the rules change with them. There are 34 games, each modeled on a real game of its time. You start with one and find the others on your way through 61 levels. Play Road of the day Endless Free play Click any of the games to see it full size. Free play opens all of them at once. Endless is one long road for all of them. The road of the day lasts five minutes, and everyone gets the same one. WASD moves, Space acts, the arrow keys change the year and the genre. A gamepad works too. Turn the sound on.",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0.2,
+  "challenge": false,
+  "lq": 8.55,
+  "shotAt": "2026-12-29T09:56:37.993Z"
  },
  "tokyo-subway-simulator": {
   "at": "2026-12-29T09:47:37.660Z",
@@ -1785,7 +2298,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Torchlight Depths",
+  "text": "",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0.2,
+  "challenge": false,
+  "lq": 8.12,
+  "shotAt": "2026-12-29T09:52:11.144Z"
  },
  "trollvei-84-rallybench": {
   "at": "2026-12-29T09:47:37.763Z",
@@ -1812,7 +2335,10 @@
   "at": "2026-12-29T09:47:40.200Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.58,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2133644305365684225/img/oQdanUf9kG_PkxCD.jpg",
+  "tries": 1
  },
  "veloce-dubai": {
   "at": "2026-12-29T09:47:38.960Z",
@@ -1822,7 +2348,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Race My City",
+  "text": "RMC 7 online Create account RACE MY CITY Race your friends on real city streets. CHOOSE CITY Join a room ↑ ↓ Navigate Enter Select Controls ? Play on phone Privacy",
+  "text2": "Back DUBAI PLAY ON PHONE SCAN TO DRIVE Open the game by scanning this code with your phone camera. https://racemycity.com/ COPY GAME LINK",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 0.6,
+  "challenge": false,
+  "lq": 9.08,
+  "shotAt": "2026-12-29T09:58:07.367Z"
  },
  "vesper": {
   "at": "2026-12-29T09:47:38.726Z",
@@ -1858,7 +2394,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "tries": 1
  },
  "volt-rush-pulse": {
   "at": "2026-12-29T09:47:39.334Z",
@@ -1868,7 +2405,17 @@
   "http": 200,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1,
+  "title": "Volt Rush: race electric cars across Africa",
+  "text": "Skip to the roads All races and garage Volt Rush RACE ELECTRIC CARS ACROSS AFRICA Thirteen roads in seven countries. Free in your browser, with nothing to install. Enter Africa PICK A ROAD AND DRIVE IT Rift Valley Kenya · 3.6 km · Medium Race Rift Valley Cape Town Johannesburg Drakensberg Durban Karoo Knysna Rift Valley Marrakech Lagos Giza Plateau Namib Dunes Accra Streets Highveld Ring Braking charges the battery. Boost burns it. Every race is won somewhere between the two. Charge Drive over the bright strips and brake early. Both put power back. Boost Spend that power on the straights. Hold it too long and the motors get hot. Pass Sit behind a rival until the slipstream bar is full, then pull out. SEVENTEEN CARS YOU CAN’T BUY ANYWHERE We made up every brand. Six of the cars take their shape from the country they come from. Khepra Akhet Hypercar · horizon light bar, faceted wedge · races at Giza Plateau Race the Akhet Duma Zellij Eko Akhet Oryx Tro Sol GT Talon R Driftline Riot Crag Bay Dart Tidal Ridge S Sable 4 Ember X FIVE WAYS TO RACE Cups A season of six roads in South Africa, or seven across the continent. Quick race One road and three rivals. Knockout The last car goes out at every red gate. Blitz Beat the clock. Near misses buy you seconds. Time trial An empty road and the ghost of your best run. BEFORE YOU START Does it cost anything? No. There is nothing to buy and no account to make. Can I play on my phone? Will it run on my computer? How much data does it use? Can I use a controller? Is my progress saved? THE GRID IS WAITING Enter Africa Volt Rush. The cars and brands are invented. All races and garage",
+  "text2": "SPRINT · 3.6 KM · TSAVORA DUMA RIFT VALLEY Savanna glide · Lift off all pedals above 80 km/h SAVANNA GLIDE RIFT VALLEY 3.6 KM · TSAVORA DUMA POSITION / 4 RIFT VALLEY Hold ↑, W or Drive to accelerate PWR BRK KM/H BOOST ← → STEER ↑ ACCELERATE ↓ REGEN BRAKE SPACE BOOST C CAMERA",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 13,
+  "challenge": false,
+  "lq": 9.38,
+  "shotAt": "2026-12-29T09:55:54.105Z"
  },
  "wake-up-x": {
   "at": "2026-12-29T09:47:39.823Z",
@@ -1933,7 +2480,19 @@
   "at": "2026-12-29T09:47:37.622Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 6.54,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2133877469942038530/img/YvHl2HVjgr7cisGm.jpg",
+  "tries": 1,
+  "title": "森语旅人 · Whisperwood Travelers",
+  "text": "HD-2D / 试玩版 森语旅人 WHISPERWOOD TRAVELERS ✦ ▶ 开始试玩 操作指南 需使用键盘 · 首次加载约 54 MB W A S D 移动 E 交互 Shift 冲刺 F 全屏",
+  "text2": "HD-2D / 试玩版 森语旅人 WHISPERWOOD TRAVELERS ✦ 正在准备荧光林道 · 1 / 10 先进入森荫镇，稍后再加载雪境 W A S D 移动 E 交互 Shift 冲刺 F 全屏",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 51.8,
+  "challenge": false,
+  "lq": 8.28,
+  "shotAt": "2026-12-29T09:51:53.123Z"
  },
  "windup-bay": {
   "http": 200,
@@ -1941,7 +2500,17 @@
   "at": "2026-12-29T09:47:39.370Z",
   "guarded": false,
   "ok": true,
-  "fails": 0
+  "fails": 0,
+  "xq": 9.61,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2131876882043854848/img/135CU1lMgR_cAT8D.jpg",
+  "tries": 1,
+  "title": "RacerCr3 · Windup Bay · Connected Roads & Rivals",
+  "text": "RACERCR3 RACERCR3 CONNECTED ROADS & RIVALS Windup Bay Free drive · Three races · One key CAREER Quick race Lighthouse run How to drift Practice Watch trailer",
+  "text2": "",
+  "canvas": true,
+  "webgpu": false,
+  "mb": 14.4,
+  "challenge": false
  },
  "wreckchair": {
   "at": "2026-12-29T09:47:39.312Z",
@@ -1951,6 +2520,7 @@
   "ok": true,
   "err": "",
   "fails": 0,
-  "guarded": false
+  "guarded": false,
+  "tries": 1
  }
 }
