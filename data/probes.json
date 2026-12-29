@@ -270,7 +270,10 @@
  "bite-size-town": {
   "at": "2026-12-29T07:01:50.939Z",
   "fails": 0,
-  "ok": true
+  "ok": true,
+  "coverTried": "2026-12-29T10:21:09.566Z",
+  "xq": 8.9,
+  "cover": "https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg"
  },
  "black-ice": {
   "http": 200,
@@ -543,7 +546,7 @@
  },
  "corvin-56": {
   "at": "2026-12-29T10:16:03.149Z",
-  "xq": 6.31,
+  "xq": 8.14,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131719543563137024/img/VitzQOX2C9AradYQ.jpg",
   "http": 200,
   "title": "Corvin ’56",
@@ -557,7 +560,10 @@
   "guarded": false,
   "err": "",
   "fails": 0,
-  "tries": 1
+  "tries": 2,
+  "frameAt": "12,24,40",
+  "lq": 9.07,
+  "shotAt": "2026-12-29T10:21:04.667Z"
  },
  "costco-run": {
   "at": "2026-12-29T10:16:05.221Z",
@@ -581,7 +587,10 @@
  "critterz": {
   "at": "2026-12-29T06:59:21.712Z",
   "fails": 0,
-  "ok": true
+  "ok": true,
+  "coverTried": "2026-12-29T10:21:09.065Z",
+  "xq": 5.15,
+  "cover": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png"
  },
  "dead-air": {
   "at": "2026-12-29T10:16:03.679Z",
@@ -736,7 +745,7 @@
  },
  "fledge": {
   "at": "2026-12-29T10:16:05.295Z",
-  "xq": 1.81,
+  "xq": 9.21,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135172925116542976/img/kgXdxiV20ljrd7lr.jpg",
   "http": 200,
   "title": "Fledge | Derek Meegan",
@@ -751,7 +760,8 @@
   "ok": true,
   "guarded": false,
   "err": "",
-  "fails": 0
+  "fails": 0,
+  "frameAt": "14,24,34"
  },
  "flyboard-nova-marina": {
   "at": "2026-12-29T10:16:02.870Z",
@@ -814,7 +824,7 @@
  },
  "fortsembly": {
   "at": "2026-12-29T10:16:02.117Z",
-  "xq": 7.12,
+  "xq": 9.29,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132179197447589888/img/7iFQsDxzG6-_To-p.jpg",
   "http": 200,
   "title": "Fortsembly",
@@ -828,7 +838,8 @@
   "guarded": false,
   "err": "",
   "fails": 0,
-  "tries": 1
+  "tries": 2,
+  "frameAt": "10,20,32"
  },
  "foundry-shift": {
   "http": 200,
@@ -1040,7 +1051,10 @@
   "mb": 0,
   "challenge": false,
   "lq": 2.4,
-  "shotAt": "2026-12-29T09:49:24.625Z"
+  "shotAt": "2026-12-29T09:49:24.625Z",
+  "xq": 6.28,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2132349485472755712/img/ssMyPKxge148Vosu.jpg",
+  "frameAt": ""
  },
  "hyakuya-frontline-raimei": {
   "at": "2026-12-29T06:56:13.542Z",
@@ -1431,7 +1445,10 @@
  "palm-heat": {
   "at": "2026-12-29T06:53:39.441Z",
   "fails": 0,
-  "ok": true
+  "ok": true,
+  "coverTried": "2026-12-29T10:19:02.449Z",
+  "xq": 2.34,
+  "cover": "https://opengraph.githubassets.com/72f33446a7c082219cb44eb0e09e5a7e97841015ea4b0d279af2aea7a1cf4443/david-higgsfield/palm-heat"
  },
  "parallax": {
   "at": "2026-12-29T10:16:02.786Z",
@@ -1799,8 +1816,9 @@
   "guarded": false,
   "err": "",
   "fails": 0,
-  "xq": 7.4,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135099990125191168/img/K8KMRu0q4eLh1D_Y.jpg"
+  "xq": 7.28,
+  "media": "https://pbs.twimg.com/amplify_video_thumb/2135099990125191168/img/K8KMRu0q4eLh1D_Y.jpg",
+  "frameAt": "24,38,55"
  },
  "smoov": {
   "http": 200,

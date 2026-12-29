@@ -584,7 +584,7 @@
    "reposts": 194,
    "replies": 247,
    "views": 515723,
-   "shot": "shots/hollow-wake-2-0.live.webp",
+   "shot": "shots/hollow-wake-2-0.x.webp",
    "gpu": true,
    "mb": 0,
    "status": "ok"
@@ -3636,7 +3636,7 @@
    "reposts": 2,
    "replies": 14,
    "views": 3030,
-   "shot": "shots/fledge.live.webp",
+   "shot": "shots/fledge.x.webp",
    "gpu": false,
    "mb": 0.8,
    "status": "ok"
@@ -3776,7 +3776,7 @@
    "reposts": null,
    "replies": null,
    "views": null,
-   "shot": null,
+   "shot": "shots/bite-size-town.x.webp",
    "gpu": false,
    "mb": null,
    "status": "ok"
