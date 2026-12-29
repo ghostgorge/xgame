@@ -23,9 +23,9 @@ const thumb = (buf, file) => sharp(buf).resize(960, 540, { fit: 'cover', positio
 const limit = (promise, ms, what) => { let t; return Promise.race([promise, new Promise((_, no) => { t = setTimeout(() => no(new Error(what + ' timed out')), ms); })]).finally(() => clearTimeout(t)); };
 
 // Trailers often open on black. Then look a few seconds in for a better frame.
-async function frame(url, slug) {
+async function frame(url, slug, times = [4, 9, 16]) {
   let best = null;
-  for (const at of [4, 9, 16]) {
+  for (const at of times) {
     const f = p('tmp', `${slug}-${at}.png`);
     try {
       await run('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String(at), '-i', url, '-frames:v', '1', f], { timeout: 40000 });
@@ -37,8 +37,8 @@ async function frame(url, slug) {
 
 async function media(g, r) {
   let b = Buffer.from(await (await get(g.media)).arrayBuffer()), q = await quality(b);
-  if (q < 6.2 && g.video) { const v = await frame(g.video, g.slug); if (v && v.q > q) ({ b, q } = v); }
-  await thumb(b, g.slug + '.x.webp'); r.xq = q; r.media = g.media;
+  if (g.video && (q < 6.2 || g.frameAt)) { const v = await frame(g.video, g.slug, g.frameAt || undefined); if (v && (g.frameAt || v.q > q)) ({ b, q } = v); }
+  await thumb(b, g.slug + '.x.webp'); r.xq = q; r.media = g.media; r.frameAt = String(g.frameAt || '');
 }
 
 // Downloads have no page to play, so borrow the picture their own page leads with.
@@ -85,7 +85,7 @@ async function visit(g, r, ctx) {
 const save = () => writeJson(SHARDS > 1 ? `out/probes-${SHARD}.json` : 'data/probes.json', SHARDS > 1 ? Object.fromEntries(mine.map(g => [g.slug, probes[g.slug] || {}])) : probes);
 for (const g of mine) {
   const r = probes[g.slug] ||= {}, t0 = Date.now(); let note = '';
-  if (g.media && r.media !== g.media) await media(g, r).catch(e => note += ' media: ' + e.message.slice(0, 90));
+  if (g.media && (r.media !== g.media || (r.frameAt || '') !== String(g.frameAt || ''))) await media(g, r).catch(e => note += ' media: ' + e.message.slice(0, 90));
   if (!g.media && g.kind === 'download' && !r.xq) await cover(g, r).catch(e => note += ' cover: ' + e.message.slice(0, 90));
   if (g.kind === 'browser' && !r.shotAt) {
     r.tries = (r.tries || 0) + 1;

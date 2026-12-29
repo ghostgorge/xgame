@@ -33,7 +33,7 @@ A bilingual, self-updating catalog of games built by GPT-Ada, GPT-6.3 Astra and 
 
 编辑 `data/curated.json`，提交后自动重新抓取：
 
-- `games` 以 X 帖子编号为键，可改 `name`、`nameZh`、`genre`、`en`、`zh`、`keysEn`、`keysZh`，或用 `"hide": true` 隐藏。
+- `games` 以 X 帖子编号为键，可改 `name`、`nameZh`、`genre`、`en`、`zh`、`keysEn`、`keysZh`；`"shot": "live"` 改用实机截图，`"frameAt": [10, 20]` 从视频第几秒取图，`"hide": true` 隐藏。
 - `manual` 用来添加清单里没有的游戏。
 
 收录门槛（最低点赞数）和来源在 `data/sources.json`。

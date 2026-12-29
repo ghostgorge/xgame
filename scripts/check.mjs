@@ -39,8 +39,9 @@ const need = [];
 for (const g of games) {
   if (g.hide) continue;
   const r = probes[g.slug];
-  const media = g.media && (r.media !== g.media || !(await has(g.slug + '.x.webp')));
-  const visit = g.kind === 'browser' && r.ok && !r.shotAt && (r.tries || 0) < 2;
+  const media = g.media && (r.media !== g.media || (r.frameAt || '') !== String(g.frameAt || '') || !(await has(g.slug + '.x.webp')));
+  // Heavy 3D games time out on a machine without a GPU. One try is enough when the X post already gave a good picture.
+  const visit = g.kind === 'browser' && r.ok && !r.shotAt && (r.tries || 0) < (r.xq >= 5 ? 1 : 2);
   const cover = !g.media && g.kind === 'download' && !r.xq && !r.coverTried;
   if (media || visit || cover) need.push(g.slug);
 }

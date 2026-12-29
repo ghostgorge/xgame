@@ -147,7 +147,12 @@
    "nameZh": "深海潜艇 Slopwater·Opus 版",
    "genre": "explore",
    "en": "The same tiny submarine, rebuilt by Opus 5.6 with much larger creatures in much darker water. Mac and Windows builds in Unreal Engine are also available.",
-   "zh": "同一艘小潜艇，由 Opus 5.6 重做：水更黑，怪物更大。另有虚幻引擎做的 Mac 和 Windows 版。"
+   "zh": "同一艘小潜艇，由 Opus 5.6 重做：水更黑，怪物更大。另有虚幻引擎做的 Mac 和 Windows 版。",
+   "frameAt": [
+    24,
+    38,
+    55
+   ]
   },
   "2133258388536701074": {
    "name": "No Flat Ground",
@@ -223,7 +228,12 @@
    "nameZh": "汇编堡垒 Fortsembly",
    "genre": "shooter",
    "en": "A 100-player-style battle royale against 99 bots, with building, written in Assembly and C++ and shrunk to about 1 MB for the browser.",
-   "zh": "和 99 个机器人打大逃杀，能搭建筑。用汇编和 C++ 写成，网页版只有约 1 MB。"
+   "zh": "和 99 个机器人打大逃杀，能搭建筑。用汇编和 C++ 写成，网页版只有约 1 MB。",
+   "frameAt": [
+    10,
+    20,
+    32
+   ]
   },
   "2131510340601233874": {
    "hide": true
@@ -240,7 +250,10 @@
    "nameZh": "森语旅人 Whisperwood Travelers",
    "genre": "rpg",
    "en": "An HD-2D pixel RPG in the style of Octopath Traveler, with a town, a tavern and a boss battle.",
-   "zh": "《八方旅人》画风的 HD-2D 像素 RPG，有小镇、酒馆和一场 Boss 战。"
+   "zh": "《八方旅人》画风的 HD-2D 像素 RPG，有小镇、酒馆和一场 Boss 战。",
+   "shot": "live",
+   "keysEn": "WASD move, E interact, Shift sprint, F full screen",
+   "keysZh": "WASD 移动，E 互动，Shift 冲刺，F 全屏"
   },
   "2132919590774816879": {
    "name": "Fayfa Rush",
@@ -255,8 +268,10 @@
    "name": "Breakwater",
    "nameZh": "防波堤 Breakwater",
    "genre": "shooter",
-   "en": "Defend North Atlantic Relay Station 07 from swarms of combat drones in a gritty first-person shooter.",
-   "zh": "写实风第一人称射击：守住北大西洋 07 号中继站，抵挡成群的作战无人机。"
+   "en": "Restore the uplink on North Atlantic Relay Station 07, face the Leviathan, or hold the deck in endless survival against combat drones.",
+   "zh": "第一人称射击：修复北大西洋 07 号中继站的通信，迎战利维坦，或在无尽模式里死守甲板，抵挡无人机。",
+   "keysEn": "WASD move, mouse aim, left click fire, right click focus, Space jump",
+   "keysZh": "WASD 移动，鼠标瞄准，左键 射击，右键 聚焦，空格 跳跃"
   },
   "2131590027503436112": {
    "name": "Guizang Isle",
@@ -330,7 +345,8 @@
    "en": "Drive an Italian mountain pass at dusk, from Verona up through the switchbacks. The code is on GitHub.",
    "zh": "黄昏时分从维罗纳出发，开上意大利山口的连续发卡弯。代码已开源。",
    "keysEn": "W drive, A D steer, S brake, C camera, Esc menu",
-   "keysZh": "W 加速，A D 转向，S 刹车，C 视角，Esc 菜单"
+   "keysZh": "W 加速，A D 转向，S 刹车，C 视角，Esc 菜单",
+   "shot": "live"
   },
   "2131815679796052441": {
    "name": "Storm Run",
@@ -366,8 +382,8 @@
    "name": "Hell Yeah! Knights on Bikes",
    "nameZh": "骑士飙车 Knights on Bikes",
    "genre": "racing",
-   "en": "Armored knights race each other on bikes. Loud, silly and quick to pick up.",
-   "zh": "全副盔甲的骑士骑着车比赛，吵闹、好笑，上手就会。"
+   "en": "Six armored knights, three superbikes and two laps through a walled city, knocking rivals off along the way. Play alone or invite a friend.",
+   "zh": "六名盔甲骑士、三款超级摩托，在城墙围起的赛道上跑两圈，还能把对手撞下车。可以单人玩，也能邀朋友。"
   },
   "2131966397328843036": {
    "name": "Samurai Kitten: Ashen Pass",
@@ -479,7 +495,9 @@
    "nameZh": "开山水 OpenShanshui",
    "genre": "explore",
    "en": "Fly freely among 570 ink-wash peaks above a sea of clouds. Quiet, with nothing to win.",
-   "zh": "在云海之上的 570 座水墨山峰间自由飞行。安静，没有输赢。"
+   "zh": "在云海之上的 570 座水墨山峰间自由飞行。安静，没有输赢。",
+   "keysEn": "Play to watch, F to fly freely",
+   "keysZh": "点 Play 观看，按 F 自由飞行"
   },
   "2132220618103992455": {
    "name": "Rubcraft",
@@ -496,8 +514,8 @@
    "zh": "格挡、闪避，用电影级处决干掉一个两阶段 Boss。两小时做出来的魂系游戏。"
   },
   "2132173400059564392": {
-   "name": "Smoov",
-   "nameZh": "矿镇人生 Smoov",
+   "name": "Smoove Hollow",
+   "nameZh": "矿镇人生 Smoove Hollow",
    "genre": "simulation",
    "en": "Live in a mining town with 40 train stops, friendly neighbors, a coal economy, fishing, farming and a pile of minigames.",
    "zh": "在矿业小镇过日子：40 个火车站、会交朋友的邻居、煤矿经济、钓鱼、种地，外加一堆小游戏。"
@@ -507,7 +525,12 @@
    "nameZh": "科尔文 1956 Corvin '56",
    "genre": "shooter",
    "en": "Budapest, 4 November 1956, during the Hungarian revolution. Hold out wave after wave. In English and Hungarian.",
-   "zh": "1956 年 11 月 4 日，匈牙利革命中的布达佩斯，一波接一波地坚守。支持英语和匈牙利语。"
+   "zh": "1956 年 11 月 4 日，匈牙利革命中的布达佩斯，一波接一波地坚守。支持英语和匈牙利语。",
+   "frameAt": [
+    12,
+    24,
+    40
+   ]
   },
   "2132208081438163182": {
    "name": "Retraites Géantes",
@@ -559,8 +582,10 @@
    "name": "Tenochtitlan",
    "nameZh": "鹰飞特诺奇蒂特兰 Tenochtitlan",
    "genre": "explore",
-   "en": "Fly as an eagle over the Aztec lake city as it looked around 1500. Built directly on WebGPU over 48 hours, open source.",
-   "zh": "化身雄鹰，飞越公元 1500 年前后的阿兹特克湖上都城。直接用 WebGPU 写，历时 48 小时，开源。"
+   "en": "Fly as an eagle over the Aztec lake city as it looked in 1519. Built directly on WebGPU over 48 hours, open source.",
+   "zh": "化身雄鹰，飞越 1519 年的阿兹特克湖上都城。直接用 WebGPU 写，历时 48 小时，开源。",
+   "keysEn": "Space take flight, A D steer, S W climb and dive, Shift skim, E tuck or grip, Tab guide",
+   "keysZh": "空格 起飞，A D 转向，S W 爬升和俯冲，Shift 贴水飞，E 收翼或抓取，Tab 看说明"
   },
   "2135112945306857615": {
    "name": "Standing Rain",
@@ -606,7 +631,8 @@
    "nameZh": "发泄屋 Rage Room",
    "genre": "simulation",
    "en": "Smash the furniture, break down the walls and spray paint what is left.",
-   "zh": "砸家具、拆墙，剩下的喷上油漆。"
+   "zh": "砸家具、拆墙，剩下的喷上油漆。",
+   "shot": "live"
   },
   "2135207447035854885": {
    "name": "HARROW",
@@ -707,8 +733,8 @@
    "name": "Volt Rush: Pulse",
    "nameZh": "电流狂飙 Volt Rush",
    "genre": "racing",
-   "en": "Race electric cars through Cape Town, Johannesburg and the Drakensberg, with a cup, quick race and time trial.",
-   "zh": "开电动车跑开普敦、约翰内斯堡和德拉肯斯山，有杯赛、快速比赛和计时赛。"
+   "en": "Race electric cars on thirteen roads in seven African countries, from Cape Town to Marrakech.",
+   "zh": "开电动车跑遍非洲七国的十三条公路，从开普敦到马拉喀什。"
   },
   "2131740942574973122": {
    "name": "Summit Valley",
@@ -734,7 +760,8 @@
    "nameZh": "静水缸 Stillwater",
    "genre": "simulation",
    "en": "A calm 3D aquarium: arrange the tank, keep the water clean, care for Japanese fish and breed new ones.",
-   "zh": "安静的 3D 水族箱：布景、管水质、照顾日本鱼，再繁殖新品种。"
+   "zh": "安静的 3D 水族箱：布景、管水质、照顾日本鱼，再繁殖新品种。",
+   "shot": "live"
   },
   "2132578313331941823": {
    "name": "AEGIS",
@@ -778,14 +805,16 @@
    "nameZh": "天空环道 Astra Boy",
    "genre": "platformer",
    "en": "Dash and jump through golden rings on floating islands with a hero the AI modeled, rigged and animated itself.",
-   "zh": "在浮空岛上冲刺、跳跃、穿金环。主角的建模、绑骨、动画都是 AI 自己完成的。"
+   "zh": "在浮空岛上冲刺、跳跃、穿金环。主角的建模、绑骨、动画都是 AI 自己完成的。",
+   "keysEn": "WASD move, mouse look, Space jump, Space twice to fly",
+   "keysZh": "WASD 移动，鼠标看，空格 跳跃，连按两次空格 飞行"
   },
   "2131466276329455851": {
    "name": "Foundry Shift",
    "nameZh": "铸造厂换班 Foundry Shift",
    "genre": "shooter",
-   "en": "6v6 robot team shooter with six classes, in the spirit of Team Fortress 2. Play with bots or friends.",
-   "zh": "6v6 机器人团队射击，六个职业，致敬《军团要塞 2》。可以和机器人或朋友一起打。"
+   "en": "6v6 robot team shooter with six classes, in the spirit of Team Fortress 2. Play with bots or friends, in eight languages.",
+   "zh": "6v6 机器人团队射击，六个职业，致敬《军团要塞 2》。可以和机器人或朋友一起打，支持简体中文。"
   },
   "2135099327836024869": {
    "name": "Times Table",
@@ -815,14 +844,18 @@
    "nameZh": "无限剑域 Infinite Blade Realm",
    "genre": "action",
    "en": "The boss is your ammo supply: dodge his swords, collect them and fire up to 100 back at once.",
-   "zh": "Boss 就是你的弹药库：躲开飞剑，收集起来，一次最多射回 100 把。"
+   "zh": "Boss 就是你的弹药库：躲开飞剑，收集起来，一次最多射回 100 把。",
+   "keysEn": "WASD move, Shift sprint, Space dodge, hold E to gather blades, left click fire, right click ward, 1 to 4 skills",
+   "keysZh": "WASD 移动，Shift 冲刺，空格 闪避，按住 E 收集飞剑，左键 发射，右键 护盾，1 到 4 技能"
   },
   "2134429632875147641": {
    "name": "Parallel Park: Public Shame",
    "nameZh": "社死停车 Parallel Park",
    "genre": "simulation",
    "en": "Parallel park on three tight European streets while bystanders film you and roast every scrape.",
-   "zh": "在三条狭窄的欧洲街道侧方停车，路人一边拍你一边吐槽每一次剐蹭。"
+   "zh": "在三条狭窄的欧洲街道侧方停车，路人一边拍你一边吐槽每一次剐蹭。",
+   "keysEn": "W S drive, A D steer, Space brake, C camera, R retry",
+   "keysZh": "W S 前进后退，A D 转向，空格 刹车，C 视角，R 重来"
   },
   "2131825089796825113": {
    "name": "Sora",
@@ -885,7 +918,8 @@
    "nameZh": "硬对接 Hard Dock",
    "genre": "simulation",
    "en": "The spinning docking scene from Interstellar, except you have to match the rotation yourself.",
-   "zh": "《星际穿越》的旋转对接名场面，这次得由你亲手对准转速。"
+   "zh": "《星际穿越》的旋转对接名场面，这次得由你亲手对准转速。",
+   "shot": "live"
   },
   "2133954944185385054": {
    "name": "Finalissima",
@@ -969,7 +1003,8 @@
    "nameZh": "黑冰 Black Ice",
    "genre": "explore",
    "en": "Skate across the ice at night after a fox made of northern lights. The full code is public.",
-   "zh": "夜里滑过冰面，追一只由极光变成的狐狸。代码全部公开。"
+   "zh": "夜里滑过冰面，追一只由极光变成的狐狸。代码全部公开。",
+   "shot": "live"
   },
   "2132916688987586816": {
    "name": "Les Catalan Rooms",
@@ -1007,8 +1042,8 @@
    "name": "Silent Killer",
    "nameZh": "沉默杀手 Silent Killer",
    "genre": "simulation",
-   "en": "Command a WWII submarine through five missions. Ten agents finished it in 29 minutes.",
-   "zh": "指挥二战潜艇完成五个任务。十个智能体并行，29 分钟做完。"
+   "en": "Command a WWII submarine on five patrols from 1939 to 1944: find the target, close in unseen, fire and slip away from the escorts.",
+   "zh": "指挥二战潜艇完成 1939 到 1944 年的五次巡逻：找到目标，悄悄接近，开火，再甩掉护航舰。"
   },
   "2135159090829836425": {
    "name": "Below the Radar",
@@ -1039,7 +1074,11 @@
    "zh": "一只涂鸦小鸟从作者的简介页起飞，飞得越远，世界越真实。限时开放。",
    "keysEn": "Space to start flying",
    "keysZh": "空格 起飞",
-   "shot": "live"
+   "frameAt": [
+    14,
+    24,
+    34
+   ]
   },
   "2135899952169763082": {
    "name": "Fold Town",

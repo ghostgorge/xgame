@@ -110,7 +110,7 @@ games = await pool(games, 6, async g => {
     likes: live ? s.likes : Math.max(g.likes || 0, was?.likes || 0), reposts: live ? s.reposts ?? null : was?.reposts ?? null,
     replies: live ? s.replies ?? null : was?.replies ?? null, views: live ? s.views ?? was?.views ?? null : was?.views ?? null,
     media: (live && s.media) || was?.media || null, video: (live && s.video) || was?.video || null, ok404: !!c.ok404, postText: (live && s.text) || was?.postText || '', postGone: !!s?.gone, statsAt: live ? new Date().toISOString() : was?.statsAt || null,
-    shotPick: c.shot || null, hide: !!c.hide, added: was?.added || new Date().toISOString().slice(0, 10)
+    shotPick: c.shot || null, frameAt: c.frameAt || null, hide: !!c.hide, added: was?.added || new Date().toISOString().slice(0, 10)
   };
 });
 games.sort((a, b) => b.likes - a.likes);
