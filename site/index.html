@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>XGAME 游戏目录</title>
+<meta name="claude:search" content="A bilingual Chinese and English cyberpunk catalog of browser games built by AI models GPT-Ada, GPT-6.3 Astra and Claude Opus 5.6. Visitors search, filter and sort games by X likes, hover a screenshot for details and controls, and click to play. It includes statistics and a device check. Also known as an AI game arcade or game directory.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GPT-Ada、GPT-6.3 Astra、Claude Opus 5.6 做的游戏，按 X 热度收录，点开就能玩。Games built by AI models, ranked by heat on X. Click and play.">
+<meta name="theme-color" content="#0a0c16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="XGAME 游戏目录 · AI-built games, ready to play">
+<meta property="og:description" content="GPT-Ada、GPT-6.3 Astra、Claude Opus 5.6 做的游戏，按 X 热度收录，点开就能玩。">
+<meta property="og:image" content="https://ghostgorge.github.io/xgame/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f4e409' d='M0 0h32v24l-8 8H0z'/%3E%3Cpath stroke='%230a0c16' stroke-width='5' d='m8 8 16 16M24 8 8 24'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#games" data-t="skip">跳到游戏列表</a>
+<div id="webview" class="webview" hidden><span data-t="webview"></span></div>
+
+<header class="top">
+  <a class="logo" href="#top" aria-label="XGAME">X<b>GAME</b></a>
+  <nav>
+    <a href="#games" data-t="navGames">游戏</a>
+    <a href="#stats" data-t="navStats">统计</a>
+    <a href="#guide" data-t="navGuide">怎么玩</a>
+  </nav>
+  <div class="tools">
+    <button id="sync" type="button"><i class="dot"></i><span data-t="sync">同步热度</span></button>
+    <button id="share" type="button" data-t="share">分享</button>
+    <button id="lang" type="button" aria-label="Switch language">EN</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="city" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="pitch">
+      <h1 data-t="h1">AI 做的游戏，点开就玩</h1>
+      <p data-t="lead"></p>
+      <div class="cta">
+        <a class="btn go" href="#games" data-t="browse">逛目录</a>
+        <button class="btn" id="lucky" type="button" data-t="lucky">随机来一个</button>
+      </div>
+      <p class="fresh" id="fresh"></p>
+    </div>
+    <div class="board" id="board" aria-live="off"></div>
+    <div class="sign" aria-hidden="true"><span>游</span><span>戏</span><span>街</span></div>
+  </div>
+</section>
+
+<section class="band" id="games">
+  <div class="wrap">
+    <div class="bar">
+      <input id="q" type="search" autocomplete="off" aria-label="search">
+      <select id="genre" aria-label="genre"></select>
+      <select id="sort" aria-label="sort"></select>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="model"></div>
+    <p class="count" id="count" role="status"></p>
+    <div class="grid" id="grid"></div>
+    <button class="btn more" id="more" type="button" hidden></button>
+  </div>
+</section>
+
+<section class="band dim" id="stats">
+  <div class="wrap">
+    <h2 data-t="statsH">数据统计</h2>
+    <div class="kpis" id="kpis"></div>
+    <div class="charts">
+      <figure><figcaption data-t="cTop">热度前十（X 点赞）</figcaption><div id="cTop" class="bars"></div></figure>
+      <figure><figcaption data-t="cGenre">各类型游戏数量</figcaption><div class="legend"></div><div id="cGenre" class="bars"></div></figure>
+      <figure class="wide"><figcaption data-t="cDay">每天发布的游戏</figcaption><div class="legend"></div><div id="cDay" class="cols"></div></figure>
+    </div>
+    <details class="tbl"><summary data-t="tblH">查看数据表</summary><div class="scroll" id="tbl"></div></details>
+  </div>
+</section>
+
+<section class="band" id="guide">
+  <div class="wrap two">
+    <div>
+      <h2 data-t="guideH">怎么玩最顺</h2>
+      <ol class="steps" id="steps"></ol>
+    </div>
+    <div class="check">
+      <h3 data-t="checkH">你的设备行不行</h3>
+      <dl id="check"></dl>
+      <p id="verdict" class="verdict"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band dim"><div class="wrap foot" id="foot"></div></footer>
+
+<div id="pop" class="pop" role="tooltip" hidden></div>
+<div id="tip" class="tip" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="dlg" aria-labelledby="dlgT"></dialog>
+<noscript><p style="padding:2rem;color:#fff">请开启 JavaScript。Please enable JavaScript.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
