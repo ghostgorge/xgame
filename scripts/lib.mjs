@@ -90,3 +90,15 @@ export function parseZh(md) {
   }
   return out;
 }
+
+// Cut the black bars that films put above and below the picture. Dark scenes without matching bars stay as they are.
+export async function unbar(png) {
+  const { default: sharp } = await import('sharp');
+  const { width, height } = await sharp(png).metadata(), N = 108;
+  const px = await sharp(png).greyscale().resize(64, N, { fit: 'fill', kernel: 'nearest' }).raw().toBuffer();
+  const black = y => px.subarray(y * 64, y * 64 + 64).every(v => v < 14);
+  let top = 0, low = 0; while (top < N && black(top)) top++; while (low < N - top && black(N - 1 - low)) low++;
+  if (Math.min(top, low) < 4 || Math.abs(top - low) > 3 || top + low > N * 0.45) return png;
+  const cut = Math.ceil((Math.max(top, low) + 1) * height / N);
+  return sharp(png).extract({ left: 0, top: cut, width, height: height - 2 * cut }).png().toBuffer();
+}

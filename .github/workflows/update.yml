@@ -21,8 +21,8 @@ jobs:
       only: ${{ steps.check.outputs.only }}
       sha: ${{ steps.push.outputs.sha }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - name: Crawl X numbers and game lists
         env: { X_BEARER_TOKEN: '${{ secrets.X_BEARER_TOKEN }}' }
@@ -43,9 +43,9 @@ jobs:
       fail-fast: false
       matrix: { shard: '${{ fromJSON(needs.crawl.outputs.shards) }}' }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: '${{ needs.crawl.outputs.sha }}' }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
       - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg)
@@ -63,9 +63,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: '${{ github.ref_name }}' }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - uses: actions/download-artifact@v4
         with: { path: packs }
@@ -84,7 +84,7 @@ jobs:
         id: pages
         env: { GH_TOKEN: '${{ github.token }}' }
         run: gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1 && echo on=true >> "$GITHUB_OUTPUT" || echo "Pages is off; skipping deploy" >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         if: steps.pages.outputs.on
         with: { ref: '${{ github.ref_name }}' }
       - uses: actions/upload-pages-artifact@v3

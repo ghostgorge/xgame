@@ -4,7 +4,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { chromium } from 'playwright';
 import sharp from 'sharp';
-import { get, p, readJson, writeJson } from './lib.mjs';
+import { get, p, readJson, unbar, writeJson } from './lib.mjs';
 
 const { games } = await readJson('data/catalog.json');
 const probes = await readJson('data/probes.json', {});
@@ -19,7 +19,7 @@ async function quality(buf) {
   const s = await sharp(buf).stats();
   return +(s.entropy + Math.min(2, s.channels.slice(0, 3).reduce((a, c) => a + c.stdev, 0) / 90)).toFixed(2);
 }
-const thumb = (buf, file) => sharp(buf).flatten({ background: '#141a33' }).resize(960, 540, { fit: 'cover', position: 'attention' }).webp({ quality: 78 }).toFile(p('site/shots', file));
+const thumb = async (buf, file) => sharp(await unbar(await sharp(buf).flatten({ background: '#141a33' }).png().toBuffer())).resize(960, 540, { fit: 'cover', position: 'attention' }).webp({ quality: 78 }).toFile(p('site/shots', file));
 const limit = (promise, ms, what) => { let t; return Promise.race([promise, new Promise((_, no) => { t = setTimeout(() => no(new Error(what + ' timed out')), ms); })]).finally(() => clearTimeout(t)); };
 
 // Trailers often open on black. Then look a few seconds in for a better frame.
@@ -46,7 +46,7 @@ async function media(g, r) {
 async function cover(g, r) {
   r.coverTried = new Date().toISOString();
   const page = u => u.split('#')[0], html = await (await get(page(g.play), { tries: 2 })).text();
-  const url = tag => (tag.match(/\ssrc="(https:[^"]+)"/) || tag.match(/srcset="(https:[^\s"]+)/i))?.[1];
+  const url = tag => (tag.match(/\ssrc="((?:https:|\/)[^"]+)"/) || tag.match(/srcset="(https:[^\s"]+)/i))?.[1];
   const tags = html.match(/<(img|source|video)\b[^>]*>/g) || [], poster = tags.map(x => x.match(/poster="(https:[^"]+)"/)?.[1]).filter(Boolean);
   const named = new RegExp(g.slug.split('-').join('[^a-z0-9]{0,3}'), 'i');
   const readme = (html.match(/<article[^>]*markdown-body[\s\S]*?<\/article>/)?.[0].match(/<img\b[^>]*>/g) || []).map(url);
