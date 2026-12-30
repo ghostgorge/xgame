@@ -584,9 +584,9 @@
    "reposts": 82,
    "replies": 17,
    "views": 43777,
-   "shot": null,
+   "shot": "shots/kurogane.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 10.8,
    "status": "ok"
   },
   {
@@ -1088,9 +1088,9 @@
    "reposts": 70,
    "replies": 131,
    "views": 213888,
-   "shot": null,
+   "shot": "shots/rain-stage-viii.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 29.7,
    "status": "ok"
   },
   {
@@ -1116,9 +1116,9 @@
    "reposts": 102,
    "replies": 83,
    "views": 350342,
-   "shot": null,
+   "shot": "shots/wrong-way-chicken.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 3.1,
    "status": "ok"
   },
   {
@@ -2152,9 +2152,9 @@
    "reposts": 8,
    "replies": 8,
    "views": 30519,
-   "shot": null,
+   "shot": "shots/vesper-2.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0.6,
    "status": "ok"
   },
   {
@@ -3608,9 +3608,9 @@
    "reposts": 8,
    "replies": 6,
    "views": 7884,
-   "shot": null,
+   "shot": "shots/nightline-coast-drive.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 38,
    "status": "ok"
   },
   {
@@ -3692,9 +3692,9 @@
    "reposts": 10,
    "replies": 20,
    "views": 10656,
-   "shot": null,
+   "shot": "shots/frostline-wildrun.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -3720,9 +3720,9 @@
    "reposts": 22,
    "replies": 36,
    "views": 3703,
-   "shot": null,
+   "shot": "shots/gu-unchained.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 103.9,
    "status": "ok"
   },
   {
@@ -3748,9 +3748,9 @@
    "reposts": 7,
    "replies": 10,
    "views": 11257,
-   "shot": null,
-   "gpu": false,
-   "mb": null,
+   "shot": "shots/midnight-run.x.webp",
+   "gpu": true,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -3776,9 +3776,9 @@
    "reposts": 11,
    "replies": 9,
    "views": 5039,
-   "shot": null,
-   "gpu": false,
-   "mb": null,
+   "shot": "shots/flight-game-with-your-phone-as-the-stick.x.webp",
+   "gpu": true,
+   "mb": 0,
    "status": "ok"
   },
   {
@@ -3804,9 +3804,9 @@
    "reposts": 8,
    "replies": 8,
    "views": 7626,
-   "shot": null,
+   "shot": "shots/fallline.x.webp",
    "gpu": false,
-   "mb": null,
+   "mb": 48.4,
    "status": "ok"
   },
   {
