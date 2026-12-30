@@ -1,6 +1,6 @@
 {
  "404-dino": {
-  "at": "2026-12-30T14:25:41.730Z",
+  "at": "2026-12-30T23:37:14.147Z",
   "xq": 8.92,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135251542999764992/img/AyEq2-rR8whxFE9r.jpg",
   "http": 404,
@@ -20,7 +20,7 @@
   "shotAt": "2026-12-29T10:04:20.802Z"
  },
  "aegis": {
-  "at": "2026-12-30T14:25:41.280Z",
+  "at": "2026-12-30T23:37:13.869Z",
   "http": 200,
   "title": "AEGIS",
   "canvas": true,
@@ -40,7 +40,7 @@
  "afterlight": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:38.471Z",
+  "at": "2026-12-30T23:37:10.383Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -58,7 +58,7 @@
   "shotAt": "2026-12-29T09:49:44.980Z"
  },
  "aftershock": {
-  "at": "2026-12-30T14:25:38.421Z",
+  "at": "2026-12-30T23:37:10.648Z",
   "xq": 9.47,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg",
   "http": 200,
@@ -77,7 +77,7 @@
   "fails": 0
  },
  "aftertide": {
-  "at": "2026-12-30T14:25:40.150Z",
+  "at": "2026-12-30T23:37:12.550Z",
   "xq": 7.87,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132171111039451136/img/yXh6raV6cvr6gz7e.jpg",
   "ok": true,
@@ -97,7 +97,7 @@
   "shotAt": "2026-12-29T09:56:48.652Z"
  },
  "apex-nordschleife": {
-  "at": "2026-12-30T14:25:42.603Z",
+  "at": "2026-12-30T23:37:14.866Z",
   "xq": 9.1,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132185163081650177/img/IHn9Rqfc7g7dJ8MA.jpg",
   "http": 200,
@@ -118,7 +118,7 @@
  "apex-san-francisco": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:40.467Z",
+  "at": "2026-12-30T23:37:12.857Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -134,7 +134,7 @@
   "challenge": false
  },
  "arrakeen": {
-  "at": "2026-12-30T14:25:38.850Z",
+  "at": "2026-12-30T23:37:10.979Z",
   "xq": 8.56,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2136469674220990464/img/81uvn3X-4LPam9jF.jpg",
   "http": 200,
@@ -153,7 +153,7 @@
   "fails": 0
  },
  "ashen-bell-iii": {
-  "at": "2026-12-30T14:25:39.253Z",
+  "at": "2026-12-30T23:37:11.441Z",
   "xq": 8.18,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133284509659377665/img/5D0QQG96-oaC5HsD.jpg",
   "http": 200,
@@ -171,7 +171,7 @@
   "tries": 1
  },
  "ashes-of-heaven-the-siege": {
-  "at": "2026-12-30T14:25:41.784Z",
+  "at": "2026-12-30T23:37:14.715Z",
   "xq": 9.29,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132075694003986432/img/Z2byNtGh7HqYnggI.jpg",
   "http": 200,
@@ -190,7 +190,7 @@
   "fails": 0
  },
  "ashes-of-the-bells": {
-  "at": "2026-12-30T14:25:39.686Z",
+  "at": "2026-12-30T23:37:11.866Z",
   "xq": 8.56,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135130881719144448/img/TKaAE5umZcp8OONd.jpg",
   "http": 200,
@@ -210,7 +210,7 @@
   "shotAt": "2026-12-29T09:54:03.564Z"
  },
  "astra-boy-sky-circuit": {
-  "at": "2026-12-30T14:25:40.784Z",
+  "at": "2026-12-30T23:37:13.269Z",
   "xq": 8.71,
   "media": "https://pbs.twimg.com/ext_tw_video_thumb/2131547879193837568/pu/img/l0kTEMnol1SjYRj5.jpg",
   "ok": true,
@@ -230,7 +230,7 @@
   "shotAt": "2026-12-29T09:57:49.745Z"
  },
  "barovia": {
-  "at": "2026-12-30T14:25:39.070Z",
+  "at": "2026-12-30T23:37:11.199Z",
   "xq": 8.2,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131793361056980993/img/oR6GUcKJ9d2xbr8j.jpg",
   "http": 200,
@@ -248,7 +248,7 @@
   "tries": 1
  },
  "below-the-radar": {
-  "at": "2026-12-30T14:25:41.977Z",
+  "at": "2026-12-30T23:37:14.207Z",
   "xq": 9.57,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135158415940849664/img/OlzYu1DUF_9FHAy4.jpg",
   "ok": true,
@@ -278,7 +278,7 @@
  "black-ice": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:42.152Z",
+  "at": "2026-12-30T23:37:14.961Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -296,7 +296,7 @@
   "shotAt": "2026-12-29T10:03:26.755Z"
  },
  "black-rain-requiem": {
-  "at": "2026-12-30T14:25:38.479Z",
+  "at": "2026-12-30T23:37:10.454Z",
   "xq": 8.81,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg",
   "http": 200,
@@ -314,7 +314,7 @@
   "tries": 1
  },
  "blackout-district": {
-  "at": "2026-12-30T14:25:39.272Z",
+  "at": "2026-12-30T23:37:11.496Z",
   "xq": 8.98,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135110667371773952/img/WBTUbnfLEjafSwAl.jpg",
   "http": 200,
@@ -333,7 +333,7 @@
   "fails": 0
  },
  "blacktide": {
-  "at": "2026-12-30T14:25:38.769Z",
+  "at": "2026-12-30T23:37:10.826Z",
   "xq": 9.64,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4.jpg",
   "http": 200,
@@ -352,7 +352,7 @@
   "fails": 0
  },
  "bonjour-high": {
-  "at": "2026-12-30T14:25:39.449Z",
+  "at": "2026-12-30T23:37:11.694Z",
   "xq": 8.78,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131875415970951168/img/JoqSZzqn47tUgq-O.jpg",
   "http": 200,
@@ -371,7 +371,7 @@
   "fails": 0
  },
  "break": {
-  "at": "2026-12-30T14:25:40.050Z",
+  "at": "2026-12-30T23:37:11.760Z",
   "xq": 9.32,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131776180252798976/img/DwU4_eehGQIPfBN0.jpg",
   "http": 200,
@@ -392,7 +392,7 @@
  "breakwater": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:39.141Z",
+  "at": "2026-12-30T23:37:11.260Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -410,7 +410,7 @@
   "shotAt": "2026-12-29T09:50:20.072Z"
  },
  "breakwater-skyfall": {
-  "at": "2026-12-30T14:25:39.588Z",
+  "at": "2026-12-30T23:37:11.932Z",
   "xq": 8.15,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131833009167097856/img/aQ9-hEbf4YE5-ieW.jpg",
   "http": 200,
@@ -429,7 +429,7 @@
   "fails": 0
  },
  "brrrrt": {
-  "at": "2026-12-30T14:25:42.254Z",
+  "at": "2026-12-30T23:37:15.021Z",
   "xq": 8.11,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135179647092441089/img/_KqZkEghb5O_jNJL.jpg",
   "http": 200,
@@ -447,7 +447,7 @@
   "challenge": false
  },
  "caldera-quay": {
-  "at": "2026-12-30T14:25:40.397Z",
+  "at": "2026-12-30T23:37:12.634Z",
   "xq": 7.64,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131641647280889856/img/yNRfKkvYdl_ouN41.jpg",
   "http": 200,
@@ -466,7 +466,7 @@
   "fails": 0
  },
  "catch-the-starship": {
-  "at": "2026-12-30T14:25:40.538Z",
+  "at": "2026-12-30T23:37:12.813Z",
   "xq": 9.07,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135182091063099392/img/1CmLdLIX6K6iLu-x.jpg",
   "ok": true,
@@ -479,7 +479,7 @@
  "changfeng": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:39.317Z",
+  "at": "2026-12-30T23:37:11.708Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -488,7 +488,7 @@
   "tries": 1
  },
  "citadel-downhill": {
-  "at": "2026-12-30T14:25:39.401Z",
+  "at": "2026-12-30T23:37:11.530Z",
   "xq": 9.24,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131632034044928000/img/_rzxgLWmjku3NAx7.jpg",
   "http": 200,
@@ -507,7 +507,7 @@
   "fails": 0
  },
  "cloudfall": {
-  "at": "2026-12-30T14:25:42.269Z",
+  "at": "2026-12-30T23:37:15.156Z",
   "xq": 7.85,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135528271987245056/img/-D5UNKKwiANhI1p4.jpg",
   "http": 200,
@@ -525,7 +525,7 @@
   "challenge": false
  },
  "cloudsea-four-realms": {
-  "at": "2026-12-30T14:25:41.768Z",
+  "at": "2026-12-30T23:37:14.778Z",
   "xq": 8.52,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131673251663228928/img/A7FS1vA68tyWkdPD.jpg",
   "http": 200,
@@ -545,7 +545,7 @@
   "shotAt": "2026-12-29T10:05:41.098Z"
  },
  "corvin-56": {
-  "at": "2026-12-30T14:25:40.250Z",
+  "at": "2026-12-30T23:37:12.463Z",
   "xq": 8.14,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131719543563137024/img/VitzQOX2C9AradYQ.jpg",
   "http": 200,
@@ -566,7 +566,7 @@
   "shotAt": "2026-12-29T10:21:04.667Z"
  },
  "costco-run": {
-  "at": "2026-12-30T14:25:39.854Z",
+  "at": "2026-12-30T23:37:13.162Z",
   "xq": 8.96,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133734483811545088/img/VpHJ82aLMMQcIXww.jpg",
   "http": 200,
@@ -593,7 +593,7 @@
   "cover": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png"
  },
  "dead-air": {
-  "at": "2026-12-30T14:25:41.209Z",
+  "at": "2026-12-30T23:37:12.985Z",
   "xq": 9,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132291079873728512/img/iyQAFxM_7Tlc9M8e.jpg",
   "http": 200,
@@ -612,7 +612,7 @@
   "fails": 0
  },
  "duskward": {
-  "at": "2026-12-30T14:25:38.460Z",
+  "at": "2026-12-30T23:37:10.442Z",
   "xq": 9.23,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132579645832970240/img/5w6ClhyayPlm0DEM.jpg",
   "http": 200,
@@ -631,7 +631,7 @@
   "fails": 0
  },
  "duskward-2-x": {
-  "at": "2026-12-30T14:25:38.918Z",
+  "at": "2026-12-30T23:37:10.991Z",
   "xq": 8.21,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131509959821312000/img/aBGJ1XG95zbKo428.jpg",
   "http": 200,
@@ -650,7 +650,7 @@
   "fails": 0
  },
  "emberfall-hollow": {
-  "at": "2026-12-30T14:25:39.688Z",
+  "at": "2026-12-30T23:37:12.354Z",
   "xq": 7.95,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131299618428260352/img/neqAxd6PoPovRNNR.jpg",
   "ok": true,
@@ -670,7 +670,7 @@
   "shotAt": "2026-12-29T09:51:31.198Z"
  },
  "empty": {
-  "at": "2026-12-30T14:25:40.611Z",
+  "at": "2026-12-30T23:37:12.381Z",
   "xq": 9.62,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131594808678547457/img/DKyibOACPsQHdksk.jpg",
   "ok": true,
@@ -688,7 +688,7 @@
   "challenge": false
  },
  "fall-up": {
-  "at": "2026-12-30T14:25:39.673Z",
+  "at": "2026-12-30T23:37:11.840Z",
   "xq": 9.36,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135870541282025472/img/r3KZEzQayHqwBAtc.jpg",
   "http": 200,
@@ -706,8 +706,16 @@
   "err": "",
   "fails": 0
  },
+ "fallline": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:15.263Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "fayfa-rush": {
-  "at": "2026-12-30T14:25:39.207Z",
+  "at": "2026-12-30T23:37:11.774Z",
   "xq": 9.69,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132918674063273985/img/5Hcb1s0eTcyxd_UL.jpg",
   "http": 200,
@@ -725,7 +733,7 @@
   "tries": 1
  },
  "finalissima": {
-  "at": "2026-12-30T14:25:42.569Z",
+  "at": "2026-12-30T23:37:14.949Z",
   "xq": 9.22,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133952463631728640/img/Flmv1Sm62-tBXynG.jpg",
   "http": 200,
@@ -743,28 +751,16 @@
   "err": "",
   "fails": 0
  },
- "fledge": {
-  "at": "2026-12-30T14:25:42.485Z",
-  "xq": 9.21,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135172925116542976/img/kgXdxiV20ljrd7lr.jpg",
+ "flight-game-with-your-phone-as-the-stick": {
   "http": 200,
-  "title": "Fledge | Derek Meegan",
-  "canvas": true,
-  "text": "About Writing Gallery Library Derek Meegan Member of Technical Staff at Anthropic San Francisco, CA DJM About I like to build systems, solve interesting problems, and spend a lot of time thinking about how technology changes the way people work. I grew up in California, studied information systems and economics at Temple University, and began my career as a technology consultant at Grant Thornton. I work on the Applied AI team at Anthropic, and before that I was a software engineer at Browserbase. I live in San Francisco. Among other things, I lik| I am a martial artist of 20 years, I am a brother, I am a son, I like to read, I like to rock climb, I kickbox, I am a multiple-time karate champion, I ask a lot of questions, I am persistent, I am competitive, I like to play chess, I am a pickleball demon, I practice yoga, I like to cook, but I can't grill, I am a designer, I am an artist, I enjoy the sunset, I love my fiance <3, I am a nephew, I am an uncle (in a second-cousin way), I lived in Philadelphia for 7 years Roles Anthropic Dec 2026 - Present Member of Technical Staff 1 mo Applied AI Browserbase Jun 2025 - Nov 2026 Software Engineer 7 mos I maintained and expanded Browserbase's internal agent platform and cloud development environment, building tooling that helped the engineering and GTM teams ship and serve customers faster. Customer Engineer 11 mos I helped define Browserbase's customer engineering motion and built internal tools for benchmarking, account debugging, and support knowledge capture. I worked directly with enterprise customers in their infrastructure, translated recurring needs back into product work, and contributed to Stagehand and Director. Grant Thornton Jun 2021 - Jun 2025 Senior Associate 2 yrs 11 mos I led delivery for an in-house reporting p",
-  "text2": "About Writing Gallery Library Derek Meegan Member of Technical Staff at Anthropic San Francisco, CA DJM About I like to build systems, solve interesting problems, and spend a lot of time thinking about how technology changes the way people work. I grew up in California, studied information systems and economics at Temple University, and began my career as a technology consultant at Grant Thornton. I work on the Applied AI team at Anthropic, and before that I was a software engineer at Browserbase. I live in San Francisco. Among other things, I am persistent.| I am a martial artist of 20 years, I am a brother, I am a son, I like to read, I like to rock climb, I kickbox, I am a multiple-time karate champion, I ask a lot of questions, I am persistent, I am competitive, I like to play chess, I am a pickleball demon, I practice yoga, I like to cook, but I can't grill, I am a designer, I am an artist, I enjoy the sunset, I love my fiance <3, I am a nephew, I am an uncle (in a second-cousin way), I lived in Philadelphia for 7 years Roles Anthropic Dec 2026 - Present Member of Technical Staff 1 mo Applied AI Browserbase Jun 2025 - Nov 2026 Software Engineer 7 mos I maintained and expanded Browserbase's internal agent platform and cloud development environment, building tooling that helped the engineering and GTM teams ship and serve customers faster. Customer Engineer 11 mos I helped define Browserbase's customer engineering motion and built internal tools for benchmarking, account debugging, and support knowledge capture. I worked directly with enterprise customers in their infrastructure, translated recurring needs back into product work, and contributed to Stagehand and Director. Grant Thornton Jun 2021 - Jun 2025 Senior Associate 2 yrs 11 mos I led delivery for an in-house ",
-  "webgpu": false,
-  "mb": 0.8,
-  "lq": 1.16,
-  "shotAt": "2026-12-29T07:01:48.540Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
   "err": "",
-  "fails": 0,
-  "frameAt": "14,24,34"
+  "at": "2026-12-30T23:37:15.135Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
  },
  "flyboard-nova-marina": {
-  "at": "2026-12-30T14:25:39.941Z",
+  "at": "2026-12-30T23:37:11.628Z",
   "xq": 8.57,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134230077055627264/img/75Ny2-4Ykd0yv8hb.jpg",
   "http": 200,
@@ -784,7 +780,7 @@
   "shotAt": "2026-12-29T09:52:34.783Z"
  },
  "fold-town": {
-  "at": "2026-12-30T14:25:41.138Z",
+  "at": "2026-12-30T23:37:13.792Z",
   "xq": 7.78,
   "media": "https://pbs.twimg.com/media/HaQ-bp3WAAAxHzx.jpg",
   "http": 200,
@@ -805,7 +801,7 @@
  "formula-racer": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:39.666Z",
+  "at": "2026-12-30T23:37:11.169Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -823,7 +819,7 @@
   "shotAt": "2026-12-29T09:50:56.935Z"
  },
  "fortsembly": {
-  "at": "2026-12-30T14:25:38.902Z",
+  "at": "2026-12-30T23:37:10.987Z",
   "xq": 9.29,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132179197447589888/img/7iFQsDxzG6-_To-p.jpg",
   "http": 200,
@@ -844,7 +840,7 @@
  "foundry-shift": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:42.115Z",
+  "at": "2026-12-30T23:37:14.318Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -862,7 +858,7 @@
   "shotAt": "2026-12-29T09:57:24.095Z"
  },
  "foxfire": {
-  "at": "2026-12-30T14:25:42.694Z",
+  "at": "2026-12-30T23:37:15.159Z",
   "xq": 8.79,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133662272971038720/img/bMH9X0SBmXkCQ8Z7.jpg",
   "http": 200,
@@ -879,8 +875,16 @@
   "mb": 0,
   "challenge": false
  },
+ "frostline-wildrun": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:15.014Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "gpt-tricky": {
-  "at": "2026-12-30T14:25:41.537Z",
+  "at": "2026-12-30T23:37:13.405Z",
   "xq": 9.41,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132161609896452096/img/l4orwePOKkeU8YUm.jpg",
   "http": 200,
@@ -898,8 +902,16 @@
   "err": "",
   "fails": 0
  },
+ "gu-unchained": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:15.063Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "guizang-isle": {
-  "at": "2026-12-30T14:25:39.111Z",
+  "at": "2026-12-30T23:37:11.706Z",
   "xq": 8.76,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-.jpg",
   "ok": true,
@@ -917,7 +929,7 @@
   "challenge": false
  },
  "half-breath": {
-  "at": "2026-12-30T14:25:39.295Z",
+  "at": "2026-12-30T23:37:11.366Z",
   "xq": 8.66,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2136505145257050112/img/jmC7CYE8AwHdsAuN.jpg",
   "http": 200,
@@ -939,7 +951,7 @@
  "hanami-gp": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:42.104Z",
+  "at": "2026-12-30T23:37:14.988Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -957,7 +969,7 @@
   "shotAt": "2026-12-29T10:06:18.359Z"
  },
  "hard-dock": {
-  "at": "2026-12-30T14:25:41.630Z",
+  "at": "2026-12-30T23:37:14.299Z",
   "xq": 7.83,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132027709135966208/img/H0be6KqG-btil5pp.jpg",
   "ok": true,
@@ -977,7 +989,7 @@
   "shotAt": "2026-12-29T10:05:58.872Z"
  },
  "harrow": {
-  "at": "2026-12-30T14:25:40.336Z",
+  "at": "2026-12-30T23:37:12.487Z",
   "xq": 6.44,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135205470709194752/img/y1LBmorc2WNOVy0D.jpg",
   "http": 200,
@@ -996,7 +1008,7 @@
   "fails": 0
  },
  "heaven-and-earth": {
-  "at": "2026-12-30T14:25:39.403Z",
+  "at": "2026-12-30T23:37:11.533Z",
   "xq": 9.49,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132505242944364544/img/RzR6vGH_lvUPaPG2.jpg",
   "http": 200,
@@ -1018,7 +1030,7 @@
  "hell-yeah-knights-on-bikes": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:39.503Z",
+  "at": "2026-12-30T23:37:11.876Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1036,7 +1048,7 @@
   "shotAt": "2026-12-29T09:56:08.956Z"
  },
  "hollow-wake-2-0": {
-  "at": "2026-12-30T14:25:39.612Z",
+  "at": "2026-12-30T23:37:11.224Z",
   "ok": true,
   "http": 200,
   "err": "",
@@ -1076,7 +1088,7 @@
   "fails": 0
  },
  "infinite-blade-realm": {
-  "at": "2026-12-30T14:25:41.357Z",
+  "at": "2026-12-30T23:37:14.340Z",
   "xq": 9.44,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133234533105532929/img/rrj_NwsJ2tEBg9-E.jpg",
   "ok": true,
@@ -1095,26 +1107,8 @@
   "lq": 2.85,
   "shotAt": "2026-12-29T09:57:38.457Z"
  },
- "istanbul-ferry-captain": {
-  "at": "2026-12-30T14:25:42.341Z",
-  "xq": 9.12,
-  "media": "https://pbs.twimg.com/media/HaOnyTvXkAANMnk.jpg?name=orig",
-  "http": 200,
-  "ok": true,
-  "err": "",
-  "fails": 0,
-  "guarded": false,
-  "tries": 1,
-  "title": "İstanbul Vapur Kaptanı",
-  "text": "İ İ İ İ İ İ S S S S S S T T T T T T A A A A A A N N N N N N B B B B B B U U U U U U L L L L L L VAPUR KAPTANI VAPUR KAPTANI SEFERE ÇIK 07:30 Beşiktaş - Üsküdar Sıradaki hedef İlk seferini tamamla 1 Adsız Kaptan Miço Çımacı için 120 puan ₺3.500 3,0 1. gün Günün meydan okuması Eminönü - Üsküdar Yoğun Sis veya üstü ₺5.900 için oyna Tarife Tersane Hızlı Sefer Serbest Gezinti Görevler Liderlik Canlı Akış Ayarlar Yardım Kaptana Destek Hakkında ve kaynaklar Harita verisi © OpenStreetMap katkıcıları Hoş geldin kaptan! İlk vapurun hazır, kasanda biraz para var. Mürettebat sana ne diye seslensin? Göreve başla",
-  "text2": "",
-  "canvas": true,
-  "webgpu": false,
-  "mb": 20.8,
-  "challenge": false
- },
  "jeep-pass": {
-  "at": "2026-12-30T14:25:39.985Z",
+  "at": "2026-12-30T23:37:12.119Z",
   "xq": 9.62,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131742245074432000/img/eNFvlTGCa0-vHVIG.jpg",
   "ok": true,
@@ -1125,7 +1119,7 @@
   "tries": 1
  },
  "keyboard-skies": {
-  "at": "2026-12-30T14:25:39.891Z",
+  "at": "2026-12-30T23:37:12.018Z",
   "xq": 8.91,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131587495804706816/img/g3b5ZpwfANYBLIso.jpg",
   "http": 200,
@@ -1143,7 +1137,7 @@
   "tries": 1
  },
  "kirino-gokart": {
-  "at": "2026-12-30T14:25:40.366Z",
+  "at": "2026-12-30T23:37:12.691Z",
   "xq": 9.61,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133500158315028481/img/GKdWXgtBAIa3HPQm.jpg",
   "ok": true,
@@ -1163,7 +1157,7 @@
   "shotAt": "2026-12-29T09:55:11.290Z"
  },
  "konbini": {
-  "at": "2026-12-30T14:25:40.261Z",
+  "at": "2026-12-30T23:37:12.694Z",
   "xq": 9.27,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131696526909190145/img/EIOlxABcZnxhYgSt.jpg",
   "ok": true,
@@ -1183,7 +1177,7 @@
   "shotAt": "2026-12-29T09:57:34.207Z"
  },
  "kowloon-afterimage": {
-  "at": "2026-12-30T14:25:40.596Z",
+  "at": "2026-12-30T23:37:12.922Z",
   "xq": 8.99,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131690210455154688/img/BUflz1gRZR1kYm31.jpg",
   "ok": true,
@@ -1202,8 +1196,16 @@
   "lq": 8.88,
   "shotAt": "2026-12-29T09:59:08.420Z"
  },
+ "kurogane": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:11.052Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "last-drop": {
-  "at": "2026-12-30T14:25:41.956Z",
+  "at": "2026-12-30T23:37:14.469Z",
   "xq": 9.55,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135774884840300544/img/2hxBe9vJnJnswCov.jpg",
   "http": 200,
@@ -1224,7 +1226,7 @@
  "les-catalan-rooms": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:42.199Z",
+  "at": "2026-12-30T23:37:14.588Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1233,7 +1235,7 @@
   "tries": 1
  },
  "longboard-coast": {
-  "at": "2026-12-30T14:25:38.468Z",
+  "at": "2026-12-30T23:37:10.477Z",
   "xq": 9.82,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135279886877253632/img/DUlR3Rw4dM4nLVaM.jpg",
   "http": 200,
@@ -1254,7 +1256,7 @@
  "lost-marbles-2": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:40.002Z",
+  "at": "2026-12-30T23:37:12.213Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1271,8 +1273,16 @@
   "lq": 8.66,
   "shotAt": "2026-12-29T09:53:57.981Z"
  },
+ "midnight-run": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:15.115Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "mossmere": {
-  "at": "2026-12-30T14:25:39.366Z",
+  "at": "2026-12-30T23:37:11.567Z",
   "http": 200,
   "title": "Mossmere · A Living Miniature",
   "canvas": true,
@@ -1290,26 +1300,8 @@
   "xq": 8.43,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg"
  },
- "mote": {
-  "at": "2026-12-30T14:25:42.202Z",
-  "xq": 8.95,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135186324814524416/img/7g6GlRcz7E-YavJ6.jpg",
-  "ok": true,
-  "http": 200,
-  "err": "",
-  "fails": 0,
-  "guarded": false,
-  "tries": 1,
-  "title": "MOTE",
-  "text": "A tiny living planet, in your hands. Your browser draws without the graphics card. With graphics acceleration turned on in its settings, this is much faster. Click to keep playing Something broke while the planet was being made. Reloading usually helps.",
-  "text2": "",
-  "canvas": true,
-  "webgpu": false,
-  "mb": 0.1,
-  "challenge": false
- },
  "mountain-king": {
-  "at": "2026-12-30T14:25:41.601Z",
+  "at": "2026-12-30T23:37:14.159Z",
   "xq": 9.19,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135752091037810688/img/HftGXvgGf3zH4Zks.jpg",
   "http": 200,
@@ -1328,7 +1320,7 @@
   "fails": 0
  },
  "new-york-is-lava": {
-  "at": "2026-12-30T14:25:41.086Z",
+  "at": "2026-12-30T23:37:13.489Z",
   "xq": 9.43,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134174029128880128/img/-h_tYJH2qgxH0r0x.jpg",
   "http": 200,
@@ -1347,7 +1339,7 @@
   "fails": 0
  },
  "night-cruise": {
-  "at": "2026-12-30T14:25:39.501Z",
+  "at": "2026-12-30T23:37:11.721Z",
   "xq": 8.39,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135404983936057344/img/CEgLYc4ihY7IQ_Ym.jpg",
   "http": 200,
@@ -1364,8 +1356,16 @@
   "fails": 0,
   "tries": 1
  },
+ "nightline-coast-drive": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:15.053Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "no-flat-ground": {
-  "at": "2026-12-30T14:25:38.560Z",
+  "at": "2026-12-30T23:37:10.521Z",
   "xq": 8.89,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133249061633318912/img/lMe5F4_EOSSx9X-U.jpg",
   "http": 200,
@@ -1383,30 +1383,10 @@
   "err": "",
   "fails": 0
  },
- "ocean-drive-racing": {
-  "at": "2026-12-30T14:25:42.080Z",
-  "xq": 9.51,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135139625974870016/img/GhwyFTbORGTNl_yf.jpg",
-  "http": 200,
-  "title": "Just a moment...",
-  "canvas": false,
-  "text": "claude.ai Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a717fd58ba92d6e1 Performance and Security by Cloudflare Privacy",
-  "text2": "",
-  "webgpu": true,
-  "mb": 1,
-  "challenge": true,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0,
-  "tries": 1,
-  "lq": 1.19,
-  "shotAt": "2026-12-29T10:06:24.030Z"
- },
  "openshanshui": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:39.799Z",
+  "at": "2026-12-30T23:37:12.049Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1424,7 +1404,7 @@
   "shotAt": "2026-12-29T09:54:22.565Z"
  },
  "overslop": {
-  "at": "2026-12-30T14:25:40.599Z",
+  "at": "2026-12-30T23:37:13.036Z",
   "xq": 8.11,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132512226367913984/img/9_vI6c5IQD3tGnGV.jpg",
   "http": 200,
@@ -1451,7 +1431,7 @@
   "cover": "https://opengraph.githubassets.com/72f33446a7c082219cb44eb0e09e5a7e97841015ea4b0d279af2aea7a1cf4443/david-higgsfield/palm-heat"
  },
  "parallax": {
-  "at": "2026-12-30T14:25:39.833Z",
+  "at": "2026-12-30T23:37:12.181Z",
   "xq": 8.86,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132132789462220800/img/w1w8UGYXrJ1kN1to.jpg",
   "http": 200,
@@ -1470,7 +1450,7 @@
   "fails": 0
  },
  "parallel-park-public-shame": {
-  "at": "2026-12-30T14:25:41.716Z",
+  "at": "2026-12-30T23:37:14.507Z",
   "xq": 8.6,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134429533205843968/img/MjRbDw7r0GAyENkI.jpg",
   "http": 200,
@@ -1490,7 +1470,7 @@
   "shotAt": "2026-12-29T10:02:59.932Z"
  },
  "pocket-atlas": {
-  "at": "2026-12-30T14:25:40.459Z",
+  "at": "2026-12-30T23:37:12.815Z",
   "xq": 7.16,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131729044588613632/img/hMlw6_C6MwqnbeWy.jpg",
   "http": 200,
@@ -1509,7 +1489,7 @@
   "fails": 0
  },
  "pocket-qb": {
-  "at": "2026-12-30T14:25:40.470Z",
+  "at": "2026-12-30T23:37:12.629Z",
   "xq": 8.84,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131802809871839232/img/rl5aGdsyxaqVDiUY.jpg",
   "http": 200,
@@ -1530,7 +1510,7 @@
  "port-solana": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:40.425Z",
+  "at": "2026-12-30T23:37:12.598Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1548,7 +1528,7 @@
   "shotAt": "2026-12-29T09:59:38.693Z"
  },
  "rage-room": {
-  "at": "2026-12-30T14:25:39.636Z",
+  "at": "2026-12-30T23:37:11.936Z",
   "xq": 8.46,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134046040240082944/img/bi4wxO-GxhwYSnpB.jpg",
   "http": 200,
@@ -1566,11 +1546,19 @@
   "err": "",
   "fails": 0
  },
+ "rain-stage-viii": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:11.447Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "retraites-geantes": {
-  "at": "2026-12-30T14:25:40.485Z",
+  "at": "2026-12-30T23:38:04.555Z",
   "xq": 8.67,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132207617745326080/img/6es1XWc9afLVkxPn.jpg",
-  "http": 200,
+  "http": null,
   "title": "Retraites Géantes — Vincent Flibustier",
   "canvas": false,
   "text": "VINCENT FLIBUSTIER ILS ONT LE TEMPS. PÉDALEZ ! JOUER COMMENT JOUER LE BINGO BOOMER BANDE-ANNONCE Satire et chiffres",
@@ -1580,13 +1568,13 @@
   "lq": 8.66,
   "shotAt": "2026-12-29T06:55:49.102Z",
   "challenge": false,
-  "ok": true,
+  "ok": false,
   "guarded": false,
-  "err": "",
-  "fails": 0
+  "err": "The operation was aborted due to timeout",
+  "fails": 1
  },
  "rubcraft": {
-  "at": "2026-12-30T14:25:39.931Z",
+  "at": "2026-12-30T23:37:12.047Z",
   "xq": 9.64,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132220461597503488/img/H_ikapNZw_u6G6Fl.jpg",
   "ok": true,
@@ -1606,7 +1594,7 @@
   "shotAt": "2026-12-29T09:56:56.213Z"
  },
  "ruhrside": {
-  "at": "2026-12-30T14:25:38.743Z",
+  "at": "2026-12-30T23:37:10.746Z",
   "xq": 9.13,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135101026130685952/img/LT-05zBRgQtU6yyU.jpg",
   "http": 200,
@@ -1625,7 +1613,7 @@
   "fails": 0
  },
  "samurai-kitten-ashen-pass": {
-  "at": "2026-12-30T14:25:39.676Z",
+  "at": "2026-12-30T23:37:11.911Z",
   "xq": 8.26,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131965098352910336/img/kiKAS94MhfU7Pb-i.jpg",
   "http": 200,
@@ -1645,7 +1633,7 @@
   "shotAt": "2026-12-29T09:56:28.081Z"
  },
  "shibuya-afterglow": {
-  "at": "2026-12-30T14:25:40.066Z",
+  "at": "2026-12-30T23:37:11.970Z",
   "xq": 8.92,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131953215507927041/img/BcopvcAuiC-Wjs-5.jpg",
   "http": 200,
@@ -1664,7 +1652,7 @@
   "fails": 0
  },
  "shiftforge": {
-  "at": "2026-12-30T14:25:41.714Z",
+  "at": "2026-12-30T23:37:14.256Z",
   "xq": 9.12,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131849892561883136/img/s31ucej9Wc5T6hBB.jpg",
   "http": 200,
@@ -1685,7 +1673,7 @@
  "shuto-edenfall": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:38.589Z",
+  "at": "2026-12-30T23:37:10.612Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1703,7 +1691,7 @@
   "shotAt": "2026-12-29T09:50:12.629Z"
  },
  "silent-killer": {
-  "at": "2026-12-30T14:25:42.064Z",
+  "at": "2026-12-30T23:37:14.820Z",
   "xq": 8.48,
   "media": "https://pbs.twimg.com/media/HaGiJJmXkAEujTn.jpg?name=orig",
   "http": 200,
@@ -1723,7 +1711,7 @@
   "shotAt": "2026-12-29T09:57:48.419Z"
  },
  "skybreak": {
-  "at": "2026-12-30T14:25:40.940Z",
+  "at": "2026-12-30T23:37:13.458Z",
   "xq": 8.92,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131918717504335872/img/nHubTvwiBXnKDW5H.jpg",
   "ok": true,
@@ -1743,7 +1731,7 @@
   "shotAt": "2026-12-29T10:02:12.320Z"
  },
  "skyrift": {
-  "at": "2026-12-30T14:25:42.573Z",
+  "at": "2026-12-30T23:37:15.055Z",
   "xq": 9.44,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131673659756716032/img/2niblWv8OenoyKkI.jpg",
   "http": 200,
@@ -1764,7 +1752,7 @@
  "skyrift-sky-city-racing": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:40.399Z",
+  "at": "2026-12-30T23:37:12.551Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1782,7 +1770,7 @@
   "shotAt": "2026-12-29T09:55:37.146Z"
  },
  "slopwater": {
-  "at": "2026-12-30T14:25:38.474Z",
+  "at": "2026-12-30T23:37:10.446Z",
   "xq": 7.91,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg",
   "http": 200,
@@ -1801,7 +1789,7 @@
   "fails": 0
  },
  "slopwater-opus-edition": {
-  "at": "2026-12-30T14:25:38.684Z",
+  "at": "2026-12-30T23:37:10.683Z",
   "http": 200,
   "title": "Slopwater (Opus 5.6 Edition)",
   "canvas": true,
@@ -1823,7 +1811,7 @@
  "smoov": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:40.035Z",
+  "at": "2026-12-30T23:37:12.357Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1841,7 +1829,7 @@
   "shotAt": "2026-12-29T09:54:33.147Z"
  },
  "snowbody": {
-  "at": "2026-12-30T14:25:38.713Z",
+  "at": "2026-12-30T23:37:10.769Z",
   "xq": 8.87,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135110170250477568/img/Pa032ERwqFY-OrcM.jpg",
   "http": 200,
@@ -1862,7 +1850,7 @@
  "sora": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:42.132Z",
+  "at": "2026-12-30T23:37:15.087Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1877,27 +1865,8 @@
   "mb": 33.5,
   "challenge": false
  },
- "soulgate": {
-  "at": "2026-12-30T14:25:42.052Z",
-  "xq": 9.24,
-  "media": "https://pbs.twimg.com/amplify_video_thumb/2135161564789362688/img/tCUQfm1z4PPHX1s3.jpg",
-  "http": 200,
-  "title": "Soulgate: Play the Game Free Online | Spawn",
-  "canvas": true,
-  "text": "This game needs a reload this browser was opened by an automated tool, so it can't visit a creator's world as a guest. log in, or open the link in a browser you use yourself. Reload Go home Send us a report 30 Soulgate A game by @izkimar on Spawn. Genre: Survivors, MMO, RPG, Bullet Heaven A Survivors-like MMORPG. Your abilities fire by themselves. You move, dodge and choose. Pick your cards, turn a swarm inside out, find gear worth keeping, duel in the arena, and go under the sea with your friends to face the Drowned King. Soulgate on Spawn now Reviews: Very Positive · 100% loved it · 29 votes · 5 reviews and replies · 30 likes · 905 plays. Released 2026-12-22. 7 updates since release, the newest 2026-12-29. Earlier update: What You Become (2026-12-28) At level 7 you become something new, and the cards you took decide what. Already past that level? Hale in Dawnwatch asks you now. Everything Hale's Masteries taught you keeps working. Most enemies and bosses have new bodies and new attacks. A boss grows with how many of you fight it. New cards for every weapon and twenty-two new passives. Many abilities look and hit better. The Barrow King wakes at his own barrow now: light the three cold flames. The lords of the great rifts last longer, and end in one wild act. Each Reach has a Tide of its own. The Lantern Marsh has three portals and four shrines. Awakenings fight in the Colosseum too. After a great fight you see who did how much. Earlier update: What You Become (2026-12-28) At level 7 you become something new, and the cards you took decide what. Already past that level? Hale in Dawnwatch asks you now. Everything Hale's Masteries taught you keeps working. Most enemies and bosses have new bodies and new attacks. A boss grows with how many of you fight it. New cards for ev",
-  "text2": "",
-  "webgpu": false,
-  "mb": 4,
-  "lq": 0.92,
-  "shotAt": "2026-12-29T07:00:45.728Z",
-  "challenge": false,
-  "ok": true,
-  "guarded": false,
-  "err": "",
-  "fails": 0
- },
  "standing-rain": {
-  "at": "2026-12-30T14:25:40.339Z",
+  "at": "2026-12-30T23:37:12.307Z",
   "xq": 9.67,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135111637392580609/img/-u2wbd_AZ3oP9B8a.jpg",
   "ok": true,
@@ -1915,7 +1884,7 @@
   "challenge": false
  },
  "starglade": {
-  "at": "2026-12-30T14:25:38.816Z",
+  "at": "2026-12-30T23:37:10.781Z",
   "xq": 7.99,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132577123160530944/img/43rLrXrOKB5Un1E1.jpg",
   "http": 200,
@@ -1936,7 +1905,7 @@
  "startup-kid": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:41.168Z",
+  "at": "2026-12-30T23:37:13.666Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -1954,7 +1923,7 @@
   "shotAt": "2026-12-29T09:56:43.646Z"
  },
  "stay-tuned": {
-  "at": "2026-12-30T14:25:41.359Z",
+  "at": "2026-12-30T23:37:13.909Z",
   "xq": 8.98,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131618725178843136/img/tGtMniS1dnk1E1I4.jpg",
   "http": 200,
@@ -1973,7 +1942,7 @@
   "fails": 0
  },
  "stellar-prompt": {
-  "at": "2026-12-30T14:25:41.391Z",
+  "at": "2026-12-30T23:37:14.199Z",
   "xq": 8.93,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131600421928210432/img/WPJ5qoOWF6AetvEu.jpg",
   "http": 200,
@@ -1992,7 +1961,7 @@
   "fails": 0
  },
  "stillwater": {
-  "at": "2026-12-30T14:25:41.192Z",
+  "at": "2026-12-30T23:37:13.851Z",
   "xq": 7.05,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131475624170590208/img/zIbB2gCy--W7H8qS.jpg",
   "http": 200,
@@ -2012,7 +1981,7 @@
   "shotAt": "2026-12-29T10:00:56.508Z"
  },
  "storm-passage": {
-  "at": "2026-12-30T14:25:40.032Z",
+  "at": "2026-12-30T23:37:12.358Z",
   "xq": 8.47,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132182580501901312/img/m5gNH4z_zVkEdn31.jpg",
   "http": 200,
@@ -2030,7 +1999,7 @@
   "tries": 1
  },
  "storm-run": {
-  "at": "2026-12-30T14:25:39.566Z",
+  "at": "2026-12-30T23:37:11.439Z",
   "xq": 9.11,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131814774266892288/img/YCcyCIjUpO-GNZiL.jpg",
   "http": 200,
@@ -2049,7 +2018,7 @@
   "fails": 0
  },
  "strada-passo-sera": {
-  "at": "2026-12-30T14:25:39.377Z",
+  "at": "2026-12-30T23:37:11.600Z",
   "xq": 7.46,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2132242737642532864/img/OejPgoKIwyfmk3bb.jpg",
   "http": 200,
@@ -2068,7 +2037,7 @@
   "fails": 0
  },
  "submerged-sun": {
-  "at": "2026-12-30T14:25:40.741Z",
+  "at": "2026-12-30T23:37:13.052Z",
   "xq": 6.75,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg",
   "http": 200,
@@ -2087,7 +2056,7 @@
   "fails": 0
  },
  "sudestada": {
-  "at": "2026-12-30T14:25:40.024Z",
+  "at": "2026-12-30T23:37:12.176Z",
   "http": 200,
   "title": "SUDESTADA — Buenos Aires",
   "canvas": true,
@@ -2107,7 +2076,7 @@
   "shotAt": "2026-12-29T09:53:38.474Z"
  },
  "summit-valley": {
-  "at": "2026-12-30T14:25:41.236Z",
+  "at": "2026-12-30T23:37:13.907Z",
   "xq": 9.15,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131740594300928000/img/65x-ZHhAXWgbMRXG.jpg",
   "http": 200,
@@ -2126,7 +2095,7 @@
   "fails": 0
  },
  "sunflower-drive": {
-  "at": "2026-12-30T14:25:39.509Z",
+  "at": "2026-12-30T23:37:11.723Z",
   "xq": 9.43,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131687434974830592/img/8lXd3Sgi_zNQCrby.jpg",
   "http": 200,
@@ -2145,7 +2114,7 @@
   "fails": 0
  },
  "sunwind": {
-  "at": "2026-12-30T14:25:38.877Z",
+  "at": "2026-12-30T23:37:10.523Z",
   "xq": 9.6,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg",
   "http": 200,
@@ -2164,7 +2133,7 @@
   "fails": 0
  },
  "swingverse": {
-  "at": "2026-12-30T14:25:38.553Z",
+  "at": "2026-12-30T23:37:10.582Z",
   "xq": 8.12,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg",
   "http": 200,
@@ -2185,7 +2154,7 @@
  "tenochtitlan": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:38.663Z",
+  "at": "2026-12-30T23:37:10.669Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -2201,7 +2170,7 @@
   "challenge": false
  },
  "the-last-flight": {
-  "at": "2026-12-30T14:25:40.295Z",
+  "at": "2026-12-30T23:37:12.402Z",
   "xq": 8.92,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2134521031423410176/img/TiGFDrqIo3C-gW-E.jpg",
   "ok": true,
@@ -2214,7 +2183,7 @@
  "the-wandering-house": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:39.594Z",
+  "at": "2026-12-30T23:37:11.755Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -2232,7 +2201,7 @@
   "shotAt": "2026-12-29T09:53:29.559Z"
  },
  "thirty-floors-up": {
-  "at": "2026-12-30T14:25:39.309Z",
+  "at": "2026-12-30T23:37:11.505Z",
   "xq": 7.44,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135929689390616576/img/W62E2qVwVAKM_ybB.jpg",
   "http": 200,
@@ -2252,7 +2221,7 @@
   "shotAt": "2026-12-29T09:51:02.694Z"
  },
  "tidewall": {
-  "at": "2026-12-30T14:25:41.468Z",
+  "at": "2026-12-30T23:37:14.268Z",
   "xq": 8.63,
   "media": "https://pbs.twimg.com/ext_tw_video_thumb/2132650624630296576/pu/img/S9TR1mU4ktAusDMK.jpg",
   "ok": true,
@@ -2270,7 +2239,7 @@
   "challenge": false
  },
  "times-table": {
-  "at": "2026-12-30T14:25:40.518Z",
+  "at": "2026-12-30T23:37:12.850Z",
   "xq": 8.43,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135098911836516352/img/tiT8B_MzhIKs-6sV.jpg",
   "ok": true,
@@ -2290,7 +2259,7 @@
   "shotAt": "2026-12-29T09:56:37.993Z"
  },
  "tokyo-subway-simulator": {
-  "at": "2026-12-30T14:25:39.274Z",
+  "at": "2026-12-30T23:37:10.875Z",
   "xq": 9.1,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131607858836021248/img/SAOxLp-jksItvUsZ.jpg",
   "http": 200,
@@ -2309,7 +2278,7 @@
   "fails": 0
  },
  "torchlight-depths": {
-  "at": "2026-12-30T14:25:39.183Z",
+  "at": "2026-12-30T23:37:11.326Z",
   "xq": 7.81,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135187497294401537/img/9hC3VS2G8fG_5F-S.jpg",
   "ok": true,
@@ -2329,7 +2298,7 @@
   "shotAt": "2026-12-29T09:52:11.144Z"
  },
  "trollvei-84-rallybench": {
-  "at": "2026-12-30T14:25:38.906Z",
+  "at": "2026-12-30T23:37:11.185Z",
   "xq": 8.34,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135356309767696384/img/6xh1hfQEoimyyYJW.jpg",
   "http": 200,
@@ -2350,7 +2319,7 @@
  "undertow": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:41.271Z",
+  "at": "2026-12-30T23:37:14.021Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -2359,7 +2328,7 @@
   "tries": 1
  },
  "veloce-dubai": {
-  "at": "2026-12-30T14:25:40.418Z",
+  "at": "2026-12-30T23:37:12.773Z",
   "xq": 9.59,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131656486694834176/img/6VfXkPidS-ppKXOE.jpg",
   "ok": true,
@@ -2379,7 +2348,7 @@
   "shotAt": "2026-12-29T09:58:07.367Z"
  },
  "vesper": {
-  "at": "2026-12-30T14:25:40.917Z",
+  "at": "2026-12-30T23:37:12.369Z",
   "xq": 8.96,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2133522385492221952/img/QlxanaD0dlyeCopJ.jpg",
   "http": 200,
@@ -2397,8 +2366,16 @@
   "err": "",
   "fails": 0
  },
+ "vesper-2": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:13.217Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
+ },
  "vespers-of-the-drowned": {
-  "at": "2026-12-30T14:25:38.690Z",
+  "at": "2026-12-30T23:37:11.099Z",
   "xq": 8.87,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg",
   "http": 200,
@@ -2416,7 +2393,7 @@
   "tries": 1
  },
  "volt-rush-pulse": {
-  "at": "2026-12-30T14:25:40.659Z",
+  "at": "2026-12-30T23:37:13.012Z",
   "xq": 9.17,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131722719083278336/img/z4Oqg2HB5EcmYaTl.jpg",
   "ok": true,
@@ -2436,7 +2413,7 @@
   "shotAt": "2026-12-29T09:55:54.105Z"
  },
  "wake-up-x": {
-  "at": "2026-12-30T14:25:41.535Z",
+  "at": "2026-12-30T23:37:14.337Z",
   "xq": 8.55,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131665874260004864/img/nwrWBPPA7MbMoFKk.jpg",
   "http": 200,
@@ -2455,7 +2432,7 @@
   "fails": 0
  },
  "wave-ride": {
-  "at": "2026-12-30T14:25:41.845Z",
+  "at": "2026-12-30T23:37:14.547Z",
   "xq": 8.31,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135370617998200833/img/c4_1QpsQ_-JOA9Ou.jpg",
   "http": 200,
@@ -2474,7 +2451,7 @@
   "fails": 0
  },
  "whisker-bay": {
-  "at": "2026-12-30T14:25:40.720Z",
+  "at": "2026-12-30T23:37:13.140Z",
   "xq": 9.61,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2131510453503250432/img/ad-XzuKw8K95xcsz.jpg",
   "http": 200,
@@ -2495,7 +2472,7 @@
  "whisperwood-travelers": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:38.889Z",
+  "at": "2026-12-30T23:37:11.042Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -2515,7 +2492,7 @@
  "windup-bay": {
   "http": 200,
   "err": "",
-  "at": "2026-12-30T14:25:40.682Z",
+  "at": "2026-12-30T23:37:13.020Z",
   "guarded": false,
   "ok": true,
   "fails": 0,
@@ -2531,7 +2508,7 @@
   "challenge": false
  },
  "wreckchair": {
-  "at": "2026-12-30T14:25:40.604Z",
+  "at": "2026-12-30T23:37:12.948Z",
   "xq": 9.09,
   "media": "https://pbs.twimg.com/amplify_video_thumb/2135387163369881600/img/-y2uVCT5YnDRqopX.jpg",
   "http": 200,
@@ -2540,5 +2517,13 @@
   "fails": 0,
   "guarded": false,
   "tries": 1
+ },
+ "wrong-way-chicken": {
+  "http": 200,
+  "err": "",
+  "at": "2026-12-30T23:37:11.460Z",
+  "guarded": false,
+  "ok": true,
+  "fails": 0
  }
 }
